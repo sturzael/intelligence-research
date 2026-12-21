@@ -1,5 +1,7 @@
 # Experiment review
 
+**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+
 [Overview](README.md) · [Questions](QUESTIONS.md) · [Decision test](NEXT.md)
 
 ## Recovered records
@@ -38,7 +40,7 @@ These are summaries recovered from earlier reviews and research reports. Numbers
 | E013-D | Across 100 reported digit trials, selective consolidation beat replay by 0.23 points, interval −1.28 to +1.75. Retention was 73.50% with replay versus 4.49% fresh-only. | Replay mattered. Selection did not reach the five-point bar. Memory budgets differed. |
 | E014-Q1 | Experienced 94.30%, fresh 91.32%, logistic regression 96.92%. | Keep conventional feature baselines. |
 | E014-Q2-M | 17 of 20 matched pairs, −0.11 points after 50 steps, interval −0.57 to +0.35. | No support here for a two-point deterioration. Three pairs excluded. |
-| E014-N and E015 | Pending in the latest accessible reports. | Combine overlapping questions into one controlled test. No empirical result claimed. |
+| E014-N and E015 | [Withdrawal pilot](E015/README.md) completed. | 3.10 vs 2.19 labels per class to 85% in favour of pixel ridge. Close this implementation. |
 
 ## Other checks in the conversation
 
