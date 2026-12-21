@@ -1,6 +1,8 @@
 # E014-N / E015 · Does a lesson outlive its message?
 
-**Proposed, unexecuted.** A bounded test of Q01. The following thresholds are proposed decision criteria. No previous run has passed them.
+**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+
+**Original proposal, partially tested.** A bounded test of Q01. The following thresholds are proposed decision criteria. No previous run has passed them.
 
 1. Split by task family before seeing outcomes. Reserve a second domain for confirmation. Freeze the task list, learner initialisations and label order. Include related, unrelated and reversed relationships.
 2. Train a teacher on source tasks. Give a new receiver one lesson on a bridge task using labelled comparisons. Allow a fixed number of receiver updates. Remove the teacher, packet, references, temporary readout and optimiser state. Retain only the receiver's learned representation. Start a fresh readout for a previously unseen target.
