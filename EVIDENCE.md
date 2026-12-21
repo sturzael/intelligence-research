@@ -1,0 +1,49 @@
+# Experiment review
+
+[Overview](README.md) · [Questions](QUESTIONS.md) · [Decision test](NEXT.md)
+
+## Recovered records
+
+The links point to the individual text packs. The [unpacker](unpack.py) restores their original files. This review checked all six packs against their source text. Only E001-H and selected E014-P cases were rerun during the review.
+
+| Study | Result | Interpretation and decision |
+|---|---|---|
+| [WR-001](evidence/wr001-pilot.json) | The width-32 parity pilot was near chance. With the easier rule family, mean accuracy under conflicting history was 67.9% after stationary training versus 88.7% with switch exposure, four current examples and two seeds. | A model must first be able to acquire a rule before measuring reacquisition. The easier task was chosen after the pilot. Keep as a control. |
+| [WR-002](evidence/wr002-volatility.json) | Training with 5% rule switches lifted conflicting-history accuracy from 65.69% to 78.84% over three seeds. Aligned accuracy moved from 94.34% to 95.38%. | Some exposure to changes helped within the trained family. The largest switch rate was unstable. The model weights were fixed during evaluation. No universal optimum follows. |
+| [WR-003](evidence/wr003-algorithms.json) | No tested width reached 90% held-out accuracy with 40% coverage. At 70% coverage all three width-128 runs reached that mark by the 400-step checkpoint. | The extension changed coverage and the held-out set. The frequency ablation removed unequal weight energy. This does not identify a new algorithm or a scaling law. Close the sweep. |
+| [E001](evidence/epistemic_debt_experiments.json) | At scale 1 and diagnostic frequency 0.5, 1,000 ambiguous updates yielded 99.9% training confidence and only 48.3% on diagnostic cases. Median later correction fell from 31 to 16 steps. | Confidence on familiar examples conceals ambiguity. Faster correction can coexist with poor first guesses. |
+| [E001-H](evidence/E001-H.json) | Replayed all 512 pairs at four scales. All 2,048 rows matched the original CSV byte for byte. At scale 3 the mean paired saving was 17.15 updates and the two medians were 41 and 24. | The threshold is 90% confidence, not first correct classification. The extra 1,000 prior steps used different inputs. Even at equal cost per step, about 59 comparable reuses would be needed to offset preparation. This is illustrative arithmetic, not a measured break-even point. |
+| [E002 active search](evidence/epistemic_debt_experiments.json) | The primary first-query change against random with decoys was −3.91 percentage points, interval −8.79 to +0.78. | No clear disadvantage on the primary measure. Decoy geometry and sampling policy matter. Preserve the null. |
+| [E003 threshold](evidence/epistemic_debt_experiments.json) | At shortcut scale 3 and decoy magnitude 0.4 the raw network chose diagnostic evidence in 17.29% of cases versus 100% after normalisation. | A simple representation change can remove the failure in this construction. Test scale controls before attributing rigidity to history. |
+| [E014-P communication](evidence/E014-P.json) | Across 45 digit pairs and five seeds, 84.36% with the original partner fell to 50.31% with an independent decoder and recovered to 84.15% after calibration. Wider replacement scored 83.93%. Fixed cosine code reached 93.16%. | Receiver compatibility explains much of the loss. The strongest fixed code beat calibrated learned communication across all five seeds. Replayed five complete cases and verified splits, summary values and cross-file links. |
+| [E014-P sensor and bit follow-ups](evidence/E014-P.json) | At lower receiver resolution, 8, 16, 32 and 64 reference bits yielded 76.76%, 81.23%, 84.68% and 86.80%. Learned 64 bits gave 78.86%. | The 32-bit advantage was 5.82 points on the same exploratory panel. Shared examples and calibration have costs. Both agents had training on other digits. No persistent improvement was measured. |
+
+## Reported history with incomplete source coverage
+
+These are summaries recovered from earlier reviews and research reports. Numbers in this section are historical reports. Do not pool them as independently replicated measurements. Some iterations are represented by family only.
+
+| Study | What survived | Disposition |
+|---|---|---|
+| Early conceptual E001–003 | Rankings can depend on future tasks. Discovery and updating can produce similar looking curves. A plateau alone cannot identify exhaustion. | Analytical framing. IDs overlap the executable pilots above. |
+| E004 / E005 | A broad claim was retired. The proposed test of whether nondiagnostic success changes evidence selection was deferred. Some notes call E001-H E004. | Count E001-H once. |
+| E006-K, W and diagnostic follow-ups | Frozen-kernel prediction missed the cost of a rule reversal. Widening from 16 to 256 reportedly cut prediction error by 91.9%. | Architecture and horizon matter. Retire the universal predictor. |
+| E007-D, L, Q | Discovery reportedly fell 8.01 points despite 100% diagnostic recoverability. Subsequent supervision confounds remained. | Separate what is present from what is used. |
+| E008-T through T6 | Early predictors failed transfer. After tighter matching and opposing labels, 90 of 128 pairs retained a 0.92-point advantage, reported interval 0.75–1.09. | Matching excludes 38 pairs. Opposed labels control starting accuracy only. Retire the broad diversity claim here. |
+| E009 and E009-B | Ordinary statistical inertia remained sufficient in the reported settings. | No further standalone sweep. |
+| E010 through E010-C | With 20,000 paired search problems, the predicted change was +1.35 points in one environment and −0.74 in another. Full eight-step search removed the interaction. | Search order and early stopping suffice. |
+| E011 and E011-F | First adaptive Brier improvement about 0.0042 missed the 0.005 bar. A follow-up reported 0.01043, yet missed 61.9% of subtle changes with 14% false alarms. | Detecting a change and identifying the replacement require separate scores. |
+| E012-B through E2 | Architectural explanations sufficed in B–C. The later learning-curve diagnostic was retired. | Per-run protocols and numbers missing. |
+| E013-A | Keeping both hypotheses reportedly gained 38.8 points after change. | Bayesian updating accounted for the effect. |
+| E013-B and C | Historical search was biased toward expressions excluded from unrelated tasks. C reviewed prior work and did not run a predictive experiment. | The test built in the conflict. Discard the causal inference. |
+| E013-D | Across 100 reported digit trials, selective consolidation beat replay by 0.23 points, interval −1.28 to +1.75. Retention was 73.50% with replay versus 4.49% fresh-only. | Replay mattered. Selection did not reach the five-point bar. Memory budgets differed. |
+| E014-Q1 | Experienced 94.30%, fresh 91.32%, logistic regression 96.92%. | Keep conventional feature baselines. |
+| E014-Q2-M | 17 of 20 matched pairs, −0.11 points after 50 steps, interval −0.57 to +0.35. | No support here for a two-point deterioration. Three pairs excluded. |
+| E014-N and E015 | Pending in the latest accessible reports. | Combine overlapping questions into one controlled test. No empirical result claimed. |
+
+## Other checks in the conversation
+
+- In a constructed ranking game, three pairwise probes predicted 78 of 96 choices. Six identified the entire ordering. Rotating that ordering dropped the six-probe prediction to 24 of 96. This tests stable conventions.
+- A one-probe repair recovered 96 of 96 for the exact rotation it reversed, 72 for a leading swap and zero for a complete reversal. It missed a lower-ranked swap. Detecting a problem did not choose its repair.
+- A 560-case enumeration with two probes per eight contexts held overall detection at 25%. Probing the least rehearsed contexts gave 0% versus 50% by exposure. This was a direct consequence of selection.
+
+The original inline checks have no independent raw archive. The surviving reports do not establish a complete chronology of every hourly run.
