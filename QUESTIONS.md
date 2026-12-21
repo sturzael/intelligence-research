@@ -1,10 +1,12 @@
 # Research questions
 
+**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+
 [Evidence](EVIDENCE.md) · [Next experiment](NEXT.md)
 
 ## The next decision
 
-**Q01. Can one learner pass on a lesson that makes a replacement learn its next task more cheaply, once the message is gone?** E014-P measured immediate decoding. E014-Q1 shows why beating a fresh learner alone is insufficient. Run the [withdrawal test](NEXT.md) first.
+**Q01. Can one learner pass on a lesson that makes a replacement learn its next task more cheaply, once the message is gone?** E014-P measured immediate decoding. E014-Q1 shows why beating a fresh learner alone is insufficient. The [withdrawal pilot](E015/README.md) failed its screen. Prioritise Q03 and Q16.
 
 ## Questions that could change the research direction
 
