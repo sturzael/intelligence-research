@@ -1,10 +1,12 @@
 # How quickly can intelligence improve intelligence?
 
+**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+
 **Research review · 21 December 2026 · Wild Interactive**
 
-One more controlled test is justified. There is good evidence in these small experiments that experience changes what a learner attends to, that ordinary transfer helps and that explicit examples can bridge incompatible models. There is no demonstrated compounding increase in independently verified discoveries per hour or per unit of compute.
+Prioritise experiment selection on unseen problems. There is good evidence in these small experiments that experience changes what a learner attends to, that ordinary transfer helps and that explicit examples can bridge incompatible models. There is no demonstrated compounding increase in independently verified discoveries per hour or per unit of compute.
 
-Start with the [question register](QUESTIONS.md) for decisions, the [experiment review](EVIDENCE.md) for results and evidence gaps, and the [next test](NEXT.md) for the decision rule.
+Start with the [question register](QUESTIONS.md) for decisions, the [experiment review](EVIDENCE.md) for results and evidence gaps, and the [next test](E016.md) for the decision rule.
 
 ## What changed the decision?
 
