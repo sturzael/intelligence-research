@@ -14,7 +14,9 @@ Imagine teaching a network a rule, then showing it an example that contradicts w
 
 That sounds like a saving of 17 steps. It is, if the first lesson has already been paid for. The experienced network spent **1,000 updates** on that lesson.
 
-Would it save another 17 steps on the next problem? Would the saving grow? What if the next problem required it to abandon the rule entirely?
+**A later check changed how we read this.** We took a fresh network with no experience and scaled its random starting weights up to the experienced network's size. It needed 23 steps. Bigger weights alone are enough to produce the saving, so we can't yet credit it to what the network learned. ([Review, 22 December](reviews/2026-12-22/README.md))
+
+The questions it raised still stand. Would it save another 17 steps on the next problem? Would the saving grow? What if the next problem required it to abandon the rule entirely?
 
 Those questions connect nearly everything we tried.
 
@@ -46,7 +48,7 @@ We gave a network examples where a shortcut and the real rule always agreed. Aft
 
 Yet, once we supplied the missing evidence, the experienced network often corrected itself faster. That's the 41 versus 24 result from the opening. We reproduced all 2,048 rows across four conditions and 512 paired starting points. We measured steps to 90% confidence. The first correct guess could come earlier.
 
-**A learner can be confidently wrong and still be quick to learn once someone shows it what it missed.** That made us wonder who would find the missing evidence.
+**A learner can be confidently wrong and still be quick to learn once someone shows it what it missed.** The [later check](reviews/2026-12-22/README.md) suggests larger weights may explain the speed. That made us wonder who would find the missing evidence.
 
 ### Would it choose the right evidence for itself? · E002, E003, E004 and E005
 
@@ -182,6 +184,8 @@ We fitted eight methods on five datasets, then simulated how different researche
 A fixed order succeeded in **260 of 500** decisions. Using earlier failures to rule out methods succeeded in **253 of 500** and took nine more attempts overall.
 
 When we removed early stopping, eliminating methods saved 11.5% of attempts compared with trying everything. It also ruled out every best method in 15 cases. The 500 decisions reused 100 data splits across five datasets. They were a way of comparing strategies, not 500 independent discoveries.
+
+The gap between 260 and 253 is within the noise. Resampling the 20 seeds puts it anywhere from 4 fewer to 20 more successes. This test found no benefit from ruling methods out, but it doesn't show that a fixed order is better. ([Review, 22 December](reviews/2026-12-22/README.md))
 
 ### Should we test more ideas or check promising ones twice? · E017
 

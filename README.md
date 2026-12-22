@@ -14,7 +14,7 @@ Start with the [question register](QUESTIONS.md) for decisions, the [experiment 
 
 ## What changed the decision?
 
-- **Experience can lower the cost of correcting a mistake.** In E001-H a learner needed 24 corrective steps versus 41 from scratch, after 1,000 previous updates. Counting only the last stage can reverse the economic conclusion.
+- **Experience may lower the cost of correcting a mistake, but weight size alone could explain it** ([review](reviews/2026-12-22/README.md)). In E001-H a learner needed 24 corrective steps versus 41 from scratch, after 1,000 previous updates. Counting only the last stage can reverse the economic conclusion.
 - **A shared reference can be more useful than a private code.** In E014-P the learned code scored 84.15% after calibration. A simple cosine transform scored 93.16%. This is a strong control for future work. It says little about whether a learner retains anything after the message disappears.
 - **Selection can manufacture the effect being studied.** E013-B deliberately gave historical abstractions a bad fit to new tasks. Future tests need an independent task generator and a comparison with ordinary transfer.
 
