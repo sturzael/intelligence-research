@@ -1,5 +1,7 @@
 # RSI programme · proposal, nothing run
 
+[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+
 **Last verified:** 22 December 2026 · Status: proposed. No experiment has been run or budgeted.
 
 ## The question
@@ -64,6 +66,6 @@ This retires two of our earlier proposals as stated: the same-start comparison i
 5. Use at least two model families and enough independent lineages to show uncertainty. Three is a pilot, not a finding.
 6. Someone other than the builder checks the result. Keep all raw data.
 
-## Order
+## Original order if this programme is revisited
 
 Run experiment 1 as a pilot first. It is the cheapest, and it builds the world the other two need. Move to experiment 2 only if the pilot world passes its controls. Experiment 2 is the one that could matter most.
