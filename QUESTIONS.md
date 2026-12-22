@@ -1,14 +1,31 @@
 # Research questions
 
-**[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
+**Which conditions help a learner discover a rule, pass it on and make the next discovery cheaper?**
 
-The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
+A model can do well at one of these and fail at the others. We can test each separately.
 
-[Evidence](EVIDENCE.md) · [Withdrawal protocol](NEXT.md)
+| Question | What would convince us? | What could fool us? |
+|---|---|---|
+| How does a useful behaviour emerge? | Learners trained from scratch develop it repeatedly. Removing the proposed cause reduces it on new tasks. | A pretrained model already knows the behaviour, or the reward explicitly demands it. |
+| What carries knowledge between learners? | A fresh learner uses a lesson on an unfamiliar problem after the teacher leaves. | A familiar partner can decode the message, or the answer was in the notes. |
+| Does discovery get cheaper over generations? | Later generations reach the same standard on fresh, equally difficult problems at lower total cost. | Easier tasks, hidden teaching costs or a single early improvement. |
+| Does the ability to improve itself improve? | Given identical fresh starting systems and budgets, later improvers repeatedly produce better successors than earlier ones and fixed alternatives. | A stronger starting solver or a larger inherited library. |
 
-## The next decision
+## How far can we generalise?
 
-**Q01. Can one learner pass on a lesson that makes a replacement learn its next task more cheaply, once the message is gone?** E014-P measured immediate decoding. E014-Q1 shows why beating a fresh learner alone is insufficient. The [withdrawal pilot](E015/README.md) failed its screen. Prioritise Q03 and Q16.
+- **One model.** Record the model, training history, prompt and environment. A behaviour seen here describes this setup.
+- **One learning mechanism.** Change one condition at a time. Use independently initialised learners, repeat across worlds and count the total cost of training, exploration, communication and tools.
+- **Across architectures.** Repeat the comparison with different model families and unfamiliar tasks. Report where the effect disappears or reverses. A result shared by the tested systems still leaves other architectures open.
+
+To ask whether a condition is necessary, remove it and give the learner a fair alternative. If the behaviour still emerges, we have a counterexample to necessity. If it disappears, we have a dependency in that setup.
+
+[Ideas and comparisons](IDEAS.md) · [Full report](How-Does-Intelligence-Improve.md) · [Evidence](EVIDENCE.md)
+
+## Earlier questions and decisions
+
+The original IDs below keep earlier results traceable. Q03 and Q16 were priorities after the withdrawal pilot. E016 tested classifier selection. E017 and E018 survive as summaries in section 7 of the report.
+
+**Q01. Can one learner pass on a lesson that makes a replacement learn its next task more cheaply, once the message is gone?** E014-P measured immediate decoding. E014-Q1 shows why beating a fresh learner alone is insufficient. The [withdrawal pilot](E015/README.md) failed its screen.
 
 ## Questions that could change the research direction
 
