@@ -1,12 +1,14 @@
 # How quickly can intelligence improve intelligence?
 
-**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+**[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
+
+The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
 
 **Research review · 21 December 2026 · Wild Interactive**
 
 Prioritise experiment selection on unseen problems. There is good evidence in these small experiments that experience changes what a learner attends to, that ordinary transfer helps and that explicit examples can bridge incompatible models. There is no demonstrated compounding increase in independently verified discoveries per hour or per unit of compute.
 
-Start with the [question register](QUESTIONS.md) for decisions, the [experiment review](EVIDENCE.md) for results and evidence gaps, and the [next test](E016.md) for the decision rule.
+Start with the [question register](QUESTIONS.md) for decisions, the [experiment review](EVIDENCE.md) for results and evidence gaps, and the [original selection proposal](E016.md) for the decision rule.
 
 ## What changed the decision?
 
