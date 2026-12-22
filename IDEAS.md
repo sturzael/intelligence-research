@@ -2,7 +2,7 @@
 
 [22 December literature review and revised priorities](LITERATURE-REVIEW.md)
 
-**Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/Wild-Interactive/intelligence-research/issues/new?template=idea.md)
+**Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/sturzael/intelligence-research/issues/new?template=idea.md)
 
 [PLAN.md](PLAN.md) owns the work queue. B01-A closed at the baseline ceiling. B02 is the proposed follow-up. The rest of this register is a backlog.
 

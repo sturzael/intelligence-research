@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">Bigger starting weights matched 1,000 steps of experience</title>
+<desc id="d">Median training steps to correct a mistake: 41 with no experience, 24 after 1,000 steps of experience, 23 with no experience but starting weights scaled up.</desc>
+<rect width="880" height="330" rx="12" fill="#ffffff"/>
+<text x="36" y="50" font-size="23" font-weight="600" fill="#191919">Bigger starting weights matched 1,000 steps of experience</text>
+<text x="36" y="77" font-size="15" fill="#666666">Median training steps to correct a mistake. Lower is better.</text>
+<text x="36" y="116" font-size="15" fill="#191919">No experience</text>
+<path d="M36 126h693a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-693z" fill="#c2c2c2"/>
+<text x="743" y="142" font-size="17" font-weight="600" fill="#191919">41</text>
+<text x="36" y="178" font-size="15" fill="#191919">1,000 steps of experience</text>
+<path d="M36 188h404a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-404z" fill="#c2c2c2"/>
+<text x="454" y="204" font-size="17" font-weight="600" fill="#191919">24</text>
+<text x="36" y="240" font-size="15" fill="#191919">No experience, starting weights scaled up</text>
+<path d="M36 250h387a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-387z" fill="#257de0"/>
+<text x="437" y="266" font-size="17" font-weight="600" fill="#191919">23</text>
+<text x="36" y="308" font-size="13" fill="#666666">Study E001-H, 512 paired runs of a small network. The scaled-weights check was added afterwards.</text></svg>

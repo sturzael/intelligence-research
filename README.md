@@ -1,25 +1,57 @@
 # How quickly can intelligence improve intelligence?
 
+Small, reproducible experiments on how learners get better, and whether one learner can make the next one better still.
+
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
-**[Current research plan · Teach me when I’m wrong](PLAN.md)**
+**[Read the report](How-Does-Intelligence-Improve.md)** · **[Current plan](PLAN.md)** · **[Ideas](IDEAS.md)** · **[Evidence](EVIDENCE.md)**
 
-**[B01-A closed](EVIDENCE.md)** · A simple planner reached the one-test ceiling. [B02](PLAN.md) asks how cheaply a learner can identify clues that only help together.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img alt="Median training steps to correct a mistake: 41 with no experience, 24 after 1,000 steps of experience, and 23 with no experience but starting weights scaled up." src="assets/experience-light.svg" width="100%">
+</picture>
 
-Our broader proposal gives a learner a rule and a way to check it. Can a successor find out when the rule breaks more cheaply than it could with the original examples or a standard planner?
+Experience looked like it made a network quicker to correct itself. Then a network with no experience, just larger starting weights, did it as quickly. A simple explanation matched the exciting one, so we [corrected the claim](reviews/2026-12-22/README.md).
 
-- [Combined experiment report](How-Does-Intelligence-Improve.md) · [Replication and corrections](reviews/2026-12-22/README.md) · [Evidence](EVIDENCE.md)
-- [Research questions](QUESTIONS.md) · [Ideas register](IDEAS.md) · [Literature review](LITERATURE-REVIEW.md)
+## What we've found so far
 
-## What changed the decision?
+| Question | Result | What it means |
+|---|---|---|
+| Does experience make mistakes cheaper to fix? | 24 steps with experience, 41 without, 23 with scaled-up weights | We can't credit experience until it beats the weight-size control. |
+| Can two networks invent a better code than a standard one? | Learned code 84.15%, simple fixed code 93.16% | A shared reference beat a private language in this test. |
+| Can ruling out methods help choose the next experiment? | 253 successes, against 260 for a fixed order | No evidence that it helps. The gap is within the noise. |
+| Can a planner choose which test to run? | A simple planner matched the best possible in the main check | That version is closed. Clues that only help together are harder. |
 
-- **Experience may lower the cost of correcting a mistake, but weight size alone could explain it** ([review](reviews/2026-12-22/README.md)). In E001-H a learner needed 24 corrective steps versus 41 from scratch, after 1,000 previous updates. Counting only the last stage can reverse the economic conclusion.
-- **A shared reference can be more useful than a private code.** In E014-P the learned code scored 84.15% after calibration. A simple cosine transform scored 93.16%. This is a strong control for future work. It says little about whether a learner retains anything after the message disappears.
-- **Selection can manufacture the effect being studied.** E013-B deliberately gave historical abstractions a bad fit to new tasks. Future tests need an independent task generator and a comparison with ordinary transfer.
+These are small studies. **We have not shown compounding improvement**, where each generation makes the next one better at improving. The [evidence review](EVIDENCE.md) lists every result, including the failed ones and those with missing records.
 
-## Reproduce the recovered work
+## What's next
 
-From this directory, run the following with Python 3 in a clean checkout.
+**[B02: which clues belong together?](PLAN.md)** A proposed test of how cheaply a learner can spot clues that are useless alone but decisive as a pair. If simple methods already solve it, we stop and move on.
+
+It is the first stage of a longer path:
+
+**Discovery** → Learning → Representation → Perception → Collective intelligence → Compounding
+
+## Find your way around
+
+| Start here | What's inside |
+|---|---|
+| [Report](How-Does-Intelligence-Improve.md) | The full story of the experiments, in plain language |
+| [Plan](PLAN.md) | The current build, the work queue and the rules for stopping |
+| [Ideas](IDEAS.md) | Everything we might try, with links to the longer write-ups |
+| [Questions](QUESTIONS.md) | The open questions behind the work |
+| [Evidence](EVIDENCE.md) | Results, gaps and what each study can support |
+| [Literature review](LITERATURE-REVIEW.md) | The closest existing papers and what they already cover |
+| [22 December review](reviews/2026-12-22/README.md) | Reruns, extra checks and corrections |
+
+**Experiments with code and data:** [E015, removing the lesson](E015/README.md) · [E016, choosing the next experiment](E016/README.md) · [six earlier archives](evidence/)
+
+<details>
+<summary><b>Rerun the earlier experiments</b></summary>
+
+<br>
+
+From a clean checkout, with Python 3:
 
 ```sh
 python unpack.py
@@ -29,10 +61,27 @@ python verify.py
 python plot.py
 ```
 
-The [six text archives](evidence/) preserve 60 original source, protocol, log and result files. Each JSON object maps relative paths to exact UTF-8 content. The unpacker creates a new directory and never executes the experiments. The E014 chart is regenerated by the last command. The standalone Git copy also includes the unpacked files and chart. Some original scripts overwrite outputs. Use a disposable copy when rerunning. The WR pilots require PyTorch and have separate local instructions.
+- The [six archives](evidence/) hold 60 original source, protocol, log and result files. `unpack.py` restores them to a new folder and never runs the experiments.
+- Some original scripts overwrite their outputs, so rerun them in a disposable copy.
+- The WR pilots need PyTorch and have their own instructions.
+- Some experiment IDs were reused in early notes. Go by the archive name plus the ID.
 
-The archive covers independent intelligence research only. Experiment identifiers have been reused across early conceptual notes and code. Prefer the archive name plus the experiment ID. Missing raw records remain explicitly marked. A scheduled run finishing does not establish that a study ran.
+</details>
 
-## How to add a result
+<details>
+<summary><b>Add a result</b></summary>
 
-Before scoring, record the question, closest competing explanation, prediction, budget, split, outcome and stopping rule. Save a distinct protocol and raw results with seeds. Report every attempted run and cost, including failed checks. Update the question's decision and link the evidence. A new conclusion needs a fresh test. A historical reanalysis should say which earlier result it revisits.
+<br>
+
+1. **Before scoring,** write down the question, prediction, closest competing explanation, budget, data split, outcome and stopping rule.
+2. **Save** the protocol and raw results with their seeds.
+3. **Report every run** and its cost, including failed ones.
+4. **Update** the [question](QUESTIONS.md) and link the [evidence](EVIDENCE.md).
+
+A new conclusion needs a fresh test. A reanalysis should name the result it revisits.
+
+</details>
+
+## Join in
+
+Have an idea, or know a paper that already answers one of ours? [Open an issue](https://github.com/sturzael/intelligence-research/issues/new?template=idea.md). Rough is fine.
