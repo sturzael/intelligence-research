@@ -1,8 +1,20 @@
 # Ideas to explore
 
+[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+
 **Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/Wild-Interactive/intelligence-research/issues/new?template=idea.md)
 
 Everything below is a proposal. No runs are approved. The groups describe what a first test could establish.
+
+## Candidates after the literature review
+
+| Priority | Question | Decision |
+|---|---|---|
+| 1 · Teach me when you're wrong | Can successors learn to test an inherited rule when the world changes? | Combine The last founder, The retired expert and Inherited suspicion. |
+| 2 · Language and correction | Can a code speed up teaching while making errors harder to correct? | Extend Native speakers and Two islands. |
+| 3 · Instruments | Can a newcomer rebuild a useful measurement after the original breaks? | Refine the telescope experiment. |
+
+[Designs, controls and reasons to stop](LITERATURE-REVIEW.md). The original ideas below are retained for reference. Use The confident majority as a control. Keep replay, cost accounting and solver comparisons as methods.
 
 ## How does a learner discover something new?
 
