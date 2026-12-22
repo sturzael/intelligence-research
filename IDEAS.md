@@ -4,7 +4,7 @@
 
 **Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/Wild-Interactive/intelligence-research/issues/new?template=idea.md)
 
-Everything below is a proposal. No runs are approved. The groups describe what a first test could establish.
+[PLAN.md](PLAN.md) owns the work queue. B01-A is the first development check when the loop resumes. The rest of this register is a backlog.
 
 ## One proposed build and two possible follow-ups
 
