@@ -8,7 +8,9 @@ Imagine a small island where agents must work out which crops grow where. They c
 
 ## Native speakers
 
-Would a group learn faster if it could invent its own way of describing the island? For instance, one symbol might express “this crop survives a cold night only if the soil is dry”. Can a newcomer use that symbol in a combination nobody has tried?
+Separate two questions. **Will a code emerge?** Begin with independently initialised learners trained from scratch. Give one the soil readings and the other the weather forecast. Reward the harvest alone. Give them an empty channel with arbitrary symbols. Compare with a blocked channel and a world where both already see everything. Shuffle messages across trials at test time. A drop in harvests suggests the messages carry useful information. It doesn't establish a language with grammar.
+
+**Can someone else learn the code?** Would a group learn faster if it could invent its own way of describing the island? For instance, one symbol might express “this crop survives a cold night only if the soil is dry”. Can a newcomer use that symbol in a combination nobody has tried?
 
 Compare ordinary language, a fixed table of measurements, invented symbols, continuous neural messages and an agent-chosen format that can change over time. Use learners that support the relevant channels. Count the cost of learning a decoder and limit message size in bits, including numerical precision. Start with language and the fixed table before adding the harder comparisons.
 
@@ -42,8 +44,8 @@ How many failed harvests pass before the group checks the advice? Keep a stable-
 
 Let two groups develop conventions independently, then swap one member. Compare a shared dictionary, a demonstration and a short period of joint work at equal cost. Can the visitor teach a useful discovery to the host group? Test the hosts again after the visitor leaves. Track both successful transfers and mistakes caused by familiar symbols with different meanings.
 
-## What to try first
+## Which question comes first?
 
-Start with **the confident majority**. A tiny simulation can separate copied evidence from independent confirmation. Then try **the last founder** with a fixed language before changing how agents communicate. That gives Native speakers a fair comparison.
+For behaviour in existing models, start with **the confident majority**. A tiny simulation can separate copied evidence from independent confirmation. For emergence, start with the split observations in **Native speakers**. For cumulative learning, try **the last founder** with a fixed language before changing how agents communicate. That gives Native speakers a fair comparison.
 
 Before any run, check prior work, freeze the scoring rules and reserve unseen worlds. Match total compute across the whole group, including communication, tool creation and teaching. Use independent worlds as repetitions. Record failures and costs alongside wins. A group improving at farming alone would leave recursive self-improvement an open question.
