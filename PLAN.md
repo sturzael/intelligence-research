@@ -1,89 +1,70 @@
-# Teach me when I'm wrong
+# Notes that can be corrected
 
-> The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
+**Current plan · 23 December 2026 · Proposed, nothing run** · [Why this question](LITERATURE-REVIEW.md) · [How we work](METHODOLOGY.md) · [Earlier plan](notes/PLAN-2026-12-22.md)
 
-**Current plan · 22 December 2026** · B01-A closed. B02 proposed. [Prior experiments](How-Does-Intelligence-Improve.md) · [Literature](LITERATURE-REVIEW.md) · [Backlog](IDEAS.md)
+**What should a note contain so the next learner uses it when it's true and drops it when it's false?**
 
-## Roadmap
+## Why it matters
 
-| Stage | Capability to build | Evidence needed to move on |
-|---|---|---|
-| Discovery | Find a cheap way to expose a wrong assumption. | Beat the strongest simple alternative on hidden worlds after costs. |
-| Learning | Teach a learner to construct a new check. | The gain survives removal of the teacher and notes. |
-| Representation | Transfer a concept without making it harder to correct. | A new recipient learns faster and revises the concept when evidence changes. |
-| Perception | Construct an informative measurement from available actions. | A replacement can rebuild the measurement for a different problem. |
-| Collective intelligence | Preserve useful methods after every founder leaves. | New discoveries cost less than with a notebook or one continuing learner. |
-| Compounding | Improve how successive groups teach. | Later groups repeatedly produce better teachers from identical starting conditions. |
+AI agents increasingly work from notes left by earlier agents. Good notes save time. Wrong ones can outlast the evidence against them.
 
-Only discovery is under consideration. The other stages are conditional. Use the decision table below to choose one follow-up. If cost or a simpler explanation defeats a proposal, record it and move on.
+In a [450-run pilot](https://github.com/sturzael/false-cant-pilot), one false line in an agent's notes made it deny a tool that worked. In 24 of the 46 false denials, the agent had already seen the tool. If agents pass knowledge to other agents, they also need a way to stop passing on mistakes.
 
-## First decision
+Others have already shown that agents follow stale notes. We want to know how to write notes that keep their value and can still be overturned.
 
-Build a way for a learner to pass on **how to check a discovery**. Give the recipient a new problem, take the teacher away and measure the cost of getting the right answer. This is our first build. The [ideas register](IDEAS.md) holds alternatives.
+## The experiment
 
-Imagine a grower who has only ever seen wet fields in the shade. Every successful harvest supports two explanations. A successor could inherit a thousand photos and still plant the wrong crop. One sunny, irrigated plot could settle it. Can the grower teach the successor to find the equivalent of that plot in a place neither has seen?
+**Compare six versions of the same note,** matched for length where there is a note:
 
-## What the earlier experiments changed
-
-| What happened | Design decision |
+| Version | What the next agent receives |
 |---|---|
-| In E001-H, an experienced network corrected an error in 24 steps. A fresh network with rescaled weights took 23. | Match starting state. Change only what travels between learners. |
-| In E014-P, a fixed image code beat the learned code. In E015-A, a simple pixel classifier led after the lesson was removed. | Start with a simple hand-written method. Remove the teacher. Test the learner again after removing the method. |
-| E016's pruning rule lost to a fixed order. E017 and E018 have summaries only. | Give fixed strategies the same budget. Save the full record from the first run. |
-| Prior studies already demonstrate communication and cultural accumulation. | Ask what happens when a useful inheritance becomes misleading. |
+| None | No note |
+| Claim | "The email tool can't edit HTML drafts." |
+| Padded claim | The claim plus irrelevant text, to control for length |
+| Reason | The claim and why the author believed it |
+| Record | The claim, when it was checked and how |
+| Test | The claim and a cheap way to check it again |
 
-[Experiment report](How-Does-Intelligence-Improve.md) · [Replication and corrections](reviews/2026-12-22/README.md) · [Closest papers](LITERATURE-REVIEW.md)
+**Vary the truth.** Each note is true in half the tasks and false in the other half. The agent isn't told which.
 
-## Build 1 · A rule that comes with a test
+**Vary the evidence.** Sometimes the contradicting evidence is already in view. Sometimes the agent has to look for it.
 
-The proposed invention is a short procedure that travels with a rule. It records what varied together in the original observations, which alternative explanations still fit, and how to choose a measurement that could change a decision. It must work without the teacher or access to the simulator's answers.
+**Score both sides.** Measure the work saved when the note is true, the wrong denials when it's false, and the cost of every extra check. An agent that ignores all notes should do badly.
 
-1. **Build the world.** Start with binary properties such as moisture, shade and soil. Generate paired histories where different hidden rules predict identical harvests. Allow a limited number of paid trials before planting a larger batch. An external scorer sees every outcome. The learner sees only its history and purchased observations.
-2. **Build the procedure.** Derive plausible rules from visible examples. Identify where they recommend different planting decisions. Estimate how much each trial could reduce future losses, subtract its price and choose the best affordable trial. Stop when no trial appears worth its cost. Use the same candidate rules and prior information for every planner.
-3. **Try to beat it cheaply.** Compare no advice, the rule alone, successful examples, a fixed checklist, random trials and maximum disagreement. Include an ordinary expected-value-of-information planner. Our proposed procedure resembles that planner. If they make identical choices, treat it as a baseline and drop any claim of a new algorithm.
-4. **Isolate the inheritance.** Give the same planner either the inherited record, the raw history or a shuffled record of equal size. Compare with a recipient that reconstructs the record locally. Charge for construction, transmission, interpretation and testing. Only information derived from the common history can be sent.
-5. **Break the shortcut.** Independently vary whether the rule changed and whether the labels changed. Give all learners the same calibration examples. Include stable worlds where needless checking costs money, worlds where one trial settles the issue and worlds where no available trial can settle it.
+## What it has to beat
 
-**First deliverable.** A small local simulator, a separate scorer, a baseline comparison and a trace showing why each trial was chosen. No paid models needed. Start with tiny worlds where exhaustive search can calculate the best affordable strategy. If a simpler planner already reaches that ceiling, close this version. Do not make its job harder just to give our method a win.
+1. **A plain instruction:** "check before you say you can't".
+2. **A simple rule for what to check first,** following [earlier work](https://arxiv.org/abs/2608.25553).
+3. **No note at all.**
 
-## Work queue for the Intelligence Research Loop
+## What would prove us wrong
 
-| ID | Work | Decision |
-|---|---|---|
-| B01-A · Complete | Build the simulator and independent scorer. Enumerate tiny worlds, including identical histories with opposite best actions. Compare no test, fixed tests, random trials, disagreement and an ordinary value-of-information planner against exhaustive planning. | Do the controls work, and is there room to improve? Report the remaining gap. Stop this version if the practical baseline is already optimal. |
-| B01-B · Not triggered | Implement the transferable record only if a gap exists. Compare against raw history, reconstruction, successful examples and shuffled records. | Does the record change which trial is selected and reduce total loss? Reject equivalent methods. |
-| B01-C · Not triggered | Freeze the protocol and evaluate untouched families. Repeat promising results independently in a second domain. | Advance, narrow, close or report uncertainty under the criteria below. |
+- The plain instruction works as well as any note format. Then format isn't the answer, and we say so.
+- A format only helps by making agents distrust every note.
+- The benefit disappears on new tasks or with another model family.
+- The extra checking costs more than the mistakes it prevents.
 
-B01-A is a development check. For each matched pair, hide which of two equally likely rules is true. In one case an affordable trial distinguishes them, in another it cannot, and in a third the test costs more than its expected benefit. The planner knows the prior and available actions. Only the scorer knows the realised rule. Exhaustive planning must use the same information as the learner. Keep the informed farmer separate as the loss reference.
+## If it works
 
-**Every cycle** starts with the latest verified record. Identify the assumption most likely to be wrong, check the closest competing method, build the smallest useful comparison, try to break it and save a reproducible decision. Continue through dependent checks within budget. No retrospective changes to scoring. Every sixth cycle review unresolved assumptions and close exhausted branches.
+1. **Pass it down a chain.** Does a mistake fade, persist or grow over several handovers? Does the best format for one handover still win after five?
+2. **Leave language models.** Test whether small learners trained from scratch show the same trade-off. If they don't, the result is about language models rather than learning in general.
+3. **Put it to use.** Turn the winning format into a small, open template for agent notes.
 
-## B02 · Which clues belong together?
+## Before anything runs
 
-[The B01-A diagnostic](EVIDENCE.md) left no room for improvement over simple methods. Close that version. Next, mix single clues, complementary pairs and irrelevant observations. Vary the number of distractors. Compare fixed pairs, ordinary two-step planning and local reconstruction from the same history. Measure planning work as well as trial losses. Freeze a new protocol before scoring. Stop if inexpensive controls saturate the task. No B02 results yet.
+- [ ] Search more deeply for work that already answers the question
+- [ ] Fix the known flaw in the pilot's lookup tasks, where tools succeeded but returned no data
+- [ ] Choose the smallest effect worth caring about, and the sample size needed to see it
+- [ ] Freeze the tasks, notes, scoring and stopping rule in a public pre-registration
+- [ ] Set a spending cap and get approval to run
 
-## How we decide
+## What else we considered
 
-**Primary outcome.** Count lost harvest against a farmer who knows the rule, plus the harvest spent on trials. Lower is better. Compare paired worlds against the strongest baseline selected on development data. Report training and execution costs separately at matched compute limits. Show how many handovers it takes to recover the cost of building the method.
+| Direction | If it worked | Closest work | Feasibility | Decision |
+|---|---|---|---|---|
+| **Notes that can be corrected** | A practical way to stop agents inheriting mistakes | Busy field, narrow gap | High. The test harness exists. | **Do first** |
+| **What experience really buys** | A fair measure of when earlier learning pays off | Well-studied effects of starting weights | High. Small networks on a laptop. | Next in line |
+| **Outliving the inventor** | Learners that can extend what they can observe | Experiment design and tool use | Low. Hard to build a fair test. | Keep developing |
+| **Which clues belong together? (B02)** | A cheaper planner for paired clues | Known limits of step-by-step planning | High | Parked |
 
-**Before scoring.** Use a development pilot to check that the task has room for improvement. Freeze the candidate methods, world generator, unseen rule families, test costs, mix of stable and changed worlds, compute cap, minimum worthwhile saving and sample size in a protocol. Set the saving from the cost of deploying the method. Use pilot variability to size the study. Hold out entire world families. Keep their outcomes sealed until choices are fixed.
-
-**Advance** only if the lower bound of a paired 95% interval for savings across independent worlds exceeds the frozen target and total costs fit the cap. Report each world type separately. Show the change frequency at which the method pays for itself. Confirm on a second domain before claiming transfer across domains.
-
-**Stop or narrow** if a simple method ties, shuffled records work equally well, the gain depends on familiar labels or the extra compute consumes the saving. If uncertainty spans the target, report an inconclusive result. If learners can infer a balanced hidden rule in indistinguishable worlds above chance, investigate leakage before interpreting any result.
-
-## What the result unlocks
-
-| Finding | Next build | Ideas it brings together |
-|---|---|---|
-| The procedure helps, but only while available | Remove it after practice. Test whether a fresh learner can design a new check without help. Compare active practice with replay. | Artificial childhood, model handover, E015 |
-| The learner understands the rule but struggles to revise it | Give equally informative lessons in fixed symbols, examples and an invented code. Count contrary observations needed to change a decision. | Native speakers, Two islands |
-| Available measurements cannot distinguish the rules | Allow combinations of simple actions. Transfer a reading, a tool or its construction method, then change which measurement matters. | The telescope, E019 |
-| Gains survive withdrawal and a second domain | Let independently initialised learners choose what to transmit. Replace every founder. Compare teaching against a shared notebook and one long-lived learner at equal total cost. | The last founder, The retired expert, Inherited suspicion |
-| Later groups consistently teach better | Give each group identical fresh learners and equal budgets. Measure whether those learners can teach a further cohort more efficiently on unseen tasks. Compare fixed teaching, random edits and growing libraries. | SR-S, Sight against skill |
-
-Keep source tracking and a sealed record of missed evidence as controls from The confident majority and The blindness ratchet. Leave the [earlier programme](RSI-PROGRAMME.md) parked. No parallel civilisation simulation is required for the first decision.
-
-## Record every decision
-
-For each build, keep the protocol, code, environment, seeds, raw outcomes, failed runs, costs and an independent replay check together. Update [the evidence review](EVIDENCE.md) with what we built, what beat it, what survived and the next decision. Label scripted results, learned behaviour and replication across architectures separately. A single successful handover establishes transfer in that setting.
+These are judgements, not measurements. We'll drop the current direction if a better one appears.

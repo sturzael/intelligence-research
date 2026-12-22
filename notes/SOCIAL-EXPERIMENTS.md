@@ -1,6 +1,6 @@
 # What can a group of AIs learn together?
 
-[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+[22 December literature review and revised priorities](../LITERATURE-REVIEW.md)
 
 Research ideas · No runs approved. The names describe behaviours we can measure. We don't need to assume the agents have human motives.
 
@@ -18,7 +18,7 @@ Compare ordinary language, a fixed table of measurements, invented symbols, cont
 
 Test familiar partners, a newcomer with a small teaching budget and an isolated learner after messages disappear. Score correct predictions on unseen combinations and the cost of learning a new island. If only the original pair benefits, we have evidence of coordination. Teaching a stranger is a separate achievement.
 
-[Our earlier digit experiment](How-Does-Intelligence-Improve.md) gives us a reason to keep the simple baseline. A fixed image code beat the learnt code even after calibration.
+[Our earlier digit experiment](../How-Does-Intelligence-Improve.md) gives us a reason to keep the simple baseline. A fixed image code beat the learnt code even after calibration.
 
 ## Artificial childhood
 
@@ -48,6 +48,6 @@ Let two groups develop conventions independently, then swap one member. Compare 
 
 ## Which question comes first?
 
-Start with [Teach me when you’re wrong](LITERATURE-REVIEW.md). The confident majority now serves as a control because closely related work already tested repeated evidence.
+Start with [Teach me when you’re wrong](../LITERATURE-REVIEW.md). The confident majority now serves as a control because closely related work already tested repeated evidence.
 
 Before any run, check prior work, freeze the scoring rules and reserve unseen worlds. Match total compute across the whole group, including communication, tool creation and teaching. Use independent worlds as repetitions. Record failures and costs alongside wins. A group improving at farming alone would leave recursive self-improvement an open question.

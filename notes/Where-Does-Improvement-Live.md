@@ -1,6 +1,6 @@
 # Where does improvement live?
 
-Private brainstorming note · 21 December 2026 · No experiment run
+Brainstorming note · 21 December 2026 · No experiment run
 
 **Can a system learn to notice what its own infrastructure has been hiding, and can the next model inherit that ability?**
 

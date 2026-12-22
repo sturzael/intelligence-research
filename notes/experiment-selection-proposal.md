@@ -1,6 +1,6 @@
 # E016 · Can experience eliminate experiments safely?
 
-**Original proposal.** [E016-A](E016/README.md) tested this idea. A fixed order cost less and succeeded more often. We retired this pruning rule.
+**Original proposal.** [E016-A](../E016/README.md) tested this idea. A fixed order cost less and succeeded more often. We retired this pruning rule.
 
 Can a research process avoid costly trials without excluding the rare method that would win? A record of past failures might help or might systematically hide the next discovery.
 

@@ -4,35 +4,32 @@
 
 **Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/sturzael/intelligence-research/issues/new?template=idea.md)
 
-[PLAN.md](PLAN.md) owns the work queue. B01-A closed at the baseline ceiling. B02 is the proposed follow-up. The rest of this register is a backlog.
+The [current plan](PLAN.md) decides what we work on. Everything here is a backlog, and nothing in it is approved to run.
 
-## One proposed build and two possible follow-ups
+## Where we're putting our effort
 
-[Current research plan · Teach me when I’m wrong](PLAN.md). Check for headroom in B02 before testing handover. Choose a follow-up based on what fails.
-
-| Candidate | Question | Decision |
+| Direction | Question | Status |
 |---|---|---|
-| 1 · Teach me when you're wrong | Can successors learn to test an inherited rule when the world changes? | Combine The last founder, The retired expert and Inherited suspicion. |
-| If correction fails · Language and correction | Can a code speed up teaching while making errors harder to correct? | Extend Native speakers and Two islands. |
-| If observation fails · Instruments | Can a newcomer rebuild a useful measurement after the original breaks? | Refine the telescope experiment. |
-
-[Designs, controls and reasons to stop](LITERATURE-REVIEW.md). The original ideas below are retained for reference. Use The confident majority as a control. Keep replay, cost accounting and solver comparisons as methods.
+| **Notes that can be corrected** | What should a note contain so the next learner uses it when it's true and drops it when it's false? | Current focus. Combines The last founder, The retired expert and Inherited suspicion. |
+| **What experience really buys** | Once starting weight size is matched, does earlier learning still make the next correction cheaper? | Strong alternative. Follows our own [corrected result](reviews/2026-12-22/README.md). |
+| **Outliving the inventor** | Can a newcomer rebuild a useful measurement after the original stops working? | Bigger bet. Refines the telescope experiment. |
+| **Which clues belong together? (B02)** | How cheaply can a learner spot clues that only help as a pair? | Parked. We expect it to confirm a known weakness of step-by-step planners. |
 
 ## How does a learner discover something new?
 
 | Idea | Question | Comparison |
 |---|---|---|
-| [Artificial childhood](SOCIAL-EXPERIMENTS.md#artificial-childhood) | Does choosing what to investigate help a learner tackle a new problem? | Choose experiments or watch an exact replay. |
+| [Artificial childhood](notes/SOCIAL-EXPERIMENTS.md#artificial-childhood) | Does choosing what to investigate help a learner tackle a new problem? | Choose experiments or watch an exact replay. |
 | The telescope experiment | Can a learner invent a way to measure something it previously missed? | Draft interpretation, still needs a protocol. Compare with an equally costly ready-made instrument. |
-| [Native speakers](SOCIAL-EXPERIMENTS.md#native-speakers) | When do learners invent a useful shared code? | Vary who sees what. Shuffle messages to check whether they matter. |
+| [Native speakers](notes/SOCIAL-EXPERIMENTS.md#native-speakers) | When do learners invent a useful shared code? | Vary who sees what. Shuffle messages to check whether they matter. |
 
 ## What survives when the learners change?
 
 | Idea | Question | Comparison |
 |---|---|---|
-| [Two islands](SOCIAL-EXPERIMENTS.md#two-islands) | Can two groups with different conventions exchange a discovery? | Test hosts after a visitor leaves, with and without a demonstration. |
-| [The last founder](SOCIAL-EXPERIMENTS.md#the-last-founder) | Do newcomers make fresh discoveries faster after every founder leaves? | Compare teaching, inherited notes, starting over and one continuing learner. |
-| [Model handover](Where-Does-Improvement-Live.md) | Can a replacement discover new kinds of missing evidence? | Pass on examples, checks or a way to invent checks. Overlaps with Inherited suspicion below. |
+| [Two islands](notes/SOCIAL-EXPERIMENTS.md#two-islands) | Can two groups with different conventions exchange a discovery? | Test hosts after a visitor leaves, with and without a demonstration. |
+| [The last founder](notes/SOCIAL-EXPERIMENTS.md#the-last-founder) | Do newcomers make fresh discoveries faster after every founder leaves? | Compare teaching, inherited notes, starting over and one continuing learner. |
+| [Model handover](notes/Where-Does-Improvement-Live.md) | Can a replacement discover new kinds of missing evidence? | Pass on examples, checks or a way to invent checks. Overlaps with Inherited suspicion below. |
 
 ## How does a group decide whom to trust?
 
@@ -40,8 +37,8 @@ These are behavioural tests. With pretrained models, report results separately f
 
 | Idea | Question | Comparison |
 |---|---|---|
-| [The confident majority](SOCIAL-EXPERIMENTS.md#the-confident-majority) | Does a group count one observation four times? | Four copies versus four independent observations, with sources shown or hidden. |
-| [The retired expert](SOCIAL-EXPERIMENTS.md#the-retired-expert) | How quickly does a group stop following advice that has become unreliable? | Keep advice fixed and vary reputation and environmental change. |
+| [The confident majority](notes/SOCIAL-EXPERIMENTS.md#the-confident-majority) | Does a group count one observation four times? | Four copies versus four independent observations, with sources shown or hidden. |
+| [The retired expert](notes/SOCIAL-EXPERIMENTS.md#the-retired-expert) | How quickly does a group stop following advice that has become unreliable? | Keep advice fixed and vary reputation and environmental change. |
 
 ## Can experience lower the cost of the next discovery?
 
@@ -52,7 +49,7 @@ These are behavioural tests. With pretrained models, report results separately f
 
 ## Parked after the first literature review
 
-The [RSI programme](RSI-PROGRAMME.md) judged these insufficiently novel on their own. Keep them as comparisons until we identify a distinct prediction.
+The [RSI programme](notes/RSI-PROGRAMME.md) judged these insufficiently novel on their own. Keep them as comparisons until we identify a distinct prediction.
 
 - **The blindness ratchet** — Can better internal scores conceal more missed events?
 - **Sight against skill** — Does improving access to evidence help more than improving how the solver uses it?

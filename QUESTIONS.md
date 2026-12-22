@@ -1,16 +1,19 @@
 # Research questions
 
-[Current research plan · Teach me when I’m wrong](PLAN.md)
+[Current plan](PLAN.md) · [How we work](METHODOLOGY.md)
 
 [22 December literature review and revised priorities](LITERATURE-REVIEW.md)
 
-**Which conditions help a learner discover a rule, pass it on and make the next discovery cheaper?**
+**What are the minimum conditions for intelligence to emerge, accumulate and correct itself, whatever it is built from?**
+
+That is the long-range question. The [current plan](PLAN.md) works on one part of it: **how can a learner correct what it inherits?**
 
 A model can do well at one of these and fail at the others. We can test each separately.
 
 | Question | What would convince us? | What could fool us? |
 |---|---|---|
 | How does a useful behaviour emerge? | Learners trained from scratch develop it repeatedly. Removing the proposed cause reduces it on new tasks. | A pretrained model already knows the behaviour, or the reward explicitly demands it. |
+| **Can a learner correct what it inherits?** (current focus) | The same note helps when it is true and is dropped when it is false, at a fair cost, on tasks nobody tuned for. | The learner simply ignores notes, or a one-line reminder to check does just as well. |
 | What carries knowledge between learners? | A fresh learner uses a lesson on an unfamiliar problem after the teacher leaves. | A familiar partner can decode the message, or the answer was in the notes. |
 | Does discovery get cheaper over generations? | Later generations reach the same standard on fresh, equally difficult problems at lower total cost. | Easier tasks, hidden teaching costs or a single early improvement. |
 | Does the ability to improve itself improve? | Given identical fresh starting systems and budgets, later improvers repeatedly produce better successors than earlier ones and fixed alternatives. | A stronger starting solver or a larger inherited library. |

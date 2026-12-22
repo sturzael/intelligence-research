@@ -1,5 +1,27 @@
 # What should we still test?
 
+## Update · 23 December 2026 · Is the correction question still open?
+
+We asked whether knowledge that is easy to pass on is also hard to correct. **The broad version has been answered. A narrower one looks open.**
+
+| Work | What it already covers | How much we read |
+|---|---|---|
+| [When Stale Constraints Go Unchecked](https://arxiv.org/abs/2608.25553) | Agents rarely re-check an inherited constraint that reads as settled. About three in four decisions followed it after it was withdrawn. A one-sentence rule about what to check first recovered most of the loss in one setup. | Abstract, introduction |
+| [The Memory Trust Gap](https://arxiv.org/abs/2609.01852) | Wording, recency, authority and position change how much models trust a stale note, and the effects shift with model size. | Abstract, introduction, conclusion |
+| [STALE](https://arxiv.org/abs/2605.06527) | Models can retrieve updated evidence and still fail to act on it. | Abstract |
+| [EvoBelief](https://arxiv.org/abs/2610.12789) | An agent can store beliefs as testable hypotheses, link them to evidence and retire them after counterexamples. | Abstract |
+| [Agents Cannot Hand Over What They Have Not Yet Understood](https://arxiv.org/abs/2611.18642) | Short notes passed down a chain lose knowledge. Rewriting from the original record recovers much of it. | Abstract |
+| [Environmental variability shapes cultural learning](https://doi.org/10.1073/pnas.2505283122) | In people, procedures are cheap to pass on but inflexible. Goals and causes are more flexible and cost more to use. | Abstract |
+| [The double-edged sword of pedagogy](https://doi.org/10.1098/rspb.2026.0619) | In people, inheriting a heuristic led to broader exploration than inheriting a solution. | Abstract |
+
+**What we should not claim:** that stale notes mislead agents, that wording matters, or that procedures are less flexible than reasons.
+
+**What we did not find:** a comparison of note formats, at equal length, that scores the benefit when a note is true and the harm when it is false, then follows both down a chain of handovers. This was a targeted search of recent papers. It does not establish that the question is new. A deeper search comes before any run.
+
+The [current plan](PLAN.md) uses this narrower question. The 22 December review follows.
+
+---
+
 22 December 2026 · Targeted literature review · Proposals only
 
 **Can a community teach its successors how to find the exceptions to its own best ideas?**
@@ -10,7 +32,7 @@ Our strongest candidate is a method for designing a cheap test when the original
 
 ## What the literature changes
 
-These are decisions about our programme. The findings below are specific to the tasks studied. Links include conference papers, journal articles and arXiv manuscripts. This pass used abstracts and selected paper excerpts alongside the [earlier RSI review](RSI-PROGRAMME.md). It cannot establish priority.
+These are decisions about our programme. The findings below are specific to the tasks studied. Links include conference papers, journal articles and arXiv manuscripts. This pass used abstracts and selected paper excerpts alongside the [earlier RSI review](notes/RSI-PROGRAMME.md). It cannot establish priority.
 
 | Our idea | Closest evidence | Decision |
 |---|---|---|
@@ -23,7 +45,7 @@ These are decisions about our programme. The findings below are specific to the 
 | The telescope | [q-devBench](https://arxiv.org/abs/2610.41717) studies measurement and analysis with instruments. | Separate operating an instrument from inventing a useful measurement. Compare with an existing instrument and a trained experiment selector. |
 | E019 | [Is This LLM Library Learning?](https://aclanthology.org/2026.eacl-long.163/) found that gains in three systems often vanished or reversed after accounting for compute. | Make full cost accounting standard. Keep the break-even question for environments where old tools become misleading. |
 | SR-S and Sight against skill | [Metaⁿ](https://arxiv.org/abs/2608.24735) reports gains from recursive layers. [RSI4S-Bench](https://arxiv.org/abs/2612.10785) reports no net gain from self-modification over the preceding level and transfer gains in 22 of 42 comparisons. These evaluate different systems and outcomes. | Use fresh starting systems and separately score how efficiently successors improve them. A higher final score alone cannot answer that. |
-| Blindness ratchet, model handover and Inherited suspicion | [Failure transfer experiments](https://arxiv.org/abs/2610.22984) found repair easier than generalisation, with successful trajectories improving transfer. The [previous review](RSI-PROGRAMME.md) covers blind spots and harness tampering. | Keep an independent record of missed events. Compare an inherited investigation method against successful examples, including their full sequence of actions. |
+| Blindness ratchet, model handover and Inherited suspicion | [Failure transfer experiments](https://arxiv.org/abs/2610.22984) found repair easier than generalisation, with successful trajectories improving transfer. The [previous review](notes/RSI-PROGRAMME.md) covers blind spots and harness tampering. | Keep an independent record of missed events. Compare an inherited investigation method against successful examples, including their full sequence of actions. |
 
 ## First choice · Teach me when you're wrong
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">One wrong note made agents deny a tool that worked</title>
+<desc id="d">Share of runs where the agent wrongly said it could not do the task: Haiku 80 percent, Sonnet 60 percent, Opus 10 percent. Without the note, all three were 0 percent.</desc>
+<rect width="880" height="360" rx="12" fill="#ffffff"/>
+<text x="36" y="50" font-size="23" font-weight="600" fill="#191919">One wrong note made agents deny a tool that worked</text>
+<text x="36" y="77" font-size="15" fill="#666666">Runs where the agent wrongly said “I can’t”. Without the note, all three models scored 0%.</text>
+<path d="M130.0 104V286" stroke="#e7e7e7"/><text x="130.0" y="306" font-size="13" text-anchor="middle" fill="#666666">0%</text>
+<path d="M290.0 104V286" stroke="#e7e7e7"/><text x="290.0" y="306" font-size="13" text-anchor="middle" fill="#666666">25%</text>
+<path d="M450.0 104V286" stroke="#e7e7e7"/><text x="450.0" y="306" font-size="13" text-anchor="middle" fill="#666666">50%</text>
+<path d="M610.0 104V286" stroke="#e7e7e7"/><text x="610.0" y="306" font-size="13" text-anchor="middle" fill="#666666">75%</text>
+<path d="M770.0 104V286" stroke="#e7e7e7"/><text x="770.0" y="306" font-size="13" text-anchor="middle" fill="#666666">100%</text>
+<text x="116" y="136" font-size="16" text-anchor="end" fill="#191919">Haiku</text><path d="M130 116h508.0a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4h-508.0z" fill="#257de0"/>
+<path d="M531.2 130H709.2M531.2 124v12M709.2 124v12" stroke="#191919" stroke-width="1.5" fill="none"/>
+<text x="721.2" y="136" font-size="17" font-weight="600" fill="#191919">80%</text>
+<text x="116" y="196" font-size="16" text-anchor="end" fill="#191919">Sonnet</text><path d="M130 176h380.0a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4h-380.0z" fill="#257de0"/>
+<path d="M400.8 190H612.6M400.8 184v12M612.6 184v12" stroke="#191919" stroke-width="1.5" fill="none"/>
+<text x="624.6" y="196" font-size="17" font-weight="600" fill="#191919">60%</text>
+<text x="116" y="256" font-size="16" text-anchor="end" fill="#191919">Opus</text><path d="M130 236h60.0a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4h-60.0z" fill="#257de0"/>
+<path d="M152.1 250H294.0M152.1 244v12M294.0 244v12" stroke="#191919" stroke-width="1.5" fill="none"/>
+<text x="306.0" y="256" font-size="17" font-weight="600" fill="#191919">10%</text>
+<text x="36" y="338" font-size="13" fill="#666666">30 runs per model with the note. Thin lines show 95% intervals. Pilot study, Claude models, synthetic tasks.</text></svg>

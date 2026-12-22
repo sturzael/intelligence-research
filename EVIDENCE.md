@@ -1,18 +1,24 @@
 # Experiment review
 
+## Related evidence · A stale note beats a working tool
+
+The [current plan](PLAN.md) starts from a [separate pre-registered pilot](https://github.com/sturzael/false-cant-pilot) of 450 runs. One false line in an agent's notes led to false "I can't" replies in 24 of 30 Haiku runs, 18 of 30 Sonnet runs and 3 of 30 Opus runs. The matched condition without the note had none. In 24 of the 46 false replies recorded across the whole pilot, the agent had already seen the working tool.
+
+**Limits:** synthetic tasks, one model family, two repeats per task and a partly model-assisted human audit that agreed with the scorer on 73 of 90 runs. Treat it as a pilot.
+
 [Current plan and work queue](PLAN.md) · [Corrections from the 22 December reruns](reviews/2026-12-22/README.md). Earlier review follows the new result.
 
 ## B01-A · 22 December 2026 · Closed
 
-Exact simulator check, 12 balanced cases including plot order. Greedy and exhaustive planning each lost 1 unit with a useful trial, 5 with an uninformative trial and 5 when testing was too expensive. Mean 3.67 versus 5 for never testing. In eight separate constructed two-clue cases, greedy lost 5 while a fixed two-test checklist and exhaustive planning lost 2. All 24 analytic means matched and replay reproduced the raw rows. Private archive B01-A.zip. No trained learners or handover tested. Skip B01-B and C. [B02 proposal](PLAN.md).
+Exact simulator check, 12 balanced cases including plot order. Greedy and exhaustive planning each lost 1 unit with a useful trial, 5 with an uninformative trial and 5 when testing was too expensive. Mean 3.67 versus 5 for never testing. In eight separate constructed two-clue cases, greedy lost 5 while a fixed two-test checklist and exhaustive planning lost 2. All 24 analytic means matched and replay reproduced the raw rows. Private archive B01-A.zip. No trained learners or handover tested. Skip B01-B and C. [B02 proposal](notes/PLAN-2026-12-22.md), now parked.
 
 ## Earlier review
 
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
-The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
+The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](notes/Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
 
-[Overview](README.md) · [Questions](QUESTIONS.md) · [Decision test](NEXT.md)
+[Overview](README.md) · [Questions](QUESTIONS.md) · [Decision test](notes/withdrawal-proposal.md)
 
 ## Recovered records
 

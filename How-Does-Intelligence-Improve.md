@@ -235,4 +235,4 @@ The experiment names are there so the work can be traced. Related variants are g
 - **Earlier research notes** supply the remaining intermediate findings, including E017 and E018. Some original files are missing. These findings carry less weight until they can be independently checked.
 - **Ideas on paper** include E019, the self-rewriting solver and the model handover experiment. No experiment was launched for this report.
 
-[Research archive](README.md) · [E016 experiment record](E016/README.md) · [Where does improvement live?](Where-Does-Improvement-Live.md)
+[Research archive](README.md) · [E016 experiment record](E016/README.md) · [Where does improvement live?](notes/Where-Does-Improvement-Live.md)

@@ -1,50 +1,63 @@
-# How quickly can intelligence improve intelligence?
+# How can intelligence correct what it inherits?
 
-Small, reproducible experiments on how learners get better, and whether one learner can make the next one better still.
+Small, reproducible experiments on how learners improve, pass on what they know and escape their own mistakes.
 
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
-**[Read the report](How-Does-Intelligence-Improve.md)** · **[Current plan](PLAN.md)** · **[Ideas](IDEAS.md)** · **[Evidence](EVIDENCE.md)**
+**[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
+
+## The problem
+
+AI agents increasingly rely on notes left by earlier agents. We gave agents a working tool and one wrong note saying it couldn't do the job.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stale-note-dark.svg">
+  <img alt="Share of runs where the agent wrongly said it could not do the task: Haiku 80%, Sonnet 60%, Opus 10%. Without the note, all three were 0%." src="assets/stale-note-light.svg" width="100%">
+</picture>
+
+In just over half of the false denials, the agent had already seen the tool that worked. This comes from our [450-run pre-registered pilot](https://github.com/sturzael/false-cant-pilot), which grew out of a failure in a real AI agent.
+
+## What we're asking next
+
+**What should a note contain so the next learner uses it when it's true and drops it when it's false?**
+
+Other researchers have already shown that agents trust stale notes. We want to find out which kinds of note keep their value and can still be overturned, then whether that holds down a chain of handovers. The [plan](PLAN.md) sets out the test, what it must beat and what would prove us wrong. **It hasn't been run yet.**
+
+## We try to break our own results
+
+One early experiment seemed to show that experience helps a network correct itself faster. Then we tried a network with no experience and larger starting weights.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
   <img alt="Median training steps to correct a mistake: 41 with no experience, 24 after 1,000 steps of experience, and 23 with no experience but starting weights scaled up." src="assets/experience-light.svg" width="100%">
 </picture>
 
-Experience looked like it made a network quicker to correct itself. Then a network with no experience, just larger starting weights, did it as quickly. A simple explanation matched the exciting one, so we [corrected the claim](reviews/2026-12-22/README.md).
+It did just as well, so we [corrected the claim](reviews/2026-12-22/README.md).
 
 ## What we've found so far
 
 | Question | Result | What it means |
 |---|---|---|
-| Does experience make mistakes cheaper to fix? | 24 steps with experience, 41 without, 23 with scaled-up weights | We can't credit experience until it beats the weight-size control. |
-| Can two networks invent a better code than a standard one? | Learned code 84.15%, simple fixed code 93.16% | A shared reference beat a private language in this test. |
+| Can one wrong note override a working tool? | False denials in 80%, 60% and 10% of runs across three models | Yes, in this pilot. It needs repeating with other models and more realistic tasks. |
+| Does experience make mistakes cheaper to fix? | 24 steps with experience, 41 without, 23 with larger starting weights | We can't credit experience until it beats that control. |
+| Can two networks invent a better code than a standard one? | Learned code 84.15%, simple fixed code 93.16% | A shared reference beat a private code in this test. |
 | Can ruling out methods help choose the next experiment? | 253 successes, against 260 for a fixed order | No evidence that it helps. The gap is within the noise. |
-| Can a planner choose which test to run? | A simple planner matched the best possible in the main check | That version is closed. Clues that only help together are harder. |
 
-These are small studies. **We have not shown compounding improvement**, where each generation makes the next one better at improving. The [evidence review](EVIDENCE.md) lists every result, including the failed ones and those with missing records.
-
-## What's next
-
-**[B02: which clues belong together?](PLAN.md)** A proposed test of how cheaply a learner can spot clues that are useless alone but decisive as a pair. If simple methods already solve it, we stop and move on.
-
-It is the first stage of a longer path:
-
-**Discovery** → Learning → Representation → Perception → Collective intelligence → Compounding
+These are small studies, and we don't claim a breakthrough. The [evidence review](EVIDENCE.md) includes the failed results and those with missing records.
 
 ## Find your way around
 
-| Start here | What's inside |
+| Page | What's inside |
 |---|---|
-| [Report](How-Does-Intelligence-Improve.md) | The full story of the experiments, in plain language |
-| [Plan](PLAN.md) | The current build, the work queue and the rules for stopping |
-| [Ideas](IDEAS.md) | Everything we might try, with links to the longer write-ups |
-| [Questions](QUESTIONS.md) | The open questions behind the work |
-| [Evidence](EVIDENCE.md) | Results, gaps and what each study can support |
-| [Literature review](LITERATURE-REVIEW.md) | The closest existing papers and what they already cover |
-| [22 December review](reviews/2026-12-22/README.md) | Reruns, extra checks and corrections |
+| [Plan](PLAN.md) | The current question, the test and the alternatives we considered |
+| [Evidence](EVIDENCE.md) | Every result, its limits and what it can support |
+| [Report](How-Does-Intelligence-Improve.md) | The story of the earlier experiments |
+| [Questions](QUESTIONS.md) | The bigger questions behind the work |
+| [Ideas](IDEAS.md) | Everything we might try |
+| [Literature review](LITERATURE-REVIEW.md) | What others have done, and how it changed our plans |
+| [How we work](METHODOLOGY.md) | Our principles, standards and use of AI |
 
-**Experiments with code and data:** [E015, removing the lesson](E015/README.md) · [E016, choosing the next experiment](E016/README.md) · [six earlier archives](evidence/)
+**Code and data:** [E015, removing the lesson](E015/README.md) · [E016, choosing the next experiment](E016/README.md) · [22 December reruns](reviews/2026-12-22/README.md) · [six earlier archives](evidence/) · [earlier notes](notes/README.md)
 
 <details>
 <summary><b>Rerun the earlier experiments</b></summary>
@@ -68,20 +81,8 @@ python plot.py
 
 </details>
 
-<details>
-<summary><b>Add a result</b></summary>
-
-<br>
-
-1. **Before scoring,** write down the question, prediction, closest competing explanation, budget, data split, outcome and stopping rule.
-2. **Save** the protocol and raw results with their seeds.
-3. **Report every run** and its cost, including failed ones.
-4. **Update** the [question](QUESTIONS.md) and link the [evidence](EVIDENCE.md).
-
-A new conclusion needs a fresh test. A reanalysis should name the result it revisits.
-
-</details>
-
 ## Join in
 
-Have an idea, or know a paper that already answers one of ours? [Open an issue](https://github.com/sturzael/intelligence-research/issues/new?template=idea.md). Rough is fine.
+Know a paper that already answers one of our questions, or have a better one? [Open an issue](https://github.com/sturzael/intelligence-research/issues/new?template=idea.md). Rough is fine.
+
+Created by [Elliot Sturzaker](https://github.com/sturzael), with substantial help from AI agents. [How AI is used](METHODOLOGY.md#how-ai-is-used).
