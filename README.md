@@ -1,5 +1,7 @@
 # How quickly can intelligence improve intelligence?
 
+[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
 [Research questions](QUESTIONS.md) · [Ideas and comparisons](IDEAS.md) · [RSI proposals](RSI-PROGRAMME.md)
