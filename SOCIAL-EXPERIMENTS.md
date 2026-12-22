@@ -1,5 +1,7 @@
 # What can a group of AIs learn together?
 
+[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+
 Research ideas · No runs approved. The names describe behaviours we can measure. We don't need to assume the agents have human motives.
 
 Imagine a small island where agents must work out which crops grow where. They can inspect soil, plant a seed, observe what happens and leave instructions. Each action costs something. Every few seasons, a new generation arrives. Sometimes the climate changes.
@@ -46,6 +48,6 @@ Let two groups develop conventions independently, then swap one member. Compare 
 
 ## Which question comes first?
 
-For behaviour in existing models, start with **the confident majority**. A tiny simulation can separate copied evidence from independent confirmation. For emergence, start with the split observations in **Native speakers**. For cumulative learning, try **the last founder** with a fixed language before changing how agents communicate. That gives Native speakers a fair comparison.
+Start with [Teach me when you’re wrong](LITERATURE-REVIEW.md). The confident majority now serves as a control because closely related work already tested repeated evidence.
 
 Before any run, check prior work, freeze the scoring rules and reserve unseen worlds. Match total compute across the whole group, including communication, tool creation and teaching. Use independent worlds as repetitions. Record failures and costs alongside wins. A group improving at farming alone would leave recursive self-improvement an open question.
