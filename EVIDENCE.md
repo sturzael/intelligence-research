@@ -1,6 +1,12 @@
 # Experiment review
 
-[Current plan and work queue](PLAN.md) · [Corrections from the 22 December reruns](reviews/2026-12-22/README.md). The review below is historical. B01-A has no result yet.
+[Current plan and work queue](PLAN.md) · [Corrections from the 22 December reruns](reviews/2026-12-22/README.md). Earlier review follows the new result.
+
+## B01-A · 22 December 2026 · Closed
+
+Exact simulator check, 12 balanced cases including plot order. Greedy and exhaustive planning each lost 1 unit with a useful trial, 5 with an uninformative trial and 5 when testing was too expensive. Mean 3.67 versus 5 for never testing. In eight separate constructed two-clue cases, greedy lost 5 while a fixed two-test checklist and exhaustive planning lost 2. All 24 analytic means matched and replay reproduced the raw rows. Private archive B01-A.zip. No trained learners or handover tested. Skip B01-B and C. [B02 proposal](PLAN.md).
+
+## Earlier review
 
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
