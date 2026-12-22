@@ -2,7 +2,7 @@
 
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
-**Current plan · 22 December 2026** · Design only. The next action when the loop resumes is B01-A. [Prior experiments](How-Does-Intelligence-Improve.md) · [Literature](LITERATURE-REVIEW.md) · [Backlog](IDEAS.md)
+**Current plan · 22 December 2026** · B01-A closed. B02 proposed. [Prior experiments](How-Does-Intelligence-Improve.md) · [Literature](LITERATURE-REVIEW.md) · [Backlog](IDEAS.md)
 
 ## Roadmap
 
@@ -15,7 +15,7 @@
 | Collective intelligence | Preserve useful methods after every founder leaves. | New discoveries cost less than with a notebook or one continuing learner. |
 | Compounding | Improve how successive groups teach. | Later groups repeatedly produce better teachers from identical starting conditions. |
 
-Only discovery is queued. The other stages are conditional. Use the decision table below to choose one follow-up. If cost or a simpler explanation defeats a proposal, record it and move on.
+Only discovery is under consideration. The other stages are conditional. Use the decision table below to choose one follow-up. If cost or a simpler explanation defeats a proposal, record it and move on.
 
 ## First decision
 
@@ -50,13 +50,17 @@ The proposed invention is a short procedure that travels with a rule. It records
 
 | ID | Work | Decision |
 |---|---|---|
-| B01-A · Ready when resumed | Build the simulator and independent scorer. Enumerate tiny worlds, including identical histories with opposite best actions. Compare no test, fixed tests, random trials, disagreement and an ordinary value-of-information planner against exhaustive planning. | Do the controls work, and is there room to improve? Report the remaining gap. Stop this version if the practical baseline is already optimal. |
-| B01-B · Conditional | Implement the transferable record only if a gap exists. Compare against raw history, reconstruction, successful examples and shuffled records. | Does the record change which trial is selected and reduce total loss? Reject equivalent methods. |
-| B01-C · Conditional | Freeze the protocol and evaluate untouched families. Repeat promising results independently in a second domain. | Advance, narrow, close or report uncertainty under the criteria below. |
+| B01-A · Complete | Build the simulator and independent scorer. Enumerate tiny worlds, including identical histories with opposite best actions. Compare no test, fixed tests, random trials, disagreement and an ordinary value-of-information planner against exhaustive planning. | Do the controls work, and is there room to improve? Report the remaining gap. Stop this version if the practical baseline is already optimal. |
+| B01-B · Not triggered | Implement the transferable record only if a gap exists. Compare against raw history, reconstruction, successful examples and shuffled records. | Does the record change which trial is selected and reduce total loss? Reject equivalent methods. |
+| B01-C · Not triggered | Freeze the protocol and evaluate untouched families. Repeat promising results independently in a second domain. | Advance, narrow, close or report uncertainty under the criteria below. |
 
 B01-A is a development check. For each matched pair, hide which of two equally likely rules is true. In one case an affordable trial distinguishes them, in another it cannot, and in a third the test costs more than its expected benefit. The planner knows the prior and available actions. Only the scorer knows the realised rule. Exhaustive planning must use the same information as the learner. Keep the informed farmer separate as the loss reference.
 
 **Every cycle** starts with the latest verified record. Identify the assumption most likely to be wrong, check the closest competing method, build the smallest useful comparison, try to break it and save a reproducible decision. Continue through dependent checks within budget. No retrospective changes to scoring. Every sixth cycle review unresolved assumptions and close exhausted branches.
+
+## B02 · Which clues belong together?
+
+[The B01-A diagnostic](EVIDENCE.md) left no room for improvement over simple methods. Close that version. Next, mix single clues, complementary pairs and irrelevant observations. Vary the number of distractors. Compare fixed pairs, ordinary two-step planning and local reconstruction from the same history. Measure planning work as well as trial losses. Freeze a new protocol before scoring. Stop if inexpensive controls saturate the task. No B02 results yet.
 
 ## How we decide
 
