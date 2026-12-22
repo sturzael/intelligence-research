@@ -1,5 +1,7 @@
 # How quickly can intelligence improve intelligence?
 
+> The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
+
 [22 December literature review and revised priorities](LITERATURE-REVIEW.md)
 
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
