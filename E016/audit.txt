@@ -1,0 +1,19 @@
+main pruned cases 15 shift losses 300
+breast_cancer 66 0
+diabetes 20 0
+digits 76 0
+iris 34 0
+wine 57 0
+reverse pruned cases 18 shift losses 297
+breast_cancer 65 0
+diabetes 20 0
+digits 79 0
+iris 35 0
+wine 56 0
+no_stop pruned cases 231 shift losses 264
+breast_cancer 69 1
+diabetes 20 10
+digits 85 3
+iris 32 1
+wine 49 0
+Score flip passed
