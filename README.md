@@ -2,21 +2,12 @@
 
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
-[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+**[Current research plan · Teach me when I’m wrong](PLAN.md)**
 
-**[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
+Our first proposed build gives a learner a rule and a way to check it. Can a successor find out when the rule breaks more cheaply than it could with the original examples or a standard planner?
 
-[Research questions](QUESTIONS.md) · [Ideas and comparisons](IDEAS.md) · [RSI proposals](RSI-PROGRAMME.md)
-
-Before quoting E001-H or E016, read the [22 December review](reviews/2026-12-22/README.md).
-
-The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
-
-**Research review · 21 December 2026 · Wild Interactive**
-
-Prioritise experiment selection on unseen problems. There is good evidence in these small experiments that experience changes what a learner attends to, that ordinary transfer helps and that explicit examples can bridge incompatible models. There is no demonstrated compounding increase in independently verified discoveries per hour or per unit of compute.
-
-Start with the [question register](QUESTIONS.md) for decisions, the [experiment review](EVIDENCE.md) for results and evidence gaps, and the [original selection proposal](E016.md) for the decision rule.
+- [Combined experiment report](How-Does-Intelligence-Improve.md) · [Replication and corrections](reviews/2026-12-22/README.md) · [Evidence](EVIDENCE.md)
+- [Research questions](QUESTIONS.md) · [Ideas register](IDEAS.md) · [Literature review](LITERATURE-REVIEW.md)
 
 ## What changed the decision?
 
