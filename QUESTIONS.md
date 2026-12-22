@@ -1,5 +1,7 @@
 # Research questions
 
+[Current research plan · Teach me when I’m wrong](PLAN.md)
+
 [22 December literature review and revised priorities](LITERATURE-REVIEW.md)
 
 **Which conditions help a learner discover a rule, pass it on and make the next discovery cheaper?**
