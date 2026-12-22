@@ -1,6 +1,23 @@
 # Teach me when I'm wrong
 
-**Research plan · 22 December 2026 · Proposed, no runs approved**
+> The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
+
+**Current plan · 22 December 2026** · Design only. The next action when the loop resumes is B01-A. [Prior experiments](How-Does-Intelligence-Improve.md) · [Literature](LITERATURE-REVIEW.md) · [Backlog](IDEAS.md)
+
+## Roadmap
+
+| Stage | Capability to build | Evidence needed to move on |
+|---|---|---|
+| Discovery | Find a cheap way to expose a wrong assumption. | Beat the strongest simple alternative on hidden worlds after costs. |
+| Learning | Teach a learner to construct a new check. | The gain survives removal of the teacher and notes. |
+| Representation | Transfer a concept without making it harder to correct. | A new recipient learns faster and revises the concept when evidence changes. |
+| Perception | Construct an informative measurement from available actions. | A replacement can rebuild the measurement for a different problem. |
+| Collective intelligence | Preserve useful methods after every founder leaves. | New discoveries cost less than with a notebook or one continuing learner. |
+| Compounding | Improve how successive groups teach. | Later groups repeatedly produce better teachers from identical starting conditions. |
+
+Only discovery is queued. The other stages are conditional. Use the decision table below to choose one follow-up. If cost or a simpler explanation defeats a proposal, record it and move on.
+
+## First decision
 
 Build a way for a learner to pass on **how to check a discovery**. Give the recipient a new problem, take the teacher away and measure the cost of getting the right answer. This is our first build. The [ideas register](IDEAS.md) holds alternatives.
 
@@ -28,6 +45,18 @@ The proposed invention is a short procedure that travels with a rule. It records
 5. **Break the shortcut.** Independently vary whether the rule changed and whether the labels changed. Give all learners the same calibration examples. Include stable worlds where needless checking costs money, worlds where one trial settles the issue and worlds where no available trial can settle it.
 
 **First deliverable.** A small local simulator, a separate scorer, a baseline comparison and a trace showing why each trial was chosen. No paid models needed. Start with tiny worlds where exhaustive search can calculate the best affordable strategy. If a simpler planner already reaches that ceiling, close this version. Do not make its job harder just to give our method a win.
+
+## Work queue for the Intelligence Research Loop
+
+| ID | Work | Decision |
+|---|---|---|
+| B01-A · Ready when resumed | Build the simulator and independent scorer. Enumerate tiny worlds, including identical histories with opposite best actions. Compare no test, fixed tests, random trials, disagreement and an ordinary value-of-information planner against exhaustive planning. | Do the controls work, and is there room to improve? Report the remaining gap. Stop this version if the practical baseline is already optimal. |
+| B01-B · Conditional | Implement the transferable record only if a gap exists. Compare against raw history, reconstruction, successful examples and shuffled records. | Does the record change which trial is selected and reduce total loss? Reject equivalent methods. |
+| B01-C · Conditional | Freeze the protocol and evaluate untouched families. Repeat promising results independently in a second domain. | Advance, narrow, close or report uncertainty under the criteria below. |
+
+B01-A is a development check. For each matched pair, hide which of two equally likely rules is true. In one case an affordable trial distinguishes them, in another it cannot, and in a third the test costs more than its expected benefit. The planner knows the prior and available actions. Only the scorer knows the realised rule. Exhaustive planning must use the same information as the learner. Keep the informed farmer separate as the loss reference.
+
+**Every cycle** starts with the latest verified record. Identify the assumption most likely to be wrong, check the closest competing method, build the smallest useful comparison, try to break it and save a reproducible decision. Continue through dependent checks within budget. No retrospective changes to scoring. Every sixth cycle review unresolved assumptions and close exhausted branches.
 
 ## How we decide
 
