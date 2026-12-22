@@ -1,5 +1,7 @@
 # Research questions
 
+[22 December literature review and revised priorities](LITERATURE-REVIEW.md)
+
 **Which conditions help a learner discover a rule, pass it on and make the next discovery cheaper?**
 
 A model can do well at one of these and fail at the others. We can test each separately.
