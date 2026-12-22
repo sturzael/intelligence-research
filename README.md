@@ -2,6 +2,8 @@
 
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
+**Next: [RSI programme](RSI-PROGRAMME.md)** (proposal). **Before quoting E001-H or E016, read the [22 December review](reviews/2026-12-22/README.md).**
+
 The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
 
 **Research review · 21 December 2026 · Wild Interactive**
