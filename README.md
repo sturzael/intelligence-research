@@ -4,9 +4,9 @@
 
 **[Current research plan · Teach me when I’m wrong](PLAN.md)**
 
-**Next when resumed · [B01-A](PLAN.md#work-queue-for-the-intelligence-research-loop)** — test the simulator and measure how close simple methods come to the best possible decision before training a learner.
+**[B01-A closed](EVIDENCE.md)** · A simple planner reached the one-test ceiling. [B02](PLAN.md) asks how cheaply a learner can identify clues that only help together.
 
-Our first proposed build gives a learner a rule and a way to check it. Can a successor find out when the rule breaks more cheaply than it could with the original examples or a standard planner?
+Our broader proposal gives a learner a rule and a way to check it. Can a successor find out when the rule breaks more cheaply than it could with the original examples or a standard planner?
 
 - [Combined experiment report](How-Does-Intelligence-Improve.md) · [Replication and corrections](reviews/2026-12-22/README.md) · [Evidence](EVIDENCE.md)
 - [Research questions](QUESTIONS.md) · [Ideas register](IDEAS.md) · [Literature review](LITERATURE-REVIEW.md)
