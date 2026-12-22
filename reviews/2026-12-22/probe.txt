@@ -1,0 +1,20 @@
+E016 unique (dataset,seed,choice) among 500 fixed decisions: 100
+fixed minus random successes 13 95% over seeds [-19.  44.]
+fixed minus winner successes 3 95% over seeds [-8. 17.]
+fixed minus rank successes 7 95% over seeds [-4. 20.]
+fixed minus prune successes 7 95% over seeds [-4. 20.]
+iris test examples ~ 30 one error = 3.3 points
+wine test examples ~ 36 one error = 2.8 points
+digits test examples ~ 359 one error = 0.3 points
+breast_cancer test examples ~ 114 one error = 0.9 points
+diabetes test examples ~ 88 one error = 1.1 points
+fresh                                         median   41.0  mean saved   0.00  never 0
+pretrained on shortcut (published)            median   24.0  mean saved  17.15  never 0
+fresh, rescaled to pretrained weight size     median   23.0  mean saved  19.26  never 0
+pretrained on opposite label                  median    0.0  mean saved  41.18  never 0
+pretrained on irrelevant input (0,2)          median   33.0  mean saved   7.16  never 0
+pretrained on relevant input (1,0)            median    0.0  mean saved  38.22  never 0
+published recipe, only 10 prior updates       median   35.5  mean saved   5.34  never 0
+published recipe, only 50 prior updates       median   30.0  mean saved  10.75  never 0
+published recipe, only 100 prior updates      median   27.0  mean saved  12.85  never 0
+published recipe, only 300 prior updates      median   25.0  mean saved  15.40  never 0
