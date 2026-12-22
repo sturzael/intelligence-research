@@ -4,6 +4,8 @@
 
 **[Current research plan · Teach me when I’m wrong](PLAN.md)**
 
+**Next when resumed · [B01-A](PLAN.md#work-queue-for-the-intelligence-research-loop)** — test the simulator and measure how close simple methods come to the best possible decision before training a learner.
+
 Our first proposed build gives a learner a rule and a way to check it. Can a successor find out when the rule breaks more cheaply than it could with the original examples or a standard planner?
 
 - [Combined experiment report](How-Does-Intelligence-Improve.md) · [Replication and corrections](reviews/2026-12-22/README.md) · [Evidence](EVIDENCE.md)
