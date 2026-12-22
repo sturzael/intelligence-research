@@ -1,5 +1,7 @@
 # RSI programme · proposal, nothing run
 
+[Current research plan · Teach me when I’m wrong](PLAN.md) · Parked proposals retained for reference.
+
 [22 December literature review and revised priorities](LITERATURE-REVIEW.md)
 
 **Last verified:** 22 December 2026 · Status: proposed. No experiment has been run or budgeted.
