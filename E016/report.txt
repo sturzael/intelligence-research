@@ -1,0 +1,24 @@
+iris
+wine
+digits
+breast_cancer
+diabetes
+benchmark CPU 8.805856868
+main policy attempts charged success shifted_misses untried eliminated recovered eligible seconds cap
+fixed 1715 2630 260 300 210 0 0 0 10.638 0
+random 1769 2715 247 292 196 0 0 0 15.021 0
+winner 1713 2649 257 299 194 0 0 0 11.526 0
+rank 1725 2675 253 300 198 0 0 0 11.356 0
+prune 1724 2674 253 300 198 0 0 0 11.37 0
+reverse policy attempts charged success shifted_misses untried eliminated recovered eligible seconds cap
+fixed 1715 2630 260 300 210 0 0 0 10.638 0
+random 1763 2878 221 295 214 0 0 0 14.449 0
+winner 1717 2635 260 296 180 0 0 0 11.888 0
+rank 1721 2652 256 296 195 0 0 0 11.619 0
+prune 1718 2655 255 297 194 0 0 0 11.716 0
+no_stop policy attempts charged success shifted_misses untried eliminated recovered eligible seconds cap
+fixed 4000 4000 250 268 0 0 0 0 37.138 0
+random 4000 4000 250 268 0 0 0 0 37.139 0
+winner 4000 4000 250 268 0 0 0 0 37.146 0
+rank 4000 4000 250 268 0 0 0 0 37.139 0
+prune 3540 3749 255 264 15 15 4 8 34.522 0
