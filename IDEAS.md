@@ -6,13 +6,15 @@
 
 Everything below is a proposal. No runs are approved. The groups describe what a first test could establish.
 
-## Candidates after the literature review
+## One proposed build and two possible follow-ups
 
-| Priority | Question | Decision |
+[Current research plan · Teach me when I’m wrong](PLAN.md). Start with the handover test. Choose a follow-up based on what fails.
+
+| Candidate | Question | Decision |
 |---|---|---|
 | 1 · Teach me when you're wrong | Can successors learn to test an inherited rule when the world changes? | Combine The last founder, The retired expert and Inherited suspicion. |
-| 2 · Language and correction | Can a code speed up teaching while making errors harder to correct? | Extend Native speakers and Two islands. |
-| 3 · Instruments | Can a newcomer rebuild a useful measurement after the original breaks? | Refine the telescope experiment. |
+| If correction fails · Language and correction | Can a code speed up teaching while making errors harder to correct? | Extend Native speakers and Two islands. |
+| If observation fails · Instruments | Can a newcomer rebuild a useful measurement after the original breaks? | Refine the telescope experiment. |
 
 [Designs, controls and reasons to stop](LITERATURE-REVIEW.md). The original ideas below are retained for reference. Use The confident majority as a control. Keep replay, cost accounting and solver comparisons as methods.
 
