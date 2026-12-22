@@ -1,8 +1,10 @@
 # Research questions
 
-**21 Dec update** · [E015-A results](E015/README.md) closed the comparison lesson on digits. [E016](E016.md) is next. The earlier plan below records the decision before that test.
+**[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
-[Evidence](EVIDENCE.md) · [Next experiment](NEXT.md)
+The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
+
+[Evidence](EVIDENCE.md) · [Withdrawal protocol](NEXT.md)
 
 ## The next decision
 
