@@ -1,5 +1,7 @@
 # E014-N / E015 · Does a lesson outlive its message?
 
+[Current research plan · Teach me when I’m wrong](PLAN.md) · Historical withdrawal proposal. The pilot is complete.
+
 **[Read the full report · How does intelligence improve?](How-Does-Intelligence-Improve.md)**
 
 The [withdrawal test](E015/README.md) and [experiment selection test](E016/README.md) are complete. E017 and E018 survive as summaries in section 7 of the report. Section 8 covers proposals, including [model handover](Where-Does-Improvement-Live.md). The review and plans below preserve the earlier decisions.
