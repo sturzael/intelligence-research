@@ -4,11 +4,11 @@
 
 **Which parts of learning survive a change of model, task or generation?** [Research questions](QUESTIONS.md) · [Previous results](How-Does-Intelligence-Improve.md) · [Add an idea](https://github.com/Wild-Interactive/intelligence-research/issues/new?template=idea.md)
 
-[PLAN.md](PLAN.md) owns the work queue. B01-A is the first development check when the loop resumes. The rest of this register is a backlog.
+[PLAN.md](PLAN.md) owns the work queue. B01-A closed at the baseline ceiling. B02 is the proposed follow-up. The rest of this register is a backlog.
 
 ## One proposed build and two possible follow-ups
 
-[Current research plan · Teach me when I’m wrong](PLAN.md). Start with the handover test. Choose a follow-up based on what fails.
+[Current research plan · Teach me when I’m wrong](PLAN.md). Check for headroom in B02 before testing handover. Choose a follow-up based on what fails.
 
 | Candidate | Question | Decision |
 |---|---|---|
