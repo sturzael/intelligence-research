@@ -60,3 +60,6 @@ About 160 pilot shifts, not included in the results. They showed that the order 
 
 ## Weak points
 Three small shops, one company's models, and a tool that is cheap and safe to try. The shop's owner never corrects anyone.
+
+## Corrections
+- **25 December 2026:** there were 192 pilot shifts, costing US$4.09, not about 160. Nothing else changed.
