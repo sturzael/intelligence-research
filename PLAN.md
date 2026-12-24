@@ -58,6 +58,12 @@ Others have already shown that agents follow stale notes. We want to know how to
 - [ ] Freeze the tasks, notes, scoring and stopping rule in a public pre-registration
 - [ ] Set a spending cap and get approval to run
 
+## Approved and running: E020
+
+**[Lies, jokes and lessons](E020/protocol.md)** · approved 24 December 2026 · US$60 stop at list prices
+
+This is step one of "If it works", brought forward: pass notes down a chain of five agents and see what survives. One note carries a lie, a useful lesson, a joke and a dull habit. It also tries two of the note versions above, "record" and "test", against a plain "try it first" instruction. The single-handover experiment on this page has not been run and is not approved.
+
 ## What else we considered
 
 | Direction | If it worked | Closest work | Feasibility | Decision |
