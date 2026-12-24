@@ -47,6 +47,17 @@ These are behavioural tests. With pretrained models, report results separately f
 | [Reusable ideas · E019](How-Does-Intelligence-Improve.md) | When does a shortcut repay the work of inventing it? | Count creation, upkeep and failed reuse against a fixed library and starting fresh. |
 | [Self-rewriting solver · SR-S](How-Does-Intelligence-Improve.md) | Can a successor produce better descendants on fresh tasks for the same cost? | Compare against a fixed search policy with a growing library and random edits. |
 
+## Does encouragement change how a learner performs?
+
+"Positive reinforcement" can mean two different things, so these are separate experiments.
+
+| Idea | Question | Comparison |
+|---|---|---|
+| **Kind words** | Do agents do better work after praise, and does it last into the next task? | Praise, criticism, neutral feedback and none, matched for length and information. Include praise for wrong answers, and score false confidence as well as accuracy. |
+| **Reward or penalty** | Does a learner trained from scratch do better when rewarded for successes, penalised for mistakes, or both? | Match the size and frequency of the learning signal, or the comparison only measures a faster learning rate. |
+
+Praise in single prompts is already well studied, with small and mixed effects: one study found [more accuracy but also more flattery](https://arxiv.org/abs/2604.07369), another found [a weak effect that depends on the input](https://arxiv.org/abs/2604.02236). We have read search excerpts only. Longer agent work with tools looks less explored, but needs a proper search.
+
 ## Parked after the first literature review
 
 The [RSI programme](notes/RSI-PROGRAMME.md) judged these insufficiently novel on their own. Keep them as comparisons until we identify a distinct prediction.
