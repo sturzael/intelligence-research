@@ -54,6 +54,9 @@ class Recheck(unittest.TestCase):
             actual = subprocess.check_output([sys.executable, "-B", str(HERE / script)])
             self.assertEqual(actual, b"".join(f.read_bytes() for f in files))
 
+    def test_r03(self):
+        subprocess.run([sys.executable, "-B", HERE / "experiments/R03/check.py"], check=True)
+
     def test_witnesses(self):
         group = ("LLX", "LXR", "RRX", "RXL", "XLL", "XRR")
         for word in group:
@@ -125,7 +128,7 @@ def proofs():
         env = dict(os.environ, LEAN_PATH=build)
         for path in [Path("discovery/Cutoff.lean")] + [
             Path("discovery/representation/proofs") / (name + ".lean")
-            for name in ("Horizon", "Six", "Opposite")
+            for name in ("Horizon", "Six", "Opposite", "Readout", "Context")
         ]:
             target = Path(build) / path.with_suffix(".olean")
             target.parent.mkdir(parents=True, exist_ok=True)

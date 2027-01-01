@@ -137,3 +137,27 @@ found a six-value arithmetic tag. Both were exact in the four-tile task.
 On 2,263,066 dependent follow-up pairs, the machine made 9,006 false
 merges and 27,469 false splits. The arithmetic tag made zero false merges
 and 158,439 false splits. Neither satisfied the full transfer criterion.
+
+## Reading inherited counters · 2 January 2027
+
+[Protocol](discovery/representation/experiments/R03/protocol.md) ·
+[Results and cost](discovery/representation/experiments/R03/) ·
+[All fitted rules](discovery/representation/experiments/R03/fit.jsonl) ·
+[Transfer data](discovery/representation/experiments/R03/raw.jsonl)
+
+**Observation.** R03 fixed the two R02 registers and supplied the gap g.
+It selected two Boolean expressions from pair labels at g=3–5. On the
+five tasks g=6–10 the primary rule caught all 765 unsafe pairs and kept
+451,181,229 valid matches. The old R02 signs made 62,778,967 false
+splits on these same tasks. The comparisons are dependent. Four of 62
+tied representatives failed transfer. No claim about runtime savings or
+autonomous invention of the counters.
+
+**Mathematical results.** [Readout.exact_tag](discovery/representation/proofs/Readout.lean)
+certifies the frozen primary rule for every g ≥ 3 with 2g starting tiles,
+at most g+1 moves per word and fixed swap distance g. The existing
+four-value lower bound makes the two-bit output optimal under the defined
+test. [Context.distinct_context](discovery/representation/proofs/Context.lean)
+proves that any exact readout of these fixed registers with a separate
+context code must distinguish every even gap ≥ 4 from every larger gap.
+Making the output larger cannot make up for a missing size input here.

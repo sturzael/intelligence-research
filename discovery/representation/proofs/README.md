@@ -30,3 +30,17 @@ The extra clause handles the g=3 case. It is written uniformly for all g ≥ 3. 
 3. **Prove optimality.** X followed by g left moves, g left moves followed by X, and the two right-moving versions all agree on 2g tiles. They receive four different tags. Exactness separates their future behaviours, so every safe tag must distinguish all four. See `Opposite.four_necessary`.
 
 The proofs concern equality of per-word annotations alongside the observed ordering. They do not lower-bound arbitrary pairwise algorithms, identify the best starting size for every gap or certify Python. The verifier cross-checks the fitted formulas with separately written Python implementations. The general construction was derived after scoring. There is no claim that the learner invented it.
+
+## Can the old registers express an optimal tag?
+
+[Readout.lean](Readout.lean) uses the original signed displacement a and the reflected counter b from [Six.lean](Six.lean). The [frozen R03 winner](../experiments/R03/fit.jsonl) keeps a < 0 and the truth of **a = b or both values are below g**. The theorem `Readout.exact_tag` checks the formula as selected, for all g ≥ 3, starting at 2g with at most g+1 moves per word. The swap stays at gap g. The result covers every larger target.
+
+With no exchange b = −a. With a single exchange at i, b = 2i−a. With two or more exchanges both registers have magnitude below g. In most cases the new second bit complements the earlier mark. In the remaining cases it agrees. The proof shows that two programs with the same starting order and first bit always fall on the same side of this distinction. A program on the boundary has large displacement and can exchange only at 0 or g. A different drift would force the other program to reach both +1 and −1 in a walk of at most two rotations with zero drift. With equal drift, a single exchange must hit the same endpoints. Therefore the two tag systems induce the same equality decisions even when their bit values differ.
+
+## Why discarding the size can never work for these registers
+
+[Context.lean](Context.lean) allows an arbitrary context code of g and arbitrary tag output. `Context.distinct_context` states that an exact readout of this code and (a,b) must assign different context codes to any gap 2k with k ≥ 2 and any h > 2k.
+
+At gap 2k use the programs L^k X R^k and R^k X L^k. On the 4k starting tiles they exchange the same two positions, then separate on a larger ring. At gap h use X L^k X R^k and L^k X R^k X. The exchanges are now disjoint and commute. Both pairs feed the readout (0, 2k) and (0, −2k). They require opposite decisions. In particular all even gaps from four upwards need distinct codes.
+
+The impossibility is about **exact** classification given these two registers. It leaves open different registers, extra word features, other tests and conservative rules that split some valid pairs. The comparison at a fixed known gap needs only two output bits.

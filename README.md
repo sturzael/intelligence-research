@@ -10,6 +10,8 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[What changes when the swap moves?](discovery/representation/)** At a move limit of half the starting ring size plus one, swapping opposite positions needs six tag values on four tiles and four on every larger even ring.
 
+**[Can a learner find the two-bit rule?](discovery/representation/experiments/R03/)** It did with two inherited counters and the swap distance. Lean verified the chosen formula for the entire stated family.
+
 ## The problem
 
 AI agents increasingly rely on notes left by earlier agents. We gave agents a working tool and one wrong note saying it couldn't do the job.

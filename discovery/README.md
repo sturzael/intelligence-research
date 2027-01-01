@@ -2,7 +2,7 @@
 
 Three examples can agree with a false rule. A better observation can expose it.
 A proof can establish when a rule holds, provided the assumptions describe the world.
-The [one-bit result](D15/) grew out of a failure in D12. The [review and next two experiments](representation/) show what happens when the swap changes.
+The [one-bit result](D15/) grew out of a failure in D12. The [review and follow-up experiments](representation/) show what happens when the swap changes.
 
 ## Try a rule
 
@@ -44,7 +44,7 @@ actual witness, which need not be the smallest.
 
 ## Changing the swap
 
-[R01 and R02](representation/) have their own [verifier](representation/verify.py). Run `python3 -B discovery/representation/verify.py` from the repository root. The D-series runner below is unchanged.
+[R01 through R03](representation/) have their own [verifier](representation/verify.py). Run `python3 -B discovery/representation/verify.py` from the repository root. The D-series runner below is unchanged.
 
 ## Reproduce
 

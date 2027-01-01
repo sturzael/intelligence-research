@@ -33,7 +33,7 @@ private theorem residue (g : Int) (s : List Int) (x : Int) :
         rw [e, mod_g, mod_g, Int.add_emod_right]
       · rfl
 
-private theorem congruent (h : Agree g (2*g) p q) : drift p % g = drift q % g := by
+theorem congruent (h : Agree g (2*g) p q) : drift p % g = drift q % g := by
   have e := congrArg (· % g) (h 0)
   simp only [position] at e
   rw [mod_g, mod_g, Int.sub_emod, Int.sub_emod (run g _ (sites q) _) _ g,
@@ -45,7 +45,7 @@ private theorem congruent (h : Agree g (2*g) p q) : drift p % g = drift q % g :=
     Int.emod_eq_emod_iff_emod_sub_eq_zero]
 
 -- A gap strictly between zero and one full turn requires every residue to be hit.
-private theorem cover (h : Agree g (2*g) p q)
+theorem cover (h : Agree g (2*g) p q)
     (lo : drift q < drift p) (hi : drift p - drift q < 2*g) (x : Int) :
     ∃ i ∈ sites p ++ sites q, i%g = x%g := by
   apply Classical.byContradiction
@@ -80,7 +80,7 @@ private theorem size_le {a b : List Nat} (nd : a.Nodup) (sub : a ⊆ b) :
     simp only [List.length_cons]
     omega
 
-private theorem budget (hg : 3 ≤ g) (h : Agree g (2*g) p q)
+theorem budget (hg : 3 ≤ g) (h : Agree g (2*g) p q)
     (lo : drift q < drift p) (hi : drift p - drift q < 2*g) :
     g ≤ ((sites p).length : Int) + (sites q).length := by
   let b := (sites p ++ sites q).map (fun i => (i%g).toNat)
@@ -95,7 +95,7 @@ private theorem budget (hg : 3 ≤ g) (h : Agree g (2*g) p q)
 
 -- With at most two rotations and zero net displacement, a walk cannot visit
 -- both -1 and 1. Strip exchanges until the first rotation.
-private theorem narrow (w : Word) (hw : w.length ≤ (sites w).length + 2)
+theorem narrow (w : Word) (hw : w.length ≤ (sites w).length + 2)
     (hz : drift w = 0) : ¬ ((1 : Int) ∈ sites w ∧ (-1 : Int) ∈ sites w) := by
   induction w with
   | nil => simp [sites]

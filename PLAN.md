@@ -2,26 +2,51 @@
 
 ## What should a learner keep? · 2 January 2027
 
-**Current puzzle work.** We know the exact cost of a safe tag in two
-settings. A learner can fit the small case and still fail when the problem
-grows. [Evidence](EVIDENCE.md) · [Proofs](discovery/representation/proofs/).
+**R03 completed.** With two inherited counters and the swap distance, a
+learner chose a two-bit rule that is exact for every gap g ≥ 3 in the
+opposite-swap family. [Result and failures](discovery/representation/experiments/R03/) ·
+[Proofs](discovery/representation/proofs/) · [Evidence](EVIDENCE.md).
+The approved US$0 scope was one fixed sweep and verification. The fits
+were frozen before transfer. No further runs are scheduled.
 
-1. **R03 · approved, US$0.** [Test a new way to read the existing counters](discovery/representation/experiments/R03/protocol.md).
-   Fit once on gaps 3–5 and freeze before testing 6–10. Keep all failures,
-   check both kinds of error and try to prove the selected rule in Lean.
-   Local CPU only. One sweep plus verification. No recurring jobs.
-2. **Proposed.** If the selected rule transfers, remove the supplied
-   counters. Require joint selection of the updates and the two output
-   bits with a fixed search budget. Compare to keeping the old updates.
-   If it fails, isolate which training-equivalent rules disagree and test
-   whether one extra observation selects a rule that survives new sizes.
-3. **Proposed.** Change the operation or move limit, withhold the target
-   construction, and measure total cost against a direct solver. Count
-   failed searches, training observations, verification and runtime.
-   An exact tag alone makes no claim about speed.
+### Next · Can it discover what to count?
 
-Only step 1 is authorised here. Each subsequent study needs a separate
-protocol and budget. The earlier notes programme below is independent.
+**R04 · proposed, not run.** Supply only token strings, g and pair labels.
+Remove the two counter updates as well as the final comparison formula.
+The learner must choose both. First try a bounded family of two integer
+registers with token-specific affine updates. Each coefficient comes from
+−1, 0 or 1. Allow the R03 output grammar. Count the work it takes to
+reject candidates and obtain labels, including unsuccessful searches.
+
+- **Train** on gaps 3–5. Rename L, R and X in all six ways and hide their
+  meanings. Permutations test sensitivity to naming and search order.
+  They are dependent controls, not six independent domains.
+- **Freeze** the learner, cost cap and tie-break before evaluation. Hide
+  the old formulas, test labels and verifier implementation from the
+  search. Distinguish inherited public knowledge from learner input.
+- **Compare** against the fixed R03 counters, two ordinary additive
+  counters and a search with the same budget in random order. The R03
+  solution is a known upper bound, so recovery alone cannot beat its
+  accuracy. Report time to an exact candidate, attempts and peak memory.
+- **Test** gaps 6–10 as regression checks, with a fresh gap beyond 10.
+  A single false merge or split defeats exact transfer. Require a Lean
+  certificate for any all-gap claim. On the four-tile exception the
+  learner should report that two bits cannot suffice and exhibit the
+  six conflicting programs.
+- **If selection fails**, find a pair on which surviving rules disagree.
+  Compare actively requesting its label with a random additional label.
+  Keep evaluation data out of both selection procedures.
+
+### Then · Does the method work beyond the construction we know?
+
+**Proposed.** Lock the search before revealing a new operation or move
+limit. A separate evaluation should generate the labels. A useful result
+requires correct decisions on unseen cases or an explicit witness that
+the representation is insufficient. Compare end-to-end cost with a
+direct solver before claiming practical savings. Publish failures too.
+
+Each proposed study needs its own protocol and budget before scoring.
+The earlier notes programme below is independent.
 
 ## Notes that can be corrected
 

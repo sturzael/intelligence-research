@@ -2,6 +2,8 @@
 
 On four tiles, six different programs give exactly the same answer. Add one tile and all six answers differ. A learner found a way to distinguish them. It also started rejecting thousands of perfectly good rules when we let the programs grow.
 
+**[R03 · The old counters knew enough](experiments/R03/)**. Keeping the same counters and giving the learner the swap distance let it find an optimal two-bit test for every gap of at least three. Lean also checks why the counters alone cannot do this across sizes.
+
 **[Read the original one-bit review](review.md)** · **[R01 · fit](experiments/R01/)** · **[R02 · transfer](experiments/R02/)** · **[Proof guide](proofs/)**
 
 ## Try it on paper
@@ -30,11 +32,11 @@ Test on **2g** tiles. Each program may take up to **g+1** steps. X swaps positio
 
 [Lean checks both bounds](proofs/). Every safe tag needs at least this many values, and the exhibited tags accept exactly the pairs that agree on all larger rings, conditional on a matching starting output. These are bounds on the stored tag. Internal working space and the cost of learning it can be larger.
 
-The four-tile result uses a formula selected by exhaustive search. The general two-bit construction came **after** studying the failures. It was derived during the AI-assisted analysis. Neither learner found that construction.
+The four-tile result uses a formula selected by exhaustive search. The general two-bit construction came **after** studying the failures. It was derived during the AI-assisted analysis. Neither R01 nor R02 found that construction. R03 later found a different formula with the same equality decisions.
 
 ## What the learner got wrong
 
-Both learners fit all 108 four-tile comparisons. On the [15 follow-up cases](experiments/R02/raw.jsonl), the seven-state machine accepted 9,006 unsafe matches. The three-bit formula accepted none, but separated 158,439 pairs that could safely have stayed together. A method that never accepts anything is perfectly safe and useless for pruning. We measure both errors.
+The first two learners fit all 108 four-tile comparisons. On the [15 follow-up cases](experiments/R02/raw.jsonl), the seven-state machine accepted 9,006 unsafe matches. The three-bit formula accepted none, but separated 158,439 pairs that could safely have stayed together. A method that never accepts anything is perfectly safe and useless for pruning. We measure both errors.
 
 These are deterministic, dependent comparisons on a small program language. This study does not establish a general ability to invent representations. Historical priority is open.
 
