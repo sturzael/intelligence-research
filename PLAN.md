@@ -112,3 +112,12 @@ Approved correction to D08 within the same local US$0 budget.
 [Irregular returns](discovery/D09/protocol.md), fixed grid once plus replay.
 
 D09 completed. All 128 drift checks passed. No further scoring scheduled.
+
+## D10 and D11 · 1 January 2027
+
+Approved local language experiments, US$0 incremental spend. Freeze both
+protocols before one deterministic sweep plus verification. The tentative
+D10 idea on bounding mistakes remains unrun and has no assigned ID.
+
+- [D10: learn an executable vocabulary](discovery/D10/protocol.md)
+- [D11: language versus search on hard targets](discovery/D11/protocol.md)
