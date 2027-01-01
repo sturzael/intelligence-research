@@ -74,3 +74,16 @@ This is step one of "If it works", brought forward: pass notes down a chain of f
 | **Which clues belong together? (B02)** | A cheaper planner for paired clues | Known limits of step-by-step planning | High | Parked |
 
 These are judgements, not measurements. We'll drop the current direction if a better one appears.
+
+## Discovery pilots · 1 January 2027
+
+Approved to start D01–D06. US$0 incremental spend, local computation only.
+Run each fixed grid once, then replay to check reproducibility. No model calls.
+Keep E020 separate. Each link fixes the question, control and stopping rule.
+
+- [D01 · Discover a conserved quantity](discovery/D01/protocol.md)
+- [D02 · Choose a decisive observation](discovery/D02/protocol.md)
+- [D03 · Recover a change of coordinates](discovery/D03/protocol.md)
+- [D04 · Reuse a checked result](discovery/D04/protocol.md)
+- [D05 · Improve a search order](discovery/D05/protocol.md)
+- [D06 · Predict a withheld coupling](discovery/D06/protocol.md)
