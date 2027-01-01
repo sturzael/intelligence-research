@@ -127,3 +127,6 @@ D10 idea on bounding mistakes remains unrun and has no assigned ID.
 D10 and D11 completed. Shorter solutions can take more work to find.
 Approved [grammar test](discovery/D12/protocol.md) under the same US$0 local
 cap. One fixed sweep plus replay.
+
+D10–D12 completed. Keep cancellation as a baseline for any future study.
+No further runs scheduled.

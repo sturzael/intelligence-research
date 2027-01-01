@@ -18,3 +18,10 @@ for group in ('hard', 'broad'):
     data = [r['trials'] for r in rows('D11') if r['group'] == group]
     for k in data[0]:
         print(group, k, sum(d[k][0] is not None for d in data), sum(d[k][1] for d in data)/len(data))
+for row in rows('D12'):
+    if 'group' in row:
+        trials = row['trials']
+        print(row['method'], row['group'], sum(t[1] is not None for t in trials), '/', len(trials))
+    else:
+        print(row['n'], row['method'], 'missing', row['missing'], 'longer', row['wrong'],
+              'sweep + calibration', row['used'] + row['calibration'])

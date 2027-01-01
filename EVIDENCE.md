@@ -90,3 +90,13 @@ tasks and one numerical reproduction. No claim of autonomous discovery.
 - [D09](discovery/D09/) varied return times. All 128 scored drift returns
   changed label. The selector lost its sole strict win, and on drift it
   cost 608 queries against 576 for the fixed three-bit method.
+
+## Executable language · 1 January 2027 · Observation
+
+- [D10](discovery/D10/) shortened seven-tile solutions by 37% while move
+  applications rose 88% for the cost-trained library.
+- [D11](discovery/D11/) solved 53/64 hard targets with primitive two-ended
+  search and 55 with cost-trained words. Forward search solved none.
+- [D12](discovery/D12/) solved 64/64 hard targets with unchecked rules
+  but missed 1,744 of 5,040 targets in forward search. Checked rules
+  restored all distances and tied inverse cancellation on hard solves.
