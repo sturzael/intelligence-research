@@ -19,14 +19,14 @@ def label(family, i, x):
     return (x*x+x+1+(i if family == 'drift' else 0)) % 8
 
 
-def run():
+def run(shifts=(0, 0, 0, 0)):
     for family in FAMILIES:
         for offset in range(8):
             agents = {m: Learner(m) for m in METHODS}
             recent = {m: deque(maxlen=8) for m in METHODS}
             trace = []
             for i in range(32):
-                x = (5*i+offset) % 8
+                x = (5*i+offset+shifts[i//8]) % 8
                 selected = min(METHODS, key=lambda m: sum(recent[m]))
                 simple = 'cache' if x in agents['cache'].cache else 'update'
                 y = label(family, i, x)
@@ -44,10 +44,14 @@ def run():
             yield dict(family=family, offset=offset, trace=trace)
 
 
-if __name__ == '__main__':
-    rows = [json.loads(line) for line in Path(__file__).with_name('raw.jsonl').read_text().splitlines()]
+def report(path):
+    rows = [json.loads(line) for line in path.read_text().splitlines()]
     for family in FAMILIES:
         for start in (0, 8):
             trials = [t for row in rows if row['family'] == family for t in row['trace'][start:]]
             costs = [[t[5+METHODS.index(t[j])] for j in (2, 3)] + t[5:] for t in trials]
             print(family, start, *map(sum, zip(*costs)), sum(t[4] for t in trials))
+
+
+if __name__ == '__main__':
+    report(Path(__file__).with_name('raw.jsonl'))

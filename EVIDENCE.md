@@ -87,3 +87,6 @@ tasks and one numerical reproduction. No claim of autonomous discovery.
 - [D08](discovery/D08/) selected methods from prior costs and beat all
   controls in one of four families. Drift repeated context answers due
   to the period. Rotations are correlated. No general advantage established.
+- [D09](discovery/D09/) varied return times. All 128 scored drift returns
+  changed label. The selector lost its sole strict win, and on drift it
+  cost 608 queries against 576 for the fixed three-bit method.

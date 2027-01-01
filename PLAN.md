@@ -110,3 +110,5 @@ protocol and budget. D01–D08 are separate from E020.
 
 Approved correction to D08 within the same local US$0 budget.
 [Irregular returns](discovery/D09/protocol.md), fixed grid once plus replay.
+
+D09 completed. All 128 drift checks passed. No further scoring scheduled.

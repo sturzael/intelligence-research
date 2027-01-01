@@ -21,8 +21,8 @@ class Tests(unittest.TestCase):
 
     def test_selection_uses_prior_costs(self):
         names = ['update', 'cache', 'bits']
-        lines = (root/'D08/raw.jsonl').read_text().splitlines()
-        self.assertEqual(len(lines), 32)
+        lines = [line for d in ('D08', 'D09') for line in (root/d/'raw.jsonl').read_text().splitlines()]
+        self.assertEqual(len(lines), 64)
         for line in lines:
             trace = json.loads(line)['trace']
             self.assertEqual(len(trace), 32)
