@@ -13,7 +13,9 @@ g ≥ 3 in the original family. One random search ran out of budget.
 
 ### Next · R05, one more move
 
-**Proposed, unscored.** The original proof guarantees at most g+1 moves
+**R05 approved · US$0.** [Protocol](discovery/representation/experiments/R05/protocol.md).
+One deterministic local sweep, verification and proof attempts, no paid
+services, no scheduled runs. The original proof guarantees at most g+1 moves
 per program. Allow g+2. Keep the same starting ring of 2g tiles and the
 same fixed gap g on larger rings. Keep the old limit as a control.
 The first question is what evidence would justify changing a rule.
@@ -42,8 +44,7 @@ The first question is what evidence would justify changing a rule.
    Test any claim of savings against total cost at matched coverage.
    A claim over all gaps needs a separate proof.
 
-A separate protocol must fix the alternatives, resource cap and scoring
-before running R05. If this works, the next test is a different operation
+If this works, the next test is a different operation
 with the search and repair procedure locked before the labels are seen.
 The earlier notes programme below is independent.
 
