@@ -6,6 +6,8 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
 
+**New** · [Six discovery pilots](discovery/) explore when observations justify a rule and what Lean can verify.
+
 ## The problem
 
 AI agents increasingly rely on notes left by earlier agents. We gave agents a working tool and one wrong note saying it couldn't do the job.

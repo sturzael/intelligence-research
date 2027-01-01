@@ -1,0 +1,9 @@
+{"hidden": -4, "identity_errors": 96, "selected": -4, "test_errors": 0, "train_errors": [25, 25, 0, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25]}
+{"hidden": -3, "identity_errors": 96, "selected": -3, "test_errors": 0, "train_errors": [25, 25, 25, 0, 25, 25, 25, 25, 25, 25, 25, 25, 25]}
+{"hidden": -2, "identity_errors": 96, "selected": -2, "test_errors": 0, "train_errors": [25, 25, 25, 25, 0, 25, 25, 25, 25, 25, 25, 25, 25]}
+{"hidden": -1, "identity_errors": 96, "selected": -1, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 0, 25, 25, 25, 25, 25, 25, 25]}
+{"hidden": 0, "identity_errors": 0, "selected": 0, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 25, 0, 25, 25, 25, 25, 25, 25]}
+{"hidden": 1, "identity_errors": 96, "selected": 1, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 25, 25, 0, 25, 25, 25, 25, 25]}
+{"hidden": 2, "identity_errors": 96, "selected": 2, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 25, 25, 25, 0, 25, 25, 25, 25]}
+{"hidden": 3, "identity_errors": 96, "selected": 3, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 25, 25, 25, 25, 0, 25, 25, 25]}
+{"hidden": 4, "identity_errors": 96, "selected": 4, "test_errors": 0, "train_errors": [25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 0, 25, 25]}

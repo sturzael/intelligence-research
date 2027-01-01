@@ -87,3 +87,6 @@ Keep E020 separate. Each link fixes the question, control and stopping rule.
 - [D04 · Reuse a checked result](discovery/D04/protocol.md)
 - [D05 · Improve a search order](discovery/D05/protocol.md)
 - [D06 · Predict a withheld coupling](discovery/D06/protocol.md)
+
+First grids completed and replayed. [Findings and proposed follow-up](discovery/).
+Further runs beyond verification need a new protocol and budget.

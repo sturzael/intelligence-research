@@ -65,3 +65,17 @@ These are summaries recovered from earlier reviews and research reports. Numbers
 - A 560-case enumeration with two probes per eight contexts held overall detection at 25%. Probing the least rehearsed contexts gave 0% versus 50% by exposure. This was a direct consequence of selection.
 
 The original inline checks have no independent raw archive. The surviving reports do not establish a complete chronology of every hourly run.
+
+## Discovery pilots · 1 January 2027 · Observation
+
+[Protocols, raw data, code and proof scope](discovery/). Deterministic toy
+tasks and one numerical reproduction. No claim of autonomous discovery.
+
+| Pilot | Outcome |
+|---|---|
+| [D01](discovery/D01/) | Unique restricted fit in 11/11 worlds. |
+| [D02](discovery/D02/) | Planner tied a fixed query at 33/33. |
+| [D03](discovery/D03/) | Supplied shear family made 0/864 test errors. |
+| [D04](discovery/D04/) | Formula 24 operations, cache 2,221, fresh search 4,056. |
+| [D05](discovery/D05/) | Reversal cost 5 probes per target versus 2 for ascending. |
+| [D06](discovery/D06/) | 0/3 within the specified experimental band before rounding. |
