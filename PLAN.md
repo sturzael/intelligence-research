@@ -105,3 +105,8 @@ US$0 incremental spend, local fixed grid once plus replay.
 
 D08 completed and replayed. Any irregular-return follow-up needs its own
 protocol and budget. D01–D08 are separate from E020.
+
+## D09 · 1 January 2027
+
+Approved correction to D08 within the same local US$0 budget.
+[Irregular returns](discovery/D09/protocol.md), fixed grid once plus replay.
