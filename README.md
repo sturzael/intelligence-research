@@ -6,7 +6,7 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
 
-**New** · [Six discovery pilots](discovery/) explore when observations justify a rule and what Lean can verify.
+**New** · [Eight discovery pilots](discovery/) explore when observations justify a rule and what Lean can verify.
 
 ## The problem
 

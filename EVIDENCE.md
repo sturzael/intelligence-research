@@ -79,3 +79,11 @@ tasks and one numerical reproduction. No claim of autonomous discovery.
 | [D04](discovery/D04/) | Formula 24 operations, cache 2,221, fresh search 4,056. |
 | [D05](discovery/D05/) | Reversal cost 5 probes per target versus 2 for ascending. |
 | [D06](discovery/D06/) | 0/3 within the specified experimental band before rounding. |
+
+## Choosing a test · 1 January 2027 · Observation
+
+- [D07](discovery/D07/) recovered after a single switch (21 queries versus
+  64 frozen), but lost to memory on square and alternating streams.
+- [D08](discovery/D08/) selected methods from prior costs and beat all
+  controls in one of four families. Drift repeated context answers due
+  to the period. Rotations are correlated. No general advantage established.

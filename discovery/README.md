@@ -2,7 +2,7 @@
 
 Three examples can agree with a false rule. A better observation can expose it.
 A proof can establish when a rule holds, provided the assumptions describe the world.
-These six local pilots test different parts of that process.
+These eight local pilots test different parts of that process.
 
 | Pilot | Observation | What to test next |
 |---|---|---|
@@ -12,12 +12,14 @@ These six local pilots test different parts of that process.
 | [D04](D04/) | A direct formula beat the cache. | Test selection among many rules with overlapping domains. |
 | [D05](D05/) | Reordering helped familiar targets and hurt reversed ones. | Test whether detecting a change pays for itself. |
 | [D06](D06/) | All three one-loop calculations missed the specified band. | Quantify uncertainty from omitted corrections. |
+| [D07](D07/) | Updating beat freezing after one switch but failed on a square law. | Choose among methods using feedback. |
+| [D08](D08/) | Recent costs beat all controls in one of four families. | Separate the memory window from the period of the world. |
 
 ## Reproduce
 
 From the repository root run `python -B discovery/replay.py` with Python 3.12
 and Lean 4.24.0 on PATH. No Python dependencies or Mathlib required.
-The runner checks both proofs, reruns all six grids and compares each line
+The runner checks all three Lean files, reruns eight grids and compares each line
 with the saved JSON. Recording uses exclusive creation and cannot overwrite results.
 Each folder contains the protocol, generator, raw observations and interpretation.
 All grids are exhaustive within their stated bounds. There is no random seed.
@@ -36,8 +38,11 @@ The proofs do not certify that implementation or the physics assumptions.
 
 ## Next question
 
-Can a learner inherit a useful rule **and** the cheapest observation that
-would reveal when it stops working? Combine D02 and D05 with the note study.
-Vary where hypotheses disagree, freeze unseen world families, charge for
-planning and compare against the best fixed probe and a simple retry rule.
-This is a proposal. See [the work queue](../PLAN.md) before running it.
+D07 and D08 let a learner test inherited guesses. The next question is
+whether it can recognise which evidence has expired when contexts return
+at irregular intervals. Compare against a cache and a fixed query policy,
+charge for internal computation and avoid synchronising changes to the
+learner's memory window. See [the work queue](../PLAN.md).
+
+Run `python -B discovery/test_queries.py` from the root for exhaustive
+guess checks and a check that choices use only preceding costs.

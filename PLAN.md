@@ -102,3 +102,6 @@ D07 completed. The updating learner repeatedly reset outside its family.
 
 Approved follow-up on [choosing a method](discovery/D08/protocol.md).
 US$0 incremental spend, local fixed grid once plus replay.
+
+D08 completed and replayed. Any irregular-return follow-up needs its own
+protocol and budget. D01–D08 are separate from E020.
