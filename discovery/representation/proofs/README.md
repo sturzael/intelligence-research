@@ -62,3 +62,22 @@ The theorem assumes g ≥ 3, at most g+1 moves per program and equal orders on 2
 In [Anonymity.order_required](Anonymity.lean), a streaming tag consists of any initial state, a fixed update for each token and an arbitrary final readout. The state can be unbounded. For either rotation T, some prefix of j copies of T, with 0 ≤ j < g, must lead to a state on which the updates XT and TX give different results.
 
 Otherwise, by induction, moving the exchange from the beginning to the end of g turns preserves the state. Applying the same readout would give equal tags to two of the four words separated by `Opposite.four_necessary`. The result applies separately to each rotation. The critical prefixes may differ. Additions commute on every state, so this excludes every number of purely additive counters.
+
+## One extra move
+
+[R05](../experiments/R05/) keeps the same swap gap and lets each program use g+2 moves. The next three files establish the **selected** formula for every g ≥ 3.
+
+1. [Residues.lean](Residues.lean) studies what can already be read from the starting order. Let a be the net number of left turns, i an exchange address, and r = 2i−a. When two starting orders and drifts match, each opposite pair has been exchanged with the same parity. This determines the parity of any test periodic in i modulo g. The learned test r > 0 differs from the periodic test 0 < (r mod 2g) < g exactly on the outer sites r ≥ g or r < −g. So the two learned bits agree exactly when the outer parities agree. See `Repair.flag_iff`.
+2. [Edge.lean](Edge.lean) handles the lost information. Every site has −g−1 ≤ r ≤ g+1. Reaching an outer site consumes enough turns to leave at most two exchanges. If the outer parity is even, any excursion is a cancelling double. The remaining footprint embeds at the starting size and every larger size. With odd parity the extreme sites either match directly or both opposite endpoints have been visited. Visiting both spends every turn and fixes their order. Conversely, an unmatched outer site moves a tile that a trace in the inner band cannot touch on a sufficiently large ring. This gives `Repair.fixed_drift` in both directions.
+3. [Repair.lean](Repair.lean) groups drift into three ranges, a ≤ −2, −1 ≤ a ≤ 1 and a ≥ 2. Matching orders make the drifts congruent modulo g. Two different drifts in the same range would have magnitudes 2 and g+2. The extreme one has no exchanges. The other must visit every residue with only two turns. This forces g=3 and odd learned parity, distinguishing it from the first. In the reverse direction, a sufficiently large matching order already forces equal drift. The combined result is `Repair.exact_tag`.
+
+### Sharp output sizes
+
+These results were derived after selection. The tag is a function of one word. It can use information that is already visible in the starting order.
+
+- [Small.lean](Small.lean) proves the six- and five-word obstructions at g=3 and 4 by checking each pair at sizes 2g and 2g+1. The selected three booleans admit just six combinations. For g=4, the positions of labels 1, 2 and 3 select one of 32 entries. Each entry names a missing code below five. Lean checks this certificate on all 1,093 words of length at most six. Reassigning code five to that absent code preserves equality inside each starting order.
+- [Large.lean](Large.lean) proves that g ≥ 5 needs just four codes. Use the sign of a and the learned parity, inverting the latter at a=0. For two distinct drifts of matching sign the long walk can exchange at most twice. The other walk can reach at most three consecutive residues. Covering all g residues forces g=5, with drifts 5 and 0. In that exceptional case the two parities coincide before the inversion, so the inversion separates them. The four old lower-bound words still fit. This proves optimality for every g ≥ 5.
+
+### Why two independent affine registers fail
+
+[AffineLimit.lean](AffineLimit.lean) gives eight pairs at gap four. For each of the 27 slope triples a register ends at a linear expression in its initial value and its three token offsets. `AffineLimit.symbolic` proves the symbolic evaluation correct for arbitrary integers. The kernel checks that every ordered pair of slope triples collides on at least one witness in **both** four-coefficient vectors. That witness matches at eight tiles and separates at nine. No output function of the two readings can restore the missing distinction. The theorem applies to independent updates with slopes −1, 0 or 1.

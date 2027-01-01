@@ -1,51 +1,34 @@
 # Research plan
 
-## Can a learner tell which part of its rule failed? · 2 January 2027
+## Can the learner escape a bad representation? · 2 January 2027
 
-**R04 completed.** We removed the supplied counter updates from
-[R03](discovery/representation/experiments/R03/). On all six renamings
-of the moves, the search selected both updates and a two-bit test that
-[Lean verifies](discovery/representation/proofs/Anonymity.lean) for every
-g ≥ 3 in the original family. One random search ran out of budget.
-[Results and limits](discovery/representation/experiments/R04/) ·
-[Frozen protocol](discovery/representation/experiments/R04/protocol.md) ·
-[Evidence](EVIDENCE.md). The US$0 sweep stopped at gap 11. No runs are scheduled.
+**R05 completed.** The [one-extra-move test](discovery/representation/experiments/R05/)
+forced the learner away from the two old counters. The new rule is
+[proved for the entire family](discovery/representation/proofs/Repair.lean).
+It tied a cold restart with the same expanded menu on accuracy. The
+[limits](discovery/representation/proofs/) of the original representation
+are sharper than the original finite search could show.
+[Protocol](discovery/representation/experiments/R05/protocol.md) ·
+[Results](EVIDENCE.md) · [R04](discovery/representation/experiments/R04/).
+The US$0 grid stopped at g=8. No jobs are scheduled.
 
-### Next · R05, one more move
+### Next · Which changes in memory really matter?
 
-**R05 approved · US$0.** [Protocol](discovery/representation/experiments/R05/protocol.md).
-One deterministic local sweep, verification and proof attempts, no paid
-services, no scheduled runs. The original proof guarantees at most g+1 moves
-per program. Allow g+2. Keep the same starting ring of 2g tiles and the
-same fixed gap g on larger rings. Keep the old limit as a control.
-The first question is what evidence would justify changing a rule.
+**Proof follow-up approved, US$0.** Derive the limits of the old
+counter family as the gap grows. Check whether the two-pass result can
+be computed with bounded numbers of stored exchange addresses in one
+pass. Use the existing task definitions. No additional empirical grid.
 
-1. **Find a failure or keep the rule.** Freeze the R04 rule. Let a
-   separate simulator label small examples at gaps 3–5. When checking a
-   word bound d, test every size from 2g+1 through 2d+g by
-   [Offset.finite_iff](discovery/representation/proofs/Horizon.lean).
-   Record the shortest failing pair and the first distinguishing size
-   for an unsafe merge. A false split needs agreement over the full range.
-2. **Identify the limit.** A bad prediction disproves one formula.
-   Group identical readings at each g and join groups that must agree.
-   If a required separation falls inside a joined group, every readout
-   of those registers and g fails. Five mutually incompatible words with one starting
-   order refute every two-bit tag. Report each certificate separately.
-   Search exhaustion proves none of these things.
-3. **Try the smallest justified change.** Allow the learner to retain
-   the rule, refit the comparison, replace the counters or request more
-   output values. Compare its choice against always retaining the old
-   solution, restarting search, and direct simulation. Charge for the
-   diagnosis, labels, failed attempts, working storage and verification.
-4. **Test the decision.** Freeze candidates before revealing gaps 6–8.
-   Count false merges, false splits and unnecessary changes on the old
-   regime. Require zero errors for an exact rule or a checkable witness
-   for an impossibility claim. A witness earns no credit as a solver.
-   Test any claim of savings against total cost at matched coverage.
-   A claim over all gaps needs a separate proof.
+**Proposed next experiment.** Move to a different local operation.
+Freeze the original repair procedure before providing labels. Compare
+it with a fresh search using the same menu. Charge for generating
+observations, diagnosis, failed proposals, selecting a replacement and
+checking the answers. Require a counterexample before discarding a rule.
+Separate a failure of a single readout from a failure of an entire
+representation. If a new primitive is proposed, hold out another operation
+before assessing it. Fix a separate protocol, spending cap and stopping
+rule before further scoring.
 
-If this works, the next test is a different operation
-with the search and repair procedure locked before the labels are seen.
 The earlier notes programme below is independent.
 
 ## Notes that can be corrected

@@ -2,6 +2,8 @@
 
 On four tiles, six different programs give exactly the same answer. Add one tile and all six answers differ. A learner found a way to distinguish them. It also started rejecting thousands of perfectly good rules when we let the programs grow.
 
+**[R05 · One more move](experiments/R05/)** With at most g+2 moves the old counters lose essential information. The learner chose a repair that works at every gap from three. The minimum numbers of tag values are six, five and four for g=3, g=4 and g ≥ 5 respectively.
+
 **[R04 · Can a learner work out what to count?](experiments/R04/)** We hid the counter updates and renamed the moves. All six guided searches recovered an exact test. One random search failed and another found a different rule that Lean also verifies.
 
 **[R03 · The old counters knew enough](experiments/R03/)**. Keeping the same counters and giving the learner the swap distance let it find an optimal two-bit test for every gap of at least three. Lean also checks why the counters alone cannot do this across sizes.

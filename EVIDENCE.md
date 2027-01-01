@@ -200,3 +200,32 @@ uses the same four witnesses to show that any safe streaming tag must
 respond to the order of X and each rotation on some reachable state.
 This excludes purely additive updates with any number of counters
 and any final readout. It does not force the particular updates found.
+
+## Diagnosing a failed rule · 2 January 2027
+
+[R05 protocol](discovery/representation/experiments/R05/protocol.md) ·
+[Selection](discovery/representation/experiments/R05/fit.jsonl) ·
+[Transfer](discovery/representation/experiments/R05/raw.jsonl) ·
+[Costs and reproduction](discovery/representation/experiments/R05/)
+
+**Observation.** A learner retained the old rule at g+1 moves and
+selected two drift comparisons and a parity test on exchange addresses
+when allowed g+2. It eliminated all 509 unsafe merges and 1,839 false
+splits on the longer tasks at gaps 6–8. Of 60,265,419 dependent pairs,
+10,759 had to separate. A restart in the expanded language selected
+the identical rule. Diagnosis saved 210 recursive calls but evaluated
+the same features. The original restart found no fit in 62,128 pairs.
+We supplied the language. No independent discovery of its primitives
+or general speed advantage follows. US$0 in external services.
+
+**Mathematical results.** [Repair.exact_tag](discovery/representation/proofs/Repair.lean)
+certifies the selected rule for every g ≥ 3, starting at 2g with fixed
+exchange gap g and at most g+2 moves per word. Conditional on a matching
+starting order, equal tags are necessary and sufficient for agreement on
+every larger ring. The exact minimum number of tag values is
+[six at g=3 and five at g=4](discovery/representation/proofs/Small.lean),
+then [four for all g ≥ 5](discovery/representation/proofs/Large.lean).
+The smaller codes were constructed after the experiment.
+[Eight pairs](discovery/representation/proofs/AffineLimit.lean)
+exclude any two independent integer registers with token-specific slopes
+in {−1,0,1}, even allowing arbitrary offsets, starting values and readout.

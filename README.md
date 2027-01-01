@@ -10,7 +10,7 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[What changes when the swap moves?](discovery/representation/)** At a move limit of half the starting ring size plus one, swapping opposite positions needs six tag values on four tiles and four on every larger even ring.
 
-**[Can a learner choose what to count?](discovery/representation/experiments/R04/)** We removed the supplied counters from [R03](discovery/representation/experiments/R03/). Given two blank counters and anonymous moves, the learner found updates and a two-bit test. Lean verified the rule for the stated family.
+**[Can a learner repair a rule?](discovery/representation/experiments/R05/)** One extra move broke the [previous solution](discovery/representation/experiments/R04/). The learner selected a different rule. Lean checked it for every allowed gap and established the exact number of tag values needed.
 
 ## The problem
 
