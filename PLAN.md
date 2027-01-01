@@ -11,7 +11,10 @@ were frozen before transfer. No further runs are scheduled.
 
 ### Next · Can it discover what to count?
 
-**R04 · proposed, not run.** Supply only token strings, g and pair labels.
+**R04 · approved, US$0.** [Frozen protocol](discovery/representation/experiments/R04/protocol.md).
+One local CPU sweep, verification and proof attempts. Stop at gap 11,
+with no model calls, paid services or scheduled jobs.
+Supply only token strings, g and pair labels.
 Remove the two counter updates as well as the final comparison formula.
 The learner must choose both. First try a bounded family of two integer
 registers with token-specific affine updates. Each coefficient comes from
