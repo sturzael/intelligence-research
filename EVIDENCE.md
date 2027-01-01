@@ -100,3 +100,21 @@ tasks and one numerical reproduction. No claim of autonomous discovery.
 - [D12](discovery/D12/) solved 64/64 hard targets with unchecked rules
   but missed 1,744 of 5,040 targets in forward search. Checked rules
   restored all distances and tied inverse cancellation on hard solves.
+
+## What a program needs to remember · 1 January 2027
+
+**Mathematical results.** For left and right rotations and a swap of the
+first two tiles, [D13](discovery/D13/) and [D15](discovery/D15/) prove
+exact one-size transfer tests in [Lean](discovery/Cutoff.lean). For words
+of at most d ≥ 3 moves, the smallest sufficient list has 2d+1 distinct
+tiles for order alone, d+1 with an optimal one-bit tag per word and d
+with the signed count. This is a statement within the defined semantics.
+Priority is unestablished.
+
+**Observations.** [D14](discovery/D14/) fit a supplied family of counters
+and classified all 4,773,362 larger-size pairs correctly across two
+related alphabets. [D16](discovery/D16/) reused 908 substitutions without
+recalibration. All 408,240 distances matched. Setup plus search took
+763,532 primitive moves compared with 816,483 for cancellation and
+758,736 for refitting. The evidence does not establish a time saving
+or an improvement to general intelligence.

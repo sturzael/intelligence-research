@@ -78,3 +78,10 @@ made 109,653 false merges and parity made 84,527. The sign made zero.
 These are repeated comparisons of related programs. At d = 8 and n = 9,
 the counts were 8,670, two and zero. See [the code](run.py).
 No claim of priority. The literature scope is in [D13](../D13/protocol.md).
+
+A related construction appears in Ville Salo's
+[Universal gates with wires in a row](https://link.springer.com/article/10.1007/s10801-021-01053-7).
+I checked the abstract and selected passages around Remark 2 and Lemma 3.
+The paper uses shifts, local permutations and restriction to a sufficiently
+large cycle. Those ingredients have clear precedent. The precise question
+here concerns worst-case test size under an extra per-word bit.

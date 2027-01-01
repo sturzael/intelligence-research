@@ -6,7 +6,7 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
 
-**New** · [Twelve discovery pilots](discovery/) explore when observations justify a rule and what Lean can verify.
+**[When is one bit enough?](discovery/D15/)** A puzzle solver learned rules that lost 1,744 targets. We proved exactly how large a puzzle it needs to test for those rules to transfer. [Try the checker and browse all 16 pilots](discovery/).
 
 ## The problem
 

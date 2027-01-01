@@ -2,7 +2,26 @@
 
 Three examples can agree with a false rule. A better observation can expose it.
 A proof can establish when a rule holds, provided the assumptions describe the world.
-These twelve local pilots test different parts of that process.
+The latest [one-bit result](D15/) grew out of a failure in D12.
+
+## Try a rule
+
+On nine tiles, eight left rotations and one right rotation look identical.
+The checker finds a larger counterexample. In the second command the two
+rotations cancel, leaving the same swap. Run from the repository root.
+
+```sh
+python -B discovery/check_rule.py LLLLLLLL R
+python -B discovery/check_rule.py LRS S
+```
+
+**L** rotates left, **R** rotates right and **S** swaps the first two tiles.
+The checker tests the order and one bit on a list one tile longer than
+the longer program (minimum four). On success it uses D15 plus
+`counted_transfer` to include size d as well. A rejection gives one
+actual witness, which need not be the smallest.
+
+## Results
 
 | Pilot | Observation | What to test next |
 |---|---|---|
@@ -18,12 +37,16 @@ These twelve local pilots test different parts of that process.
 | [D10](D10/) | Shorter programs increased search work. | Compare search direction. |
 | [D11](D11/) | Two-ended search solved more hard tasks. | Try removing redundant choices. |
 | [D12](D12/) | Checking learned rules restored coverage but tied simple cancellation on hard solves. | Charge for deciding which rules to keep. |
+| [D13](D13/) | A signed count reduced the exact test size from 2d+1 to d. | Learn the count from examples. |
+| [D14](D14/) | Small counter searches recovered the right weights. | Reduce the message to one bit. |
+| [D15](D15/) | The sign alone works at d+1, optimal for a single bit. | Put it into the solver. |
+| [D16](D16/) | All 408,240 distances survived transfer. Refitting took fewer moves. | Test a different operation. |
 
 ## Reproduce
 
 From the repository root run `python -B discovery/replay.py` with Python 3.12
 and Lean 4.24.0 on PATH. No Python dependencies or Mathlib required.
-The runner checks all four Lean files, reruns twelve grids and compares each line
+The runner checks all five Lean files, reruns sixteen grids and compares each line
 with the saved JSON. Recording uses exclusive creation and cannot overwrite results.
 Each folder contains the protocol, generator, raw observations and interpretation.
 All grids are exhaustive within their stated bounds. There is no random seed.
@@ -40,6 +63,10 @@ probe, coordinate identities and coverage under permutation. These are
 mathematical statements. Python implements the searches separately.
 The proofs do not certify that implementation or the physics assumptions.
 
+[Cutoff.lean](Cutoff.lean) proves the thresholds above in a cursor model
+and checks its index semantics. The direct simulator is also compared
+with a second implementation. See [the proof outline](D15/) for scope.
+
 ## Next question
 
 D09 varied return times. Can a learner bound the extra queries spent on
@@ -50,8 +77,15 @@ guess checks and a check that choices use only preceding costs.
 
 ## Language experiments
 
-Run `python -B discovery/report.py` to summarise D10–D12.
+Run `python -B discovery/report.py` to summarise D10–D16.
 [Queries.lean](Queries.lean) verifies D07 decoding and break-even cost.
 [Language.lean](Language.lean) verifies word expansion, cost and relabelling.
 These experiments use executable programs for a tile solver. They do not
 measure how language models reason. D10 and D11 share [the solver](vocabulary.py).
+
+Run `python -B discovery/test_transfer.py` to independently enumerate D14
+pairs by following tile indices, check the finite witnesses and compare
+the compiled filter with direct substring matching through length nine.
+Run `lean -t0 -DwarningAsError=true discovery/Cutoff.lean` for the focused
+proof check. All runs used Lean 4.24.0 or Python 3.12 without Mathlib or
+third-party Python dependencies.

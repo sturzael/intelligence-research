@@ -25,3 +25,20 @@ for row in rows('D12'):
     else:
         print(row['n'], row['method'], 'missing', row['missing'], 'longer', row['wrong'],
               'sweep + calibration', row['used'] + row['calibration'])
+
+for d in range(3, 9):
+    data = [r for r in rows('D13') if r['d'] == d]
+    print('D13', d, 'first zero breaks:',
+          {k: min(r['n'] for r in data if r[k]['broken'] == 0) for k in ('plain', 'counter')})
+for r in rows('D14'):
+    if 'chosen' in r:
+        print('D14', r['alphabet'], r['chosen'])
+    else:
+        print('D14', r['alphabet'], r['d'], r['pairs'], r['errors']['learned'])
+tested = [r for r in rows('D15') if r['n'] > r['d']]
+print('D15 false merges above d', {k: sum(r[k]['errors'] for r in tested)
+                                    for k in ('plain', 'parity', 'sign')})
+for method in sorted({r['method'] for r in rows('D16')}):
+    data = [r for r in rows('D16') if r['method'] == method]
+    print('D16', method, {k: sum(r[k] for r in data) for k in
+          ('attempted', 'dictionary_moves', 'fit_moves', 'missing', 'longer', 'lookups', 'compilation')})

@@ -148,3 +148,8 @@ a single bit under the same US$0 cap. One fixed sweep plus verification.
 D15 completed. Approved [D16](discovery/D16/protocol.md) to integrate
 the one-bit rule in the solver. US$0 incremental spend. Run the fixed
 grid once plus replay and validation.
+
+D16 completed and verified. [One-bit result and limitations](discovery/D15/).
+Next open question: which other operations admit a small certificate of
+transfer? Treat changing the swap or adding a data-dependent move as a
+new task. No new scoring is scheduled by these repository scripts.
