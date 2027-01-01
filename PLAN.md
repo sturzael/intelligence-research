@@ -141,3 +141,6 @@ then replay for verification. Keep the existing records unchanged.
   in Lean plus explicit counterexamples to every smaller one-size test.
 - [D14: learn what to record](discovery/D14/protocol.md). Separate a
   human-supplied language of counters from the learner's selection within it.
+
+D13 and D14 completed. Approved [D15](discovery/D15/protocol.md) to test
+a single bit under the same US$0 cap. One fixed sweep plus verification.

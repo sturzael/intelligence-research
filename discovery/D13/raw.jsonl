@@ -1,0 +1,66 @@
+{"counter": {"broken": 33, "example": ["LS", "SL"], "pairs": 84}, "d": 3, "n": 2, "plain": {"broken": 429, "example": ["L", "R"], "pairs": 480}, "programs": 40}
+{"counter": {"broken": 0, "example": null, "pairs": 51}, "d": 3, "n": 3, "plain": {"broken": 68, "example": ["R", "LL"], "pairs": 119}, "programs": 40}
+{"counter": {"broken": 0, "example": null, "pairs": 51}, "d": 3, "n": 4, "plain": {"broken": 17, "example": ["LL", "RR"], "pairs": 68}, "programs": 40}
+{"counter": {"broken": 0, "example": null, "pairs": 51}, "d": 3, "n": 5, "plain": {"broken": 2, "example": ["RR", "LLL"], "pairs": 53}, "programs": 40}
+{"counter": {"broken": 0, "example": null, "pairs": 51}, "d": 3, "n": 6, "plain": {"broken": 1, "example": ["LLL", "RRR"], "pairs": 52}, "programs": 40}
+{"counter": {"broken": 0, "example": null, "pairs": 51}, "d": 3, "n": 7, "plain": {"broken": 0, "example": null, "pairs": 51}, "programs": 40}
+{"counter": {"broken": 373, "example": ["LS", "SL"], "pairs": 757}, "d": 4, "n": 2, "plain": {"broken": 4146, "example": ["L", "R"], "pairs": 4530}, "programs": 121}
+{"counter": {"broken": 8, "example": ["LSRR", "RRSL"], "pairs": 392}, "d": 4, "n": 3, "plain": {"broken": 798, "example": ["R", "LL"], "pairs": 1182}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 4, "plain": {"broken": 200, "example": ["LL", "RR"], "pairs": 584}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 5, "plain": {"broken": 34, "example": ["RR", "LLL"], "pairs": 418}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 6, "plain": {"broken": 19, "example": ["LLL", "RRR"], "pairs": 403}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 7, "plain": {"broken": 2, "example": ["RRR", "LLLL"], "pairs": 386}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 8, "plain": {"broken": 1, "example": ["LLLL", "RRRR"], "pairs": 385}, "programs": 121}
+{"counter": {"broken": 0, "example": null, "pairs": 384}, "d": 4, "n": 9, "plain": {"broken": 0, "example": null, "pairs": 384}, "programs": 121}
+{"counter": {"broken": 3696, "example": ["LS", "SL"], "pairs": 6360}, "d": 5, "n": 2, "plain": {"broken": 38559, "example": ["L", "R"], "pairs": 41223}, "programs": 364}
+{"counter": {"broken": 204, "example": ["LSRR", "RRSL"], "pairs": 2868}, "d": 5, "n": 3, "plain": {"broken": 8272, "example": ["R", "LL"], "pairs": 10936}, "programs": 364}
+{"counter": {"broken": 5, "example": ["LSRRR", "RRRSL"], "pairs": 2669}, "d": 5, "n": 4, "plain": {"broken": 2084, "example": ["LL", "RR"], "pairs": 4748}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 5, "plain": {"broken": 397, "example": ["RR", "LLL"], "pairs": 3061}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 6, "plain": {"broken": 235, "example": ["LLL", "RRR"], "pairs": 2899}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 7, "plain": {"broken": 40, "example": ["RRR", "LLLL"], "pairs": 2704}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 8, "plain": {"broken": 23, "example": ["LLLL", "RRRR"], "pairs": 2687}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 9, "plain": {"broken": 2, "example": ["RRRR", "LLLLL"], "pairs": 2666}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 10, "plain": {"broken": 1, "example": ["LLLLL", "RRRRR"], "pairs": 2665}, "programs": 364}
+{"counter": {"broken": 0, "example": null, "pairs": 2664}, "d": 5, "n": 11, "plain": {"broken": 0, "example": null, "pairs": 2664}, "programs": 364}
+{"counter": {"broken": 34702, "example": ["LS", "SL"], "pairs": 53091}, "d": 6, "n": 2, "plain": {"broken": 354529, "example": ["L", "R"], "pairs": 372918}, "programs": 1093}
+{"counter": {"broken": 3214, "example": ["LSRR", "RRSL"], "pairs": 21600}, "d": 6, "n": 3, "plain": {"broken": 80934, "example": ["R", "LL"], "pairs": 99320}, "programs": 1093}
+{"counter": {"broken": 147, "example": ["LSRRR", "RRRSL"], "pairs": 18536}, "d": 6, "n": 4, "plain": {"broken": 20706, "example": ["LL", "RR"], "pairs": 39095}, "programs": 1093}
+{"counter": {"broken": 6, "example": ["LSRRRR", "RRRRSL"], "pairs": 18395}, "d": 6, "n": 5, "plain": {"broken": 4025, "example": ["RR", "LLL"], "pairs": 22414}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 6, "plain": {"broken": 2442, "example": ["LLL", "RRR"], "pairs": 20831}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 7, "plain": {"broken": 520, "example": ["RRR", "LLLL"], "pairs": 18909}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 8, "plain": {"broken": 329, "example": ["LLLL", "RRRR"], "pairs": 18718}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 9, "plain": {"broken": 48, "example": ["RRRR", "LLLLL"], "pairs": 18437}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 10, "plain": {"broken": 27, "example": ["LLLLL", "RRRRR"], "pairs": 18416}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 11, "plain": {"broken": 2, "example": ["RRRRR", "LLLLLL"], "pairs": 18391}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 12, "plain": {"broken": 1, "example": ["LLLLLL", "RRRRRR"], "pairs": 18390}, "programs": 1093}
+{"counter": {"broken": 0, "example": null, "pairs": 18389}, "d": 6, "n": 13, "plain": {"broken": 0, "example": null, "pairs": 18389}, "programs": 1093}
+{"counter": {"broken": 316746, "example": ["LS", "SL"], "pairs": 443960}, "d": 7, "n": 2, "plain": {"broken": 3233146, "example": ["L", "R"], "pairs": 3360360}, "programs": 3280}
+{"counter": {"broken": 40771, "example": ["LSRR", "RRSL"], "pairs": 167892}, "d": 7, "n": 3, "plain": {"broken": 768982, "example": ["R", "LL"], "pairs": 896103}, "programs": 3280}
+{"counter": {"broken": 2619, "example": ["LSRRR", "RRRSL"], "pairs": 129833}, "d": 7, "n": 4, "plain": {"broken": 200522, "example": ["LL", "RR"], "pairs": 327736}, "programs": 3280}
+{"counter": {"broken": 200, "example": ["LSRRRR", "RRRRSL"], "pairs": 127414}, "d": 7, "n": 5, "plain": {"broken": 38308, "example": ["RR", "LLL"], "pairs": 165522}, "programs": 3280}
+{"counter": {"broken": 7, "example": ["LSRRRRR", "RRRRRSL"], "pairs": 127221}, "d": 7, "n": 6, "plain": {"broken": 23270, "example": ["LLL", "RRR"], "pairs": 150484}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 7, "plain": {"broken": 5635, "example": ["RRR", "LLLL"], "pairs": 132849}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 8, "plain": {"broken": 3813, "example": ["LLLL", "RRRR"], "pairs": 131027}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 9, "plain": {"broken": 718, "example": ["RRRR", "LLLLL"], "pairs": 127932}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 10, "plain": {"broken": 441, "example": ["LLLLL", "RRRRR"], "pairs": 127655}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 11, "plain": {"broken": 56, "example": ["RRRRR", "LLLLLL"], "pairs": 127270}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 12, "plain": {"broken": 31, "example": ["LLLLLL", "RRRRRR"], "pairs": 127245}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 13, "plain": {"broken": 2, "example": ["RRRRRR", "LLLLLLL"], "pairs": 127216}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 14, "plain": {"broken": 1, "example": ["LLLLLLL", "RRRRRRR"], "pairs": 127215}, "programs": 3280}
+{"counter": {"broken": 0, "example": null, "pairs": 127214}, "d": 7, "n": 15, "plain": {"broken": 0, "example": null, "pairs": 127214}, "programs": 3280}
+{"counter": {"broken": 2848814, "example": ["LS", "SL"], "pairs": 3739069}, "d": 8, "n": 2, "plain": {"broken": 29370205, "example": ["L", "R"], "pairs": 30260460}, "programs": 9841}
+{"counter": {"broken": 458837, "example": ["LSRR", "RRSL"], "pairs": 1347385}, "d": 8, "n": 3, "plain": {"broken": 7181852, "example": ["R", "LL"], "pairs": 8070400}, "programs": 9841}
+{"counter": {"broken": 36985, "example": ["LSRRR", "RRRSL"], "pairs": 927236}, "d": 8, "n": 4, "plain": {"broken": 1912597, "example": ["LL", "RR"], "pairs": 2802848}, "programs": 9841}
+{"counter": {"broken": 3936, "example": ["LSRRRR", "RRRRSL"], "pairs": 894191}, "d": 8, "n": 5, "plain": {"broken": 353204, "example": ["RR", "LLL"], "pairs": 1243459}, "programs": 9841}
+{"counter": {"broken": 269, "example": ["LSRRRRR", "RRRRRSL"], "pairs": 890524}, "d": 8, "n": 6, "plain": {"broken": 211572, "example": ["LLL", "RRR"], "pairs": 1101827}, "programs": 9841}
+{"counter": {"broken": 8, "example": ["LSRRRRRR", "RRRRRRSL"], "pairs": 890263}, "d": 8, "n": 7, "plain": {"broken": 55523, "example": ["RRR", "LLLL"], "pairs": 945778}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 8, "plain": {"broken": 39412, "example": ["LLLL", "RRRR"], "pairs": 929667}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 9, "plain": {"broken": 8670, "example": ["RRRR", "LLLLL"], "pairs": 898925}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 10, "plain": {"broken": 5699, "example": ["LLLLL", "RRRRR"], "pairs": 895954}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 11, "plain": {"broken": 950, "example": ["RRRRR", "LLLLLL"], "pairs": 891205}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 12, "plain": {"broken": 569, "example": ["LLLLLL", "RRRRRR"], "pairs": 890824}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 13, "plain": {"broken": 64, "example": ["RRRRRR", "LLLLLLL"], "pairs": 890319}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 14, "plain": {"broken": 35, "example": ["LLLLLLL", "RRRRRRR"], "pairs": 890290}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 15, "plain": {"broken": 2, "example": ["RRRRRRR", "LLLLLLLL"], "pairs": 890257}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 16, "plain": {"broken": 1, "example": ["LLLLLLLL", "RRRRRRRR"], "pairs": 890256}, "programs": 9841}
+{"counter": {"broken": 0, "example": null, "pairs": 890255}, "d": 8, "n": 17, "plain": {"broken": 0, "example": null, "pairs": 890255}, "programs": 9841}
