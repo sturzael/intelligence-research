@@ -1,0 +1,20 @@
+"""Print the language pilot totals from saved records."""
+import json
+from pathlib import Path
+from statistics import median
+
+
+def rows(name):
+    return [json.loads(line) for line in (Path(__file__).parent/name/'raw.jsonl').read_text().splitlines()]
+
+
+for n in (5, 6, 7):
+    data = [r for r in rows('D10') if r['n'] == n]
+    print('size', n, 'sweep costs', data[0]['sweep_cost'], sum(r['sweep_cost'] for r in data[1:]))
+    for key in ('effort', 'compiled', 'words'):
+        print(key, [(r['selected'], r['vocabulary'],round(r[key]/r['targets'], 3))
+                    for r in data if r['selected']], 'median', median(r[key]/r['targets'] for r in data[1:]))
+for group in ('hard', 'broad'):
+    data = [r['trials'] for r in rows('D11') if r['group'] == group]
+    for k in data[0]:
+        print(group, k, sum(d[k][0] is not None for d in data), sum(d[k][1] for d in data)/len(data))

@@ -121,3 +121,9 @@ D10 idea on bounding mistakes remains unrun and has no assigned ID.
 
 - [D10: learn an executable vocabulary](discovery/D10/protocol.md)
 - [D11: language versus search on hard targets](discovery/D11/protocol.md)
+
+## D12 · 1 January 2027
+
+D10 and D11 completed. Shorter solutions can take more work to find.
+Approved [grammar test](discovery/D12/protocol.md) under the same US$0 local
+cap. One fixed sweep plus replay.
