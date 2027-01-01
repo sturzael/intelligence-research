@@ -144,3 +144,7 @@ then replay for verification. Keep the existing records unchanged.
 
 D13 and D14 completed. Approved [D15](discovery/D15/protocol.md) to test
 a single bit under the same US$0 cap. One fixed sweep plus verification.
+
+D15 completed. Approved [D16](discovery/D16/protocol.md) to integrate
+the one-bit rule in the solver. US$0 incremental spend. Run the fixed
+grid once plus replay and validation.

@@ -1,0 +1,56 @@
+{"d": 3, "n": 3, "needed": 5, "parity": {"errors": 34, "example": ["LLL", "RRR"]}, "plain": {"errors": 68, "example": ["", "LLL"]}, "programs": 40, "sign": {"errors": 20, "example": ["", "LLL"]}}
+{"d": 3, "n": 4, "needed": 2, "parity": {"errors": 15, "example": ["L", "RRR"]}, "plain": {"errors": 17, "example": ["L", "RRR"]}, "programs": 40, "sign": {"errors": 0, "example": null}}
+{"d": 3, "n": 5, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LL", "RRR"]}, "programs": 40, "sign": {"errors": 0, "example": null}}
+{"d": 3, "n": 6, "needed": 2, "parity": {"errors": 1, "example": ["LLL", "RRR"]}, "plain": {"errors": 1, "example": ["LLL", "RRR"]}, "programs": 40, "sign": {"errors": 0, "example": null}}
+{"d": 3, "n": 7, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 40, "sign": {"errors": 0, "example": null}}
+{"d": 4, "n": 4, "needed": 3, "parity": {"errors": 154, "example": ["", "LLLL"]}, "plain": {"errors": 200, "example": ["", "LLLL"]}, "programs": 121, "sign": {"errors": 27, "example": ["", "LLLL"]}}
+{"d": 4, "n": 5, "needed": 2, "parity": {"errors": 2, "example": ["LSLS", "SRSR"]}, "plain": {"errors": 34, "example": ["L", "RRRR"]}, "programs": 121, "sign": {"errors": 0, "example": null}}
+{"d": 4, "n": 6, "needed": 2, "parity": {"errors": 19, "example": ["LL", "RRRR"]}, "plain": {"errors": 19, "example": ["LL", "RRRR"]}, "programs": 121, "sign": {"errors": 0, "example": null}}
+{"d": 4, "n": 7, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLL", "RRRR"]}, "programs": 121, "sign": {"errors": 0, "example": null}}
+{"d": 4, "n": 8, "needed": 2, "parity": {"errors": 1, "example": ["LLLL", "RRRR"]}, "plain": {"errors": 1, "example": ["LLLL", "RRRR"]}, "programs": 121, "sign": {"errors": 0, "example": null}}
+{"d": 4, "n": 9, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 121, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 5, "needed": 3, "parity": {"errors": 47, "example": ["LLLLL", "RRRRR"]}, "plain": {"errors": 397, "example": ["", "LLLLL"]}, "programs": 364, "sign": {"errors": 19, "example": ["", "LLLLL"]}}
+{"d": 5, "n": 6, "needed": 2, "parity": {"errors": 233, "example": ["L", "RRRRR"]}, "plain": {"errors": 235, "example": ["L", "RRRRR"]}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 7, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 40, "example": ["LL", "RRRRR"]}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 8, "needed": 2, "parity": {"errors": 23, "example": ["LLL", "RRRRR"]}, "plain": {"errors": 23, "example": ["LLL", "RRRRR"]}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 9, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLLL", "RRRRR"]}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 10, "needed": 2, "parity": {"errors": 1, "example": ["LLLLL", "RRRRR"]}, "plain": {"errors": 1, "example": ["LLLLL", "RRRRR"]}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 5, "n": 11, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 364, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 6, "needed": 3, "parity": {"errors": 2388, "example": ["", "LLLLLL"]}, "plain": {"errors": 2442, "example": ["", "LLLLLL"]}, "programs": 1093, "sign": {"errors": 106, "example": ["", "LLLLLL"]}}
+{"d": 6, "n": 7, "needed": 2, "parity": {"errors": 2, "example": ["LSLSLS", "SRSRSR"]}, "plain": {"errors": 520, "example": ["L", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 8, "needed": 2, "parity": {"errors": 329, "example": ["LL", "RRRRRR"]}, "plain": {"errors": 329, "example": ["LL", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 9, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 48, "example": ["LLL", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 10, "needed": 2, "parity": {"errors": 27, "example": ["LLLL", "RRRRRR"]}, "plain": {"errors": 27, "example": ["LLLL", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 11, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLLLL", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 12, "needed": 2, "parity": {"errors": 1, "example": ["LLLLLL", "RRRRRR"]}, "plain": {"errors": 1, "example": ["LLLLLL", "RRRRRR"]}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 6, "n": 13, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 1093, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 7, "needed": 3, "parity": {"errors": 63, "example": ["LLLLLLL", "RRRRRRR"]}, "plain": {"errors": 5635, "example": ["", "LLLLLLL"]}, "programs": 3280, "sign": {"errors": 106, "example": ["", "LLLLLLL"]}}
+{"d": 7, "n": 8, "needed": 2, "parity": {"errors": 3811, "example": ["L", "RRRRRRR"]}, "plain": {"errors": 3813, "example": ["L", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 9, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 718, "example": ["LL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 10, "needed": 2, "parity": {"errors": 441, "example": ["LLL", "RRRRRRR"]}, "plain": {"errors": 441, "example": ["LLL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 11, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 56, "example": ["LLLL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 12, "needed": 2, "parity": {"errors": 31, "example": ["LLLLL", "RRRRRRR"]}, "plain": {"errors": 31, "example": ["LLLLL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 13, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLLLLL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 14, "needed": 2, "parity": {"errors": 1, "example": ["LLLLLLL", "RRRRRRR"]}, "plain": {"errors": 1, "example": ["LLLLLLL", "RRRRRRR"]}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 7, "n": 15, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 3280, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 8, "needed": 3, "parity": {"errors": 39342, "example": ["", "LLLLLLLL"]}, "plain": {"errors": 39412, "example": ["", "LLLLLLLL"]}, "programs": 9841, "sign": {"errors": 649, "example": ["", "LLLLLLLL"]}}
+{"d": 8, "n": 9, "needed": 2, "parity": {"errors": 2, "example": ["LSLSLSLS", "SRSRSRSR"]}, "plain": {"errors": 8670, "example": ["L", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 10, "needed": 2, "parity": {"errors": 5699, "example": ["LL", "RRRRRRRR"]}, "plain": {"errors": 5699, "example": ["LL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 11, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 950, "example": ["LLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 12, "needed": 2, "parity": {"errors": 569, "example": ["LLLL", "RRRRRRRR"]}, "plain": {"errors": 569, "example": ["LLLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 13, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 64, "example": ["LLLLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 14, "needed": 2, "parity": {"errors": 35, "example": ["LLLLLL", "RRRRRRRR"]}, "plain": {"errors": 35, "example": ["LLLLLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 15, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLLLLLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 16, "needed": 2, "parity": {"errors": 1, "example": ["LLLLLLLL", "RRRRRRRR"]}, "plain": {"errors": 1, "example": ["LLLLLLLL", "RRRRRRRR"]}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 8, "n": 17, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 9841, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 9, "needed": 3, "parity": {"errors": 79, "example": ["LLLLLLLLL", "RRRRRRRRR"]}, "plain": {"errors": 92891, "example": ["", "LLLLLLLLL"]}, "programs": 29524, "sign": {"errors": 649, "example": ["", "LLLLLLLLL"]}}
+{"d": 9, "n": 10, "needed": 2, "parity": {"errors": 64415, "example": ["L", "RRRRRRRRR"]}, "plain": {"errors": 64417, "example": ["L", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 11, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 12724, "example": ["LL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 12, "needed": 2, "parity": {"errors": 8115, "example": ["LLL", "RRRRRRRRR"]}, "plain": {"errors": 8115, "example": ["LLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 13, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 1214, "example": ["LLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 14, "needed": 2, "parity": {"errors": 713, "example": ["LLLLL", "RRRRRRRRR"]}, "plain": {"errors": 713, "example": ["LLLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 15, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 72, "example": ["LLLLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 16, "needed": 2, "parity": {"errors": 39, "example": ["LLLLLLL", "RRRRRRRRR"]}, "plain": {"errors": 39, "example": ["LLLLLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 17, "needed": 2, "parity": {"errors": 0, "example": null}, "plain": {"errors": 2, "example": ["LLLLLLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 18, "needed": 2, "parity": {"errors": 1, "example": ["LLLLLLLLL", "RRRRRRRRR"]}, "plain": {"errors": 1, "example": ["LLLLLLLLL", "RRRRRRRRR"]}, "programs": 29524, "sign": {"errors": 0, "example": null}}
+{"d": 9, "n": 19, "needed": 1, "parity": {"errors": 0, "example": null}, "plain": {"errors": 0, "example": null}, "programs": 29524, "sign": {"errors": 0, "example": null}}

@@ -428,3 +428,342 @@ theorem index_semantics (n : Int) (w : Word) (x : Int) :
 #print axioms stable_iff
 #print axioms index_semantics
 end RingTest
+
+/- D15: what if the message retains just the sign of the count?
+   First bound the cost of two swap traces that differ by a rotation.
+   For a required rotation k, charge n-k for each positive step taken
+   by a tile and k for each negative one. Each exchange costs n in total.
+   The second trace uses the opposite prices. -/
+namespace RingTest
+open Op
+
+private def total (f : Int → Int) : Nat → Int
+  | 0 => 0
+  | n+1 => total f n + f n
+
+private theorem add_total (f g : Int → Int) (n : Nat) :
+    total (fun x => f x + g x) n = total f n + total g n := by
+  induction n with
+  | zero => rfl
+  | succ n ih => simp only [total, ih]; omega
+
+private theorem total_lb (f : Int → Int) (n : Nat) (b : Int)
+    (h : ∀ x : Int, 0 ≤ x → x < n → b ≤ f x) : (n : Int)*b ≤ total f n := by
+  induction n with
+  | zero => simp [total]
+  | succ n ih =>
+    have := ih (fun x l r => h x l (by omega))
+    have := h n (by omega) (by omega)
+    simp only [total, Int.natCast_succ, Int.add_mul, Int.one_mul]
+    omega
+
+private def point (a c x : Int) : Int := if x = a then c else 0
+
+private theorem point_total (a c : Int) (n : Nat) (ha : 0 ≤ a) :
+    total (point a c) n = if a < n then c else 0 := by
+  induction n with
+  | zero => simp [total, show ¬a < 0 by omega]
+  | succ n ih =>
+    rw [total, ih, point]
+    split <;> split <;> split <;> omega
+
+private theorem flip_total (f : Int → Int) (n : Nat) (a b : Int)
+    (ha : 0 ≤ a ∧ a < n) (hb : 0 ≤ b ∧ b < n) :
+    total (fun x => f (flip a b x)) n = total f n := by
+  by_cases e : a = b
+  · subst b
+    have triv (x : Int) : flip a a x = x := by unfold flip; split <;> simp_all
+    simp only [triv]
+  have form : (fun x => f (flip a b x)) =
+      fun x => f x + point a (f b - f a) x + point b (f a - f b) x := by
+    funext x
+    by_cases u : x = a
+    · subst x; simp [flip, point, e]; omega
+    by_cases v : x = b
+    · subst x; simp [flip, point, Ne.symm e]; omega
+    simp [flip, point, u, v]
+  rw [form, add_total, add_total, point_total _ _ _ ha.1, point_total _ _ _ hb.1,
+      if_pos ha.2, if_pos hb.2]
+  omega
+
+private def price (n k : Int) : List Int → Int → Int
+  | [], _ => 0
+  | i :: s, x =>
+    point (i%n) (n-k) x + point ((i+1)%n) k x +
+    price n k s (flip (i%n) ((i+1)%n) x)
+
+private theorem paid (n : Nat) (hn : 2 ≤ n) (k : Int) (s : List Int) :
+    total (price n k s) n = (n : Int)*s.length := by
+  induction s with
+  | nil =>
+    have h : price n k [] = fun _ => 0 := rfl
+    have z (m : Nat) : total (fun _ => 0) m = 0 := by
+      induction m <;> simp_all [total]
+    simp [h, z]
+  | cons i s ih =>
+    have ok (x : Int) : 0 ≤ x%n ∧ x%n < n :=
+      ⟨Int.emod_nonneg _ (by omega), Int.emod_lt_of_pos _ (by omega)⟩
+    have form : price n k (i :: s) = fun x =>
+        (point (i%n) (n-k) x + point ((i+1)%n) k x) +
+        price n k s (flip (i%n) ((i+1)%n) x) := rfl
+    rw [form, add_total, add_total, flip_total _ _ _ _ (ok i) (ok (i+1)),
+        point_total _ _ _ (ok i).1, point_total _ _ _ (ok (i+1)).1,
+        if_pos (ok i).2, if_pos (ok (i+1)).2, ih]
+    simp only [List.length_cons, Int.natCast_succ, Int.mul_add, Int.mul_one]
+    omega
+
+private theorem travelled (n k : Int) (hn : 2 ≤ n) (s : List Int) (x : Int)
+    (hx : 0 ≤ x ∧ x < n) :
+    ∃ z : Int, run (wrap n) s x = (x+z)%n ∧
+      z*(n-k) ≤ price n k s x ∧ -z*k ≤ price n k s x := by
+  induction s generalizing x with
+  | nil =>
+    refine ⟨0, ?_⟩
+    simp [run, price, Int.emod_eq_of_lt hx.1 hx.2]
+  | cons i s ih =>
+    have ok (v : Int) : 0 ≤ v%n ∧ v%n < n :=
+      ⟨Int.emod_nonneg _ (by omega), Int.emod_lt_of_pos _ (by omega)⟩
+    have ne : i%n ≠ (i+1)%n := by
+      intro h
+      have := close (by omega) (by omega) h
+      omega
+    by_cases a : x = i%n
+    · subst x
+      obtain ⟨z, e, u, v⟩ := ih _ (ok (i+1))
+      refine ⟨z+1, ?_, ?_, ?_⟩
+      · simp only [run, wrap, flip, if_true, e, Int.emod_add_emod]
+        congr 1; omega
+      · simp only [price, flip, point, if_true, if_neg ne, Int.add_mul, Int.one_mul]
+        omega
+      · simp only [price, flip, point, if_true, if_neg ne, Int.neg_mul, Int.add_mul, Int.one_mul]
+        rw [Int.neg_mul] at v
+        omega
+    by_cases b : x = (i+1)%n
+    · subst x
+      obtain ⟨z, e, u, v⟩ := ih _ (ok i)
+      refine ⟨z-1, ?_, ?_, ?_⟩
+      · simp only [run, wrap, flip, if_neg a, if_true, e, Int.emod_add_emod]
+        congr 1; omega
+      · simp only [price, flip, point, if_neg a, if_true, Int.sub_mul, Int.one_mul]
+        omega
+      · simp only [price, flip, point, if_neg a, if_true, Int.neg_mul, Int.sub_mul, Int.one_mul]
+        rw [Int.neg_mul] at v
+        omega
+    · obtain ⟨z, e, u, v⟩ := ih x hx
+      exact ⟨z, by simp [run, wrap, flip, a, b, e],
+        by simpa [price, point, flip, a, b] using u,
+        by simpa [price, point, flip, a, b] using v⟩
+
+private theorem rotation_cost {n k : Int} {p q : Word}
+    (hn : 2 ≤ n) (hk : 0 < k) (lt : k < n) (e : drift p - drift q = k)
+    (h : Agree n p q) :
+    k*(n-k) ≤ ((sites p).length : Int) + (sites q).length := by
+  let f := price n k (sites p)
+  let g := price n (n-k) (sites q)
+  have lower (x : Int) (a : 0 ≤ x) (b : x < n) : k*(n-k) ≤ f x + g x := by
+    obtain ⟨u, ep, up, un⟩ := travelled n k hn (sites p) x ⟨a,b⟩
+    obtain ⟨v, eq, vp, vn⟩ := travelled n (n-k) hn (sites q) x ⟨a,b⟩
+    have same := h x
+    simp only [position, Int.emod_eq_of_lt a b, ep, eq, Int.emod_sub_emod] at same
+    unfold f g
+    by_cases large : k ≤ u-v
+    · have bound := Int.mul_le_mul_of_nonneg_right large (show 0 ≤ n-k by omega)
+      rw [Int.sub_mul] at bound
+      rw [Int.neg_mul] at vn
+      omega
+    · have far : n-k ≤ v-u := by
+        apply Classical.byContradiction
+        intro small
+        have := close (by omega) (by omega) same
+        omega
+      have bound := Int.mul_le_mul_of_nonneg_right far (show 0 ≤ k by omega)
+      rw [Int.sub_mul v u k, Int.mul_comm (n-k) k] at bound
+      rw [Int.neg_mul] at un
+      rw [show n-(n-k) = k by omega] at vp
+      omega
+  have z := total_lb (fun x => f x + g x) n.toNat (k*(n-k)) (fun x a b => lower x a (by omega))
+  have en : (n.toNat : Int) = n := by omega
+  have calc_price (a : Int) (s : List Int) :
+      total (price n a s) n.toNat = n*s.length := by
+    have pr := paid n.toNat (by omega) a s
+    rw [en] at pr
+    exact pr
+  rw [en, add_total] at z
+  unfold f g at z
+  rw [calc_price, calc_price, ← Int.mul_add] at z
+  exact Int.le_of_mul_le_mul_left z (by omega)
+
+-- Without two well separated exchange sites, one untouched label
+-- would expose any unequal displacements less than a full turn apart.
+private theorem far_sites {d : Nat} {n : Int} {p q : Word} (hd : 3 ≤ d)
+    (hp : p.length ≤ d) (hq : q.length ≤ d) (hn : (d : Int) < n)
+    (pos : 0 < drift p - drift q) (small : drift p - drift q < n)
+    (e : Agree n p q) :
+    ∃ i ∈ sites p, ∃ j ∈ sites q, (d : Int)-1 ≤ i-j ∨ (d : Int)-1 ≤ j-i := by
+  have covered (x : Int) :
+      ∃ y, Touched (sites p ++ sites q) y ∧ y%n = x%n := by
+    apply Classical.byContradiction
+    intro no
+    have a : ∀ y, Touched (sites p) y → wrap n y ≠ x%n := by
+      rintro y ⟨i, hi, eq⟩ t
+      exact no ⟨y, ⟨i, List.mem_append.mpr (.inl hi), eq⟩, t⟩
+    have b : ∀ y, Touched (sites q) y → wrap n y ≠ x%n := by
+      rintro y ⟨i, hi, eq⟩ t
+      exact no ⟨y, ⟨i, List.mem_append.mpr (.inr hi), eq⟩, t⟩
+    have h := e x
+    unfold position at h
+    rw [stays _ _ _ a, stays _ _ _ b] at h
+    have := close (by omega) (by omega) h
+    omega
+  cases h : (sites p ++ sites q).min? with
+  | none =>
+    obtain ⟨_, ⟨_, hit, _⟩, _⟩ := covered 0
+    simp [List.min?_eq_none_iff.mp h] at hit
+  | some i =>
+    obtain ⟨lo, least⟩ := List.min?_eq_some_iff.mp h
+    obtain ⟨y, ⟨j, hi, ey⟩, eq⟩ := covered (i-1)
+    have order := least j hi
+    have gap : (d : Int)-1 ≤ j-i := by
+      apply Classical.byContradiction
+      intro short
+      have := close (by omega) (by omega) eq
+      omega
+    rcases List.mem_append.mp lo with a | a <;> rcases List.mem_append.mp hi with b | b
+    · have := internal d hd hp b a; omega
+    · exact ⟨i,a,j,b,.inr gap⟩
+    · exact ⟨j,b,i,a,.inl gap⟩
+    · have := internal d hd hq b a; omega
+
+private theorem price_gap {k n : Int} (hn : 5 ≤ n) (hk : 0 < k) (small : k ≤ n-2) :
+    k+2 < k*(n-k) := by
+  by_cases a : k = 1
+  · rw [a, Int.one_mul]; omega
+  by_cases b : k = 2
+  · rw [b, Int.two_mul]; omega
+  have h := Int.mul_le_mul_of_nonneg_left (show 2 ≤ n-k by omega) (show 0 ≤ k by omega)
+  rw [Int.mul_comm k 2, Int.two_mul] at h
+  omega
+
+def signBit (w : Word) : Bool := decide (drift w < 0)
+
+private theorem no_gap {d : Nat} {n : Int} {p q : Word}
+    (hd : 3 ≤ d) (hp : p.length ≤ d) (hq : q.length ≤ d)
+    (hn : (d : Int) < n) (big : 5 ≤ n)
+    (e : Agree n p q) (same : signBit p = signBit q)
+    (pos : drift q < drift p) : False := by
+  obtain ⟨l,r,u⟩ := bounds p
+  obtain ⟨a,b,v⟩ := bounds q
+  simp [signBit] at same
+  have small : drift p - drift q < n := by omega
+  obtain ⟨i, hi, j, hj, gap⟩ := far_sites hd hp hq hn (by omega) small e
+  have := List.length_pos_of_mem hi
+  have := List.length_pos_of_mem hj
+  have := u i hi
+  have := v j hj
+  let k := drift p - drift q
+  have low : 0 < k := by unfold k; omega
+  have high : k ≤ n-2 := by unfold k; omega
+  have upper : ((sites p).length : Int) + (sites q).length ≤ k+2 := by unfold k; omega
+  have lower := rotation_cost (by omega) low small rfl e
+  have := price_gap big low high
+  omega
+
+-- Only d=3,n=4 remains. Enumerate the 40 words in Lean's kernel.
+private def words : Nat → List Word
+  | 0 => [[]]
+  | d+1 => [] :: [L,R,S].flatMap (fun op => (words d).map (op :: ·))
+
+private theorem listed (d : Nat) (w : Word) (h : w.length ≤ d) :
+    w ∈ words d := by
+  induction d generalizing w with
+  | zero =>
+    have e : w = [] := List.eq_nil_of_length_eq_zero (by omega)
+    simp [words, e]
+  | succ d ih =>
+    cases w with
+    | nil => simp [words]
+    | cons op w =>
+      rw [words]
+      apply List.mem_cons_of_mem
+      refine List.mem_flatMap.mpr ⟨op, ?_, List.mem_map.mpr ⟨w, ih w ?_, rfl⟩⟩
+      · cases op <;> simp
+      · simp only [List.length_cons] at h
+        omega
+
+private def check4 (p q : Word) : Bool :=
+  signBit p != signBit q || drift p == drift q ||
+  position 4 p 0 != position 4 q 0 || position 4 p 1 != position 4 q 1 ||
+  position 4 p 2 != position 4 q 2 || position 4 p 3 != position 4 q 3
+
+set_option maxRecDepth 4000 in
+set_option maxHeartbeats 3000000 in
+private theorem tiny : (words 3).all (fun p => (words 3).all (check4 p)) = true := by
+  decide +kernel
+
+private theorem recover_sign {d : Nat} {n : Int} {p q : Word}
+    (hd : 3 ≤ d) (hp : p.length ≤ d) (hq : q.length ≤ d)
+    (hn : (d : Int) < n) (e : Agree n p q) (same : signBit p = signBit q) :
+    drift p = drift q := by
+  by_cases big : 5 ≤ n
+  · by_cases a : drift q < drift p
+    · exact False.elim (no_gap hd hp hq hn big e same a)
+    by_cases b : drift p < drift q
+    · exact False.elim (no_gap hd hq hp hn big (fun x => (e x).symm) same.symm b)
+    omega
+  · have four : n = 4 := by omega
+    subst n
+    have row := List.all_eq_true.mp tiny p (listed 3 p (by omega))
+    have cell := List.all_eq_true.mp row q (listed 3 q (by omega))
+    simpa [check4, same, e 0, e 1, e 2, e 3] using cell
+
+-- This lower bound applies to *any* deterministic, one-bit annotation of
+-- each word. At n ≤ d, the empty word, L^n and R^n all look the same.
+theorem bit_necessary {d : Nat} {n : Int} (hn : 2 ≤ n) (tag : Word → Bool)
+    (safe : Safe d n (fun p q => tag p = tag q)) : (d : Int) < n := by
+  apply Classical.byContradiction
+  intro small
+  let k := n.toNat
+  have kn : (k : Int) = n := by unfold k; omega
+  let p := List.replicate k L
+  let q := List.replicate k R
+  have hp : p.length ≤ d := by simp [p]; omega
+  have hq : q.length ≤ d := by simp [q]; omega
+  have hz : ([] : Word).length ≤ d := by simp
+  have left : drift p = n := (left_run k).1.trans kn
+  have right : drift q = -n := (right_run k).1.trans (by rw [kn])
+  have zero : drift [] = 0 := rfl
+  have ap : Agree n p [] := by
+    intro x
+    simp only [position, left, zero, show sites p = [] from (left_run k).2, sites, run,
+      Int.sub_emod_right, Int.sub_zero]
+  have aq : Agree n q [] := by
+    intro x
+    simp only [position, right, zero, show sites q = [] from (right_run k).2, sites, run,
+      show x%n - -n = x%n + n by omega, Int.add_emod_right, Int.sub_zero]
+  have distinguish (a b : Word) (ha : a.length ≤ d) (hb : b.length ≤ d)
+      (ab : Agree n a b) (ne : drift a ≠ drift b) : tag a ≠ tag b := by
+    intro t
+    exact ne (recover_drift ha hb (by omega : 2*(d : Int) < 2*d+1)
+      (safe a b ha hb t ab _ (by omega)))
+  have l := distinguish p [] hp hz ap (by omega)
+  have r := distinguish q [] hq hz aq (by omega)
+  have both := distinguish p q hp hq (fun x => (ap x).trans (aq x).symm) (by omega)
+  cases a : tag p <;> cases b : tag q <;> cases c : tag [] <;> simp_all
+
+theorem sign_cutoff (d : Nat) (n : Int) (hd : 3 ≤ d) (hn : 2 ≤ n) :
+    Safe d n (fun p q => signBit p = signBit q) ↔ (d : Int) < n := by
+  refine ⟨bit_necessary hn signBit, ?_⟩
+  intro large p q hp hq same e m hm
+  exact counted_transfer hd hp hq (by omega) (by omega)
+    (recover_sign hd hp hq large e same) e
+
+theorem best_bit (d : Nat) (n : Int) (hd : 3 ≤ d) (hn : 2 ≤ n) :
+    (∃ tag : Word → Bool, Safe d n (fun p q => tag p = tag q)) ↔ (d : Int) < n := by
+  constructor
+  · rintro ⟨tag, ok⟩
+    exact bit_necessary hn tag ok
+  · exact fun h => ⟨signBit, (sign_cutoff d n hd hn).mpr h⟩
+
+#print axioms sign_cutoff
+#print axioms best_bit
+end RingTest
