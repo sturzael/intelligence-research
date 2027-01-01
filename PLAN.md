@@ -90,3 +90,8 @@ Keep E020 separate. Each link fixes the question, control and stopping rule.
 
 First grids completed and replayed. [Findings and proposed follow-up](discovery/).
 Further runs beyond verification need a new protocol and budget.
+
+## D07 · 1 January 2027
+
+Approved to continue with [learning which experiment to try](discovery/D07/protocol.md).
+US$0 incremental spend. Local deterministic grid once plus verification.
