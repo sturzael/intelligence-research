@@ -130,3 +130,14 @@ cap. One fixed sweep plus replay.
 
 D10–D12 completed. Keep cancellation as a baseline for any future study.
 No further runs scheduled.
+
+## D13 and D14 · 1 January 2027
+
+Approved continuation of the local symbolic language pilots. US$0 incremental
+spending, no model calls in the experiments. Freeze protocols, score once,
+then replay for verification. Keep the existing records unchanged.
+
+- [D13: smallest safe observation](discovery/D13/protocol.md). Seek a proof
+  in Lean plus explicit counterexamples to every smaller one-size test.
+- [D14: learn what to record](discovery/D14/protocol.md). Separate a
+  human-supplied language of counters from the learner's selection within it.
