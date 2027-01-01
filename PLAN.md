@@ -1,6 +1,31 @@
-# Notes that can be corrected
+# Research plan
 
-**Current plan · 23 December 2026 · Proposed, nothing run** · [Why this question](LITERATURE-REVIEW.md) · [How we work](METHODOLOGY.md) · [Earlier plan](notes/PLAN-2026-12-22.md)
+## What should a learner keep? · 2 January 2027
+
+**Current puzzle work.** We know the exact cost of a safe tag in two
+settings. A learner can fit the small case and still fail when the problem
+grows. [Evidence](EVIDENCE.md) · [Proofs](discovery/representation/proofs/).
+
+1. **R03 · approved, US$0.** [Test a new way to read the existing counters](discovery/representation/experiments/R03/protocol.md).
+   Fit once on gaps 3–5 and freeze before testing 6–10. Keep all failures,
+   check both kinds of error and try to prove the selected rule in Lean.
+   Local CPU only. One sweep plus verification. No recurring jobs.
+2. **Proposed.** If the selected rule transfers, remove the supplied
+   counters. Require joint selection of the updates and the two output
+   bits with a fixed search budget. Compare to keeping the old updates.
+   If it fails, isolate which training-equivalent rules disagree and test
+   whether one extra observation selects a rule that survives new sizes.
+3. **Proposed.** Change the operation or move limit, withhold the target
+   construction, and measure total cost against a direct solver. Count
+   failed searches, training observations, verification and runtime.
+   An exact tag alone makes no claim about speed.
+
+Only step 1 is authorised here. Each subsequent study needs a separate
+protocol and budget. The earlier notes programme below is independent.
+
+## Notes that can be corrected
+
+**Single-handover proposal · 23 December 2026 · Not run** · [Why this question](LITERATURE-REVIEW.md) · [How we work](METHODOLOGY.md) · [Earlier plan](notes/PLAN-2026-12-22.md)
 
 **What should a note contain so the next learner uses it when it's true and drops it when it's false?**
 
@@ -153,6 +178,7 @@ D16 completed and verified. [One-bit result and limitations](discovery/D15/).
 Next open question: which other operations admit a small certificate of
 transfer? Treat changing the swap or adding a data-dependent move as a
 new task. No new scoring is scheduled by these repository scripts.
+
 ## R01 and R02 · 2 January 2027
 
 [Representation experiments](discovery/representation/) continue D16 with
