@@ -95,3 +95,10 @@ Further runs beyond verification need a new protocol and budget.
 
 Approved to continue with [learning which experiment to try](discovery/D07/protocol.md).
 US$0 incremental spend. Local deterministic grid once plus verification.
+
+D07 completed. The updating learner repeatedly reset outside its family.
+
+## D08 · 1 January 2027
+
+Approved follow-up on [choosing a method](discovery/D08/protocol.md).
+US$0 incremental spend, local fixed grid once plus replay.
