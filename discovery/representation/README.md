@@ -2,6 +2,8 @@
 
 On four tiles, six different programs give exactly the same answer. Add one tile and all six answers differ. A learner found a way to distinguish them. It also started rejecting thousands of perfectly good rules when we let the programs grow.
 
+**[R04 · Can a learner work out what to count?](experiments/R04/)** We hid the counter updates and renamed the moves. All six guided searches recovered an exact test. One random search failed and another found a different rule that Lean also verifies.
+
 **[R03 · The old counters knew enough](experiments/R03/)**. Keeping the same counters and giving the learner the swap distance let it find an optimal two-bit test for every gap of at least three. Lean also checks why the counters alone cannot do this across sizes.
 
 **[Read the original one-bit review](review.md)** · **[R01 · fit](experiments/R01/)** · **[R02 · transfer](experiments/R02/)** · **[Proof guide](proofs/)**

@@ -57,6 +57,9 @@ class Recheck(unittest.TestCase):
     def test_r03(self):
         subprocess.run([sys.executable, "-B", HERE / "experiments/R03/check.py"], check=True)
 
+    def test_r04(self):
+        subprocess.run([sys.executable, "-B", HERE / "experiments/R04/check.py"], check=True)
+
     def test_witnesses(self):
         group = ("LLX", "LXR", "RRX", "RXL", "XLL", "XRR")
         for word in group:
@@ -128,7 +131,7 @@ def proofs():
         env = dict(os.environ, LEAN_PATH=build)
         for path in [Path("discovery/Cutoff.lean")] + [
             Path("discovery/representation/proofs") / (name + ".lean")
-            for name in ("Horizon", "Six", "Opposite", "Readout", "Context")
+            for name in ("Horizon", "Six", "Opposite", "Readout", "Context", "Anonymity")
         ]:
             target = Path(build) / path.with_suffix(".olean")
             target.parent.mkdir(parents=True, exist_ok=True)

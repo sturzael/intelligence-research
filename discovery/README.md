@@ -44,7 +44,7 @@ actual witness, which need not be the smallest.
 
 ## Changing the swap
 
-[R01 through R03](representation/) have their own [verifier](representation/verify.py). Run `python3 -B discovery/representation/verify.py` from the repository root. The D-series runner below is unchanged.
+[R01 through R04](representation/) have their own [verifier](representation/verify.py). Run `python3 -B discovery/representation/verify.py` from the repository root. The D-series runner below is unchanged.
 
 ## Reproduce
 

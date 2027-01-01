@@ -44,3 +44,21 @@ With no exchange b = −a. With a single exchange at i, b = 2i−a. With two or 
 At gap 2k use the programs L^k X R^k and R^k X L^k. On the 4k starting tiles they exchange the same two positions, then separate on a larger ring. At gap h use X L^k X R^k and L^k X R^k X. The exchanges are now disjoint and commute. Both pairs feed the readout (0, 2k) and (0, −2k). They require opposite decisions. In particular all even gaps from four upwards need distinct codes.
 
 The impossibility is about **exact** classification given these two registers. It leaves open different registers, extra word features, other tests and conservative rules that split some valid pairs. The comparison at a fixed known gap needs only two output bits.
+
+## What changes when the search chooses the updates too?
+
+[Anonymity.lean](Anonymity.lean) checks the [frozen R04 fits](../experiments/R04/fit.jsonl) after decoding the symbols. In the main orientation a is the signed displacement. The other counter b moves in the same direction as a. An exchange sends b to c−b. The guided fits use c=0 and keep the bits **a < 0** and **a = b or both counters below g**. The alternate random fit uses c=1 and changes the equality test to **b < 0**.
+
+With no exchange, b=a. With one exchange at i, b=c+a−2i. With more exchanges, the parity of their count bounds b below g. In `polarity`, these facts isolate the traces where the new bit equals the old analytic mark. Everywhere else it complements that mark. `preserve` shows this distinction is forced by the starting order and sign. The main steps are as follows.
+
+1. An exceptional trace contains at most one exchange. Different drifts would force the other trace to visit too many residues in at most two turns. A late exchange in the alternate formula needs a separate check of residue two.
+2. For equal drifts a single exchange must be matched at the same residue modulo g. The site bounds allow the other trace at most two exchanges. Two transpositions cannot compose to a single transposition. The possible sites differ by zero or ±g and give the same polarity.
+3. Interchanging L and R reflects every tile index x to (g−x) mod n. This exchanges the two endpoints of X and works on every larger ring. `exact_decoded` therefore covers both orientations and both choices of c.
+
+The theorem assumes g ≥ 3, at most g+1 moves per program and equal orders on 2g tiles. The fixed control uses [Readout.lean](Readout.lean). The [Python checks](../experiments/R04/check.py) match each selected expression and update table to the corresponding mathematical definition. This link depends on the transcription.
+
+## Why adding ordinary counters cannot rescue the control
+
+In [Anonymity.order_required](Anonymity.lean), a streaming tag consists of any initial state, a fixed update for each token and an arbitrary final readout. The state can be unbounded. For either rotation T, some prefix of j copies of T, with 0 ≤ j < g, must lead to a state on which the updates XT and TX give different results.
+
+Otherwise, by induction, moving the exchange from the beginning to the end of g turns preserves the state. Applying the same readout would give equal tags to two of the four words separated by `Opposite.four_necessary`. The result applies separately to each rotation. The critical prefixes may differ. Additions commute on every state, so this excludes every number of purely additive counters.

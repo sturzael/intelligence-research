@@ -161,3 +161,42 @@ test. [Context.distinct_context](discovery/representation/proofs/Context.lean)
 proves that any exact readout of these fixed registers with a separate
 context code must distinguish every even gap ≥ 4 from every larger gap.
 Making the output larger cannot make up for a missing size input here.
+
+## Choosing what to count · 2 January 2027
+
+[R04 protocol](discovery/representation/experiments/R04/protocol.md) ·
+[Fits and failures](discovery/representation/experiments/R04/fit.jsonl) ·
+[Transfer](discovery/representation/experiments/R04/raw.jsonl) ·
+[Results, cost and replay](discovery/representation/experiments/R04/)
+
+**Observation.** We supplied the search language and two blank integer
+registers. The learner chose updates and a two-bit readout from 22,408
+labelled pairs on gaps 3–5. Across all six anonymous namings the guided
+order found a fit at pair 14. Of 62,128 register pairs, 20 survived the
+consistency filters. Random order found five fits and exhausted its
+eight formula searches on seed 20270102. Additive updates failed all six
+times. The privileged fixed-register control succeeded every time.
+
+All 17 selected fits, four distinct decoded programs, caught all 966
+unsafe matches and kept all 3,407,029,260 valid ones on gaps 6–11.
+Gap 11 was new, with 201 unsafe pairs. Every naming also yielded six
+incompatible words in the separate four-tile control. These are dependent
+comparisons. The search recovered a solution in a deliberately chosen
+language on a family we already understood. The six guided searches
+took 6.090 seconds, the six random ones 11.227 seconds and the six fixed
+ones 5.767 seconds. Generating labels and testing transfer cost extra.
+US$0 in external services.
+
+**Mathematical result.** [Anonymity.exact_decoded](discovery/representation/proofs/Anonymity.lean)
+covers the guided formula and the alternative found by random search
+in both orientations. Starting at 2g with at most g+1 moves per word,
+g ≥ 3 and fixed exchange gap g, equal tags on a matching starting order
+are equivalent to agreement on every larger ring. The fixed control
+is covered by the R03 proof. This establishes exactness of the selected
+programs. It gives no guarantee about what search will find on a new task.
+
+**Mathematical result.** [Anonymity.order_required](discovery/representation/proofs/Anonymity.lean)
+uses the same four witnesses to show that any safe streaming tag must
+respond to the order of X and each rotation on some reachable state.
+This excludes purely additive updates with any number of counters
+and any final readout. It does not force the particular updates found.

@@ -10,7 +10,7 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 **[What changes when the swap moves?](discovery/representation/)** At a move limit of half the starting ring size plus one, swapping opposite positions needs six tag values on four tiles and four on every larger even ring.
 
-**[Can a learner find the two-bit rule?](discovery/representation/experiments/R03/)** It did with two inherited counters and the swap distance. Lean verified the chosen formula for the entire stated family.
+**[Can a learner choose what to count?](discovery/representation/experiments/R04/)** We removed the supplied counters from [R03](discovery/representation/experiments/R03/). Given two blank counters and anonymous moves, the learner found updates and a two-bit test. Lean verified the rule for the stated family.
 
 ## The problem
 
