@@ -27,7 +27,9 @@ signed displacement exactly identifies persistent matches in this setting.
 | Count L tokens | 655,305 | 2,542,538 |
 | Selected counter | 0 | 0 |
 
-The test sizes 6–8 were withheld from fitting. Short programs recur
+The program bounds d=6–8 were withheld. Shorter training programs used
+reference rings of 8, 10 and 12 tiles. [Review and derivation](../representation/review.md).
+Short programs recur
 across sizes, and T aliases LL. These are exhaustive pair comparisons,
 **not** millions of independent trials. Search over this family was
 chosen because we had a candidate proof. We supplied the form of the

@@ -1,0 +1,51 @@
+# When the smallest puzzle needs more information
+
+On four tiles, six different programs give exactly the same answer. Add one tile and all six answers differ. A learner found a way to distinguish them. It also started rejecting thousands of perfectly good rules when we let the programs grow.
+
+**[Read the original one-bit review](review.md)** · **[R01 · fit](experiments/R01/)** · **[R02 · transfer](experiments/R02/)** · **[Proof guide](proofs/)**
+
+## Try it on paper
+
+Start with distinct letters in order. Read each program from left to right. L rotates left by one, R rotates right by one and X swaps the first and third letters. The choice of letters is immaterial.
+
+| Program | Start with ABCD | Start with ABCDE | Fitted bits |
+|---|---|---|---|
+| XLL | ADCB | ADECB | 110 |
+| LLX | ADCB | EDCAB | 010 |
+| XRR | ADCB | DECBA | 001 |
+| RRX | ADCB | AEDBC | 101 |
+| LXR | ADCB | ADCBE | 000 |
+| RXL | ADCB | AECDB | 100 |
+
+The first two programs even contain the same number of each letter. No function of those counts can separate them. This breaks a generalisation of [D15](../D15/), which swaps the **first two** letters.
+
+## Exactly how much information is needed?
+
+Test on **2g** tiles. Each program may take up to **g+1** steps. X swaps positions 0 and g. Keep that gap g fixed on all larger rings, even when the two positions are no longer opposite. Accept a pair when both the final order and a separately computed tag match.
+
+| Starting ring | Gap | Move limit per program | Minimum tag values | Fixed-width bits |
+|---|---|---|---:|---:|
+| 4 | 2 | 3 | 6 | 3 |
+| Every even size ≥ 6 | g ≥ 3 | g+1 | 4 | 2 |
+
+[Lean checks both bounds](proofs/). Every safe tag needs at least this many values, and the exhibited tags accept exactly the pairs that agree on all larger rings, conditional on a matching starting output. These are bounds on the stored tag. Internal working space and the cost of learning it can be larger.
+
+The four-tile result uses a formula selected by exhaustive search. The general two-bit construction came **after** studying the failures. It was derived during the AI-assisted analysis. Neither learner found that construction.
+
+## What the learner got wrong
+
+Both learners fit all 108 four-tile comparisons. On the [15 follow-up cases](experiments/R02/raw.jsonl), the seven-state machine accepted 9,006 unsafe matches. The three-bit formula accepted none, but separated 158,439 pairs that could safely have stayed together. A method that never accepts anything is perfectly safe and useless for pruning. We measure both errors.
+
+These are deterministic, dependent comparisons on a small program language. This study does not establish a general ability to invent representations. Historical priority is open.
+
+## Reproduce
+
+From the repository root with Python 3.12 and Lean 4.24.0 on PATH, run
+
+```sh
+python3 -B discovery/representation/verify.py
+```
+
+Use `--python` to skip proof compilation. The full check builds Lean objects in a temporary directory, replays the fits and cases byte for byte, checks the witness and independently recomputes the evaluation totals with a moving cursor. Python and Lean use X and S respectively for the same offset exchange. All records are read-only. No network access, third-party Python packages or Mathlib are needed for verification.
+
+The local protocols were fixed before the fits. Both fits were saved before scoring the evaluation cases. Import into this repository took place afterwards. The original D13–D16 records are unchanged. [Plan](../../PLAN.md) · [Evidence](../../EVIDENCE.md).

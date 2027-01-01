@@ -1,6 +1,8 @@
 # Observation · How much work does one bit save?
 
-We trained once on seven tiles. For each program of up to six primitive
+We built one dictionary on seven tiles after fitting the counter in D14.
+The sign test was supplied. [Review and cost comparison](../representation/review.md).
+For each program of up to six primitive
 moves, keep the order and one flag derived from the frozen D14 weights.
 Skip a program when an earlier, shorter or lexicographically preferred
 one gives the same pair. This produced **908 substitutions**. Every

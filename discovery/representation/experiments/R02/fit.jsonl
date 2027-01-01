@@ -1,0 +1,1 @@
+{"cost": 7, "distinct_masks": 10, "errors": {"merges": 0, "splits": 0}, "gap": 2, "no_splits": 143, "search": [{"covers": 0, "tried": 10, "width": 1}, {"covers": 0, "tried": 45, "width": 2}, {"covers": 5, "tried": 120, "width": 3}], "tested": 729, "winner": [[[1, -1], [1, 1], [-1, 0]], [[1, -1], [1, 1], [1, 0]], [[1, 1], [1, -1], [1, 0]]]}

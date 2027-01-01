@@ -2,7 +2,7 @@
 
 Three examples can agree with a false rule. A better observation can expose it.
 A proof can establish when a rule holds, provided the assumptions describe the world.
-The latest [one-bit result](D15/) grew out of a failure in D12.
+The [one-bit result](D15/) grew out of a failure in D12. The [review and next two experiments](representation/) show what happens when the swap changes.
 
 ## Try a rule
 
@@ -41,6 +41,10 @@ actual witness, which need not be the smallest.
 | [D14](D14/) | Small counter searches recovered the right weights. | Reduce the message to one bit. |
 | [D15](D15/) | The sign alone works at d+1, optimal for a single bit. | Put it into the solver. |
 | [D16](D16/) | All 408,240 distances survived transfer. Refitting took fewer moves. | Test a different operation. |
+
+## Changing the swap
+
+[R01 and R02](representation/) have their own [verifier](representation/verify.py). Run `python3 -B discovery/representation/verify.py` from the repository root. The D-series runner below is unchanged.
 
 ## Reproduce
 

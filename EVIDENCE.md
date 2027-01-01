@@ -118,3 +118,22 @@ recalibration. All 408,240 distances matched. Setup plus search took
 763,532 primitive moves compared with 816,483 for cancellation and
 758,736 for refitting. The evidence does not establish a time saving
 or an improvement to general intelligence.
+
+## When counting stops working · 2 January 2027
+
+[Review of D13–D16](discovery/representation/review.md). The original
+proof replayed. Three labelled pairs already force the linear solutions.
+D14 held out program bounds, with eight tiles present in training labels.
+
+**Mathematical results.** Start at 2g tiles with at most g+1 moves per
+program, exchanging positions 0 and g at every size. [Lean](discovery/representation/proofs/)
+checks the exact minimum number of tag values alongside the final order.
+It is six at g=2 and four for every g ≥ 3. The latter formula was
+constructed after seeing the experimental failures.
+
+**Observations.** [R01](discovery/representation/experiments/R01/) found
+a seven-state machine. [R02](discovery/representation/experiments/R02/)
+found a six-value arithmetic tag. Both were exact in the four-tile task.
+On 2,263,066 dependent follow-up pairs, the machine made 9,006 false
+merges and 27,469 false splits. The arithmetic tag made zero false merges
+and 158,439 false splits. Neither satisfied the full transfer criterion.

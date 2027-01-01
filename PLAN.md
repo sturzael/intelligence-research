@@ -153,3 +153,19 @@ D16 completed and verified. [One-bit result and limitations](discovery/D15/).
 Next open question: which other operations admit a small certificate of
 transfer? Treat changing the swap or adding a data-dependent move as a
 new task. No new scoring is scheduled by these repository scripts.
+## R01 and R02 · 2 January 2027
+
+[Representation experiments](discovery/representation/) continue D16 with
+a different swap. These local US$0 pilots were scoped and committed in a
+separate working repository before scoring, then brought here for publication.
+Their IDs, frozen choices and negative outcomes are retained. This is a
+retrospective entry in this queue, not a public preregistration.
+
+- [R01](discovery/representation/experiments/R01/protocol.md) fits a counter
+  or a state machine to equality observations. Check the minimum message.
+- [R02](discovery/representation/experiments/R02/protocol.md) freezes a second
+  representation and tests changes of size, length and swap distance.
+
+Both sweeps, replays and proof checks are complete. See the [results](EVIDENCE.md).
+No further scoring or scheduled jobs. Open question for a future protocol:
+can a learner discard unnecessary distinctions while preserving safety?
