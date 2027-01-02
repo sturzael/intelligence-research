@@ -63,3 +63,4 @@ Three small shops, one company's models, and a tool that is cheap and safe to tr
 
 ## Corrections
 - **25 December 2026:** there were 192 pilot shifts, costing US$4.09, not about 160. Nothing else changed.
+- **2 January 2027, before the scored run:** `run.py`, `shop.py` and `score.py` are unchanged from the locked versions. The run uses Claude Code 2.1.358 in a cloud container, where the command line tool adds its own short boilerplate (environment details, the date, commit wording) around our prompt. It is the same for every version of the note. Setup checks cost about US$0.35: nine single plain shifts and a few context checks, none of them scored. Together with the US$4.09 of pilots, that leaves about US$55.50, so the runner stops at US$55. To keep the lot inside one spending counter, chains 0 and 1 run first for all three models, then chains 2 to 4 for Haiku and Sonnet.
