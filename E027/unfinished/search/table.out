@@ -1,0 +1,82 @@
+d=1. Checking exactly m machines: which faults of some other size are missed?
+ m   agreement alone     termination alone   both together
+ 1   misses n=2          .                   misses n=2        
+ 2   .                   .                   .                 
+ 3   .                   .                   .                 
+ 4   .                   .                   .                 
+ 5   .                   .                   .                 
+ 6   .                   .                   .                 
+ 7   .                   .                   .                 
+ 8   .                   .                   .                 
+ 9   .                   .                   .                 
+10   .                   .                   .                 
+11   .                   .                   .                 
+12   .                   .                   .                 
+13   .                   .                   .                 
+14   .                   .                   .                 
+15   .                   .                   .                 
+d=2. Checking exactly m machines: which faults of some other size are missed?
+ m   agreement alone     termination alone   both together
+ 1   misses n=2          misses n=2          misses n=2        
+ 2   misses n=3          misses n=3          misses n=3        
+ 3   .                   misses n=4          .                 
+     termination: ALG 2 3 0 1 1 0 1 1 1 3 0 1 1 0 0 0 1 -1 0 0 0 1 -1 1 0 0 1 0 1 -1 1 0 0 0 1 1 0 1 1 1 1 0 1 3 1 3 0 0
+ 4   .                   misses n=3          .                 
+     termination: ALG 2 3 0 1 1 0 1 1 1 3 0 1 1 0 0 0 1 -1 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 1 1 0 1 1 0 0 1 1 0 1 3
+ 5   .                   .                   .                 
+ 6   .                   .                   .                 
+ 7   .                   .                   .                 
+ 8   .                   .                   .                 
+ 9   .                   .                   .                 
+10   .                   .                   .                 
+11   .                   .                   .                 
+12   .                   .                   .                 
+13   .                   .                   .                 
+14   .                   .                   .                 
+15   .                   .                   .                 
+d=3. Checking exactly m machines: which faults of some other size are missed?
+ m   agreement alone     termination alone   both together
+ 1   misses n=2          misses n=2          misses n=2        
+ 2   misses n=3          misses n=4          misses n=3        
+ 3   misses n=2          misses n=2          misses n=2        
+ 4   .                   misses n=5          .                 
+     termination: ALG 3 3 0 1 1 0 1 1 1 3 0 1 2 0 0 0 1 -1 0 0 0 1 1 0 1 3 1 3 3 -1 0 1 3 -1 1 0 0 1 0 1 3 0 1 1 0 1 1 1 1 0 1 3 1 3 3 -1 0 1 3 -1 1 0 0 1 0 1 3 0
+ 5   .                   misses n=4          .                 
+     termination: ALG 3 4 0 1 2 0 2 1 2 3 0 1 2 0 0 0 1 -1 0 0 0 1 0 0 0 0 0 0 0 1 2 0 0 0 1 -1 0 1 1 1 0 0 0 0 0 0 0 1 2 0 0 0 1 2 0 2 1 0 0 1 2 0 2 3
+ 6   misses n=4          misses n=4          .                 
+     agreement: ALG 3 2 1 -1 0 1 3 1 -1 0 1 3 1 0 0 1 -1 0 2 3 0 1 2 1 0 0 2 3 1 -1 0 2 3 0
+     termination: ALG 3 3 0 1 1 0 1 1 1 3 0 1 2 0 0 0 1 -1 0 0 0 1 1 0 1 3 1 3 0 1 2 0 0 0 1 1 0 1 1 0 1 -1 0 2 3 2 1 0 0 0 1 0 1 3
+ 7   .                   .                   .                 
+ 8   .                   .                   .                 
+ 9   .                   misses n=4          .                 
+     termination: ALG 3 4 0 1 2 0 2 1 2 3 0 1 2 0 0 0 1 -1 0 0 0 1 -1 0 2 3 0 0 0 1 2 0 0 0 1 -1 0 1 1 1 -1 0 2 3 0 0 0 1 2 0 0 0 1 2 0 2 1 1 2 0 2 3 2 3 0 1 1 0 0 0
+10   .                   .                   .                 
+11   .                   .                   .                 
+12   .                   .                   .                 
+13   .                   .                   .                 
+14   .                   .                   .                 
+15   .                   .                   .                 
+d=4. Checking exactly m machines: which faults of some other size are missed?
+ m   agreement alone     termination alone   both together
+ 1   misses n=2          misses n=2          misses n=2        
+ 2   misses n=3          misses n=3          misses n=3        
+ 3   misses n=4          misses n=4          misses n=4        
+ 4   misses n=3          misses n=3          misses n=3        
+ 5   .                   misses n=6          .                 
+     termination: ALG 4 3 0 1 1 0 1 1 1 3 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 0 0 0 0 3 -1 0 1 3 -1 1 0 0 1 0 1 3 1 1 0 0 0 1 1 0 1 1 0 0 1 1 0 1 3
+ 6   .                   misses n=5          .                 
+     termination: ALG 4 3 0 1 2 0 2 1 2 3 0 1 3 0 0 0 1 -1 0 0 0 1 0 0 0 0 0 0 0 1 2 0 0 0 1 2 0 2 1 1 2 0 2 3 2 3 0 1 1 0 0 0
+ 7   .                   misses n=5          .                 
+     termination: ALG 4 4 0 1 2 0 2 1 2 3 0 1 3 0 0 0 1 -1 0 0 0 1 0 0 0 0 0 0 0 1 3 0 0 0 1 -1 0 1 1 1 0 0 0 0 0 0 0 1 3 0 0 0 1 2 0 2 1 1 2 0 2 3 2 3 0 1 1 0 0 0
+ 8   misses n=5          misses n=5          .                 
+     agreement: ALG 4 2 1 -1 0 1 3 1 -1 0 1 3 1 0 0 1 -1 0 3 3 1 3 0 3 3 0 2 1 0 0 0 3 0 0 0 1 -1 0 2 3
+     termination: ALG 4 3 0 1 1 0 1 1 1 3 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 0 0 0 0 0 1 3 0 0 0 1 1 0 1 1 1 1 0 1 3 1 3 0 1 2 0 0 0
+ 9   .                   .                   .                 
+10   .                   .                   .                 
+11   .                   misses n=5          .                 
+     termination: ALG 4 5 0 1 3 0 3 1 3 3 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 3 3 0 0 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 3 3 0 0 0 1 3 0 0 0 1 -1 0 2 1 1 -1 0 3 3 0 0 0 1 3 0 0 0 1 3 0 3 1 0 0 1 3 0 3 3
+12   .                   misses n=5          .                 
+     termination: ALG 4 4 0 1 2 0 2 1 2 3 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 2 3 0 0 0 1 3 0 0 0 1 -1 0 0 0 1 -1 0 2 3 0 0 0 1 3 0 0 0 1 2 0 2 1 1 2 0 2 3 2 3 0 1 1 0 0 0
+13   .                   .                   .                 
+14   .                   .                   .                 
+15   .                   .                   .                 
