@@ -3,6 +3,27 @@
 Read the newest entry first. [Plan](PLAN.md) controls what can run.
 [Evidence](EVIDENCE.md) records claims and limits. [Checkpoint procedure](METHODOLOGY.md#save-work-as-it-happens).
 
+## 2 January 2027 · Open research programme, cycle 0
+
+Branch `claude/e028-inherit-both`, started from `752288f`. Elliot asked for
+work on this branch with a ceiling of US$420 of Claude Duet credit, then
+widened the brief to independent discovery cycles on recursive
+self-improvement and on open questions from published research. He did not
+choose a design. The choice of questions and tests below is Claude's.
+
+- **Credit.** The account figure was $66 when work began and $68 at the
+  first check here. It is shared with other uses of the account, so it
+  overstates the cost of this work. Stop at a reading of $486.
+- **Branches.** Every other branch head is already an ancestor of
+  `discovery/lean-pilots`, so nothing was missing and no merge was needed.
+  Checked with `git log discovery/lean-pilots..origin/BRANCH` for all six.
+- **Foundations rechecked.** E025: score.txt reproduced byte for byte,
+  check.py and again.py passed. E027: all files accepted by Lean 4.24.0
+  from a clean copy in 36 seconds.
+- **Next.** Two tracks. E028 asks whether skill at improving solvers
+  carries over to improving improvers, which is what recursion needs.
+  E029 returns to the unfinished half of E027, leaders and timestamps.
+
 ## 2 January 2027 · Combined research record
 
 Integrated discovery revision `4fa02d1` with `631f81e` from

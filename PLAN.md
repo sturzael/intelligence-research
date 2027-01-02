@@ -6,6 +6,23 @@ The goal is to find a mechanism through which a system's own changes
 repeatedly improve its ability to make further changes. We have evidence
 for individual steps. The full loop remains open.
 
+## Current programme · 2 January 2027
+
+**Approved 2 January 2027** as an open programme: independent discovery
+cycles within US$420 of Claude Duet credit, local computing otherwise. What
+Elliot asked for: work on recursive self-improvement as the central
+question, challenge the existing direction, look at open questions from
+published research, lock each protocol before scoring, verify, and try to
+disprove the results. Claude chose the individual tests. Each one below
+still needs its own locked protocol before scoring.
+
+| ID | Question | Status |
+|---|---|---|
+| E028 | Does skill at improving solvers carry over to improving improvers? | In design |
+| E029 | Are d + 1 machines enough with leaders and timestamps too, as in Paxos? | In progress |
+
+E028 takes over the proposal in the next section.
+
 ## The next test
 
 **Proposal only. No new experiment is approved or scheduled.** Combine
