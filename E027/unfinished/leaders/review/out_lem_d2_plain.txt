@@ -1,0 +1,44 @@
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 64 input lines, 27 decision lines, 52 stems, 436 forks, 44 + 20 lines from the inputs, 8.89e+05 phases at most, share tested 1
+d=2 N=3 n=2 plain R7=1 soft=0 lines<=3 stem<=2 rounds<=9: 870296 phases
+  IN    6797894 tests, 0 phases fail
+  DEC   5101300 tests, 0 phases fail
+  BOTH  35602 tests, 0 phases fail
+  STAY  9474446 tests, 0 phases fail
+  Q     4472512 tests, 0 phases fail
+  ALL   4178870 tests, 0 phases fail
+  CALM  3481184 tests, 0 phases fail
+  LIVE  2524480 tests, 0 phases fail
+  OUT used 0 times, both values 0 times
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 41 input lines, 19 decision lines, 37 stems, 296 forks, 28 + 15 lines from the inputs, 2.8e+05 phases at most, share tested 1
+d=2 N=3 n=4 plain R7=1 soft=0 lines<=3 stem<=2 rounds<=9: 271740 phases
+  IN    3856321 tests, 0 phases fail
+  DEC   3488957 tests, 0 phases fail
+  BOTH  47890 tests, 0 phases fail
+  STAY  6316482 tests, 0 phases fail
+  Q     2001996 tests, 0 phases fail
+  ALL   1954503 tests, 0 phases fail
+  CALM  1086960 tests, 0 phases fail
+  LIVE  785000 tests, 0 phases fail
+  OUT used 2702 times, both values 800 times
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 41 input lines, 19 decision lines, 37 stems, 292 forks, 28 + 15 lines from the inputs, 2.77e+05 phases at most, share tested 1
+d=2 N=3 n=5 plain R7=1 soft=0 lines<=3 stem<=2 rounds<=9: 268408 phases
+  IN    4265576 tests, 0 phases fail
+  DEC   4089024 tests, 0 phases fail
+  BOTH  53500 tests, 0 phases fail
+  STAY  7038162 tests, 0 phases fail
+  Q     1981708 tests, 0 phases fail
+  ALL   2055002 tests, 0 phases fail
+  CALM  1073632 tests, 0 phases fail
+  LIVE  773000 tests, 0 phases fail
+  OUT used 9176 times, both values 4992 times
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 41 input lines, 19 decision lines, 37 stems, 292 forks, 28 + 15 lines from the inputs, 2.77e+05 phases at most, share tested 1
+d=2 N=3 n=6 plain R7=1 soft=0 lines<=3 stem<=2 rounds<=9: 268408 phases
+  IN    6027340 tests, 0 phases fail
+  DEC   5712926 tests, 0 phases fail
+  BOTH  72160 tests, 0 phases fail
+  STAY  10116162 tests, 0 phases fail
+  Q     2486718 tests, 0 phases fail
+  ALL   2564004 tests, 0 phases fail
+  CALM  1073632 tests, 0 phases fail
+  LIVE  773000 tests, 0 phases fail
+  OUT used 12856 times, both values 6616 times

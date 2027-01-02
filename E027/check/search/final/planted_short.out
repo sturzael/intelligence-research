@@ -1,0 +1,4 @@
+cons d=3 m=4 n=7 {0any 1any 1min 1all 2all} pruned: kept phases 191, search complete. backward: 191 equal, 0 different, 0 illegal. forward: 60000 random phases found in the set, 0 not (they had 955 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 1min 2min 2all} pruned: kept phases 151, search complete. backward: 151 equal, 0 different, 0 illegal. forward: 60000 random phases found in the set, 0 not (they had 843 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 2any 2min 2all} pruned: kept phases 97, search complete. backward: 97 equal, 0 different, 0 illegal. forward: 60000 random phases found in the set, 0 not (they had 494 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 2any 2most 2all} pruned: kept phases 66, search complete. backward: 66 equal, 0 different, 0 illegal. forward: 60000 random phases found in the set, 0 not (they had 385 different behaviours)

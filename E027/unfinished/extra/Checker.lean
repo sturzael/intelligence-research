@@ -31,21 +31,21 @@ theorem count_swap (h : ∀ p, σ (σ p) = p) (P : Fin n → Bool) : count (fun 
   have same : ((List.finRange n).map σ).Perm (List.finRange n) := List.perm_iff_count.2 fun p => by rw [once.count, once'.count, if_pos (all p), if_pos (List.mem_map.2 ⟨_, all _, h p⟩)]
   have := same.countP_eq P; rwa [List.countP_map] at this
 /-- A round still works after a swap. -/
-theorem round2.swap (h : ∀ p, σ (σ p) = p) (r : round2 d n w G H x y z) : round2 d n w G H (fun p => x (σ p)) (fun p => y (σ p)) fun p => z (σ p) := by
+theorem round2.swapped (h : ∀ p, σ (σ p) = p) (r : round2 d n w G H x y z) : round2 d n w G H (fun p => x (σ p)) (fun p => y (σ p)) fun p => z (σ p) := by
   obtain ⟨r, ok, same, g⟩ := round2_iff.1 r
   have e u : num (fun p => x (σ p)) u = num x u := count_swap h fun p => x p == u
   exact round2_iff.2 ⟨fun p => r (σ p), fun p => by simpa [Tally.ok, e] using ok (σ p), fun s p q => same s _ _, fun p => g (σ p)⟩
 /-- So does a path. -/
 theorem Path.swap (h : ∀ p, σ (σ p) = p) (P : Path) (r : P.run d n x y) : P.run d n (fun p => x (σ p)) fun p => y (σ p) := by
   induction P generalizing x with
-  | last w G => exact round_iff.2 ((round_iff.1 r).swap h)
-  | more w G rest ih => obtain ⟨z, r, s⟩ := r; exact ⟨_, round_iff.2 ((round_iff.1 r).swap h), ih s⟩
+  | last w G => exact round_iff.2 ((round_iff.1 r).swapped h)
+  | more w G rest ih => obtain ⟨z, r, s⟩ := r; exact ⟨_, round_iff.2 ((round_iff.1 r).swapped h), ih s⟩
 /-- So does a phase. -/
 theorem Phase.swap (h : ∀ p, σ (σ p) = p) (A : Phase) (r : A.run d n x i c) : A.run d n (fun p => x (σ p)) (fun p => i (σ p)) fun p => c (σ p) := by
   induction A generalizing x with
-  | stem w G rest ih => obtain ⟨y, r, s⟩ := r; exact ⟨_, round_iff.2 ((round_iff.1 r).swap h), ih s⟩
+  | stem w G rest ih => obtain ⟨y, r, s⟩ := r; exact ⟨_, round_iff.2 ((round_iff.1 r).swapped h), ih s⟩
   | fork w G H a b =>
-    obtain ⟨y, z, r, ri, rc⟩ := r; refine ⟨_, _, r.swap h, ?_, ?_⟩
+    obtain ⟨y, z, r, ri, rc⟩ := r; refine ⟨_, _, r.swapped h, ?_, ?_⟩
     · cases a with | none => cases ri; rfl | some P => exact P.swap h ri
     · cases b with | none => cases rc; rfl | some P => exact P.swap h rc
   | apart a b =>
@@ -710,7 +710,7 @@ theorem clashes_iff (legal : Legal d (forever start loop)) : clashes d start loo
     · refine absurd (h.symm.trans (mem_nodes.2 ⟨spot d start loop recall 0 a (false, false), ?_, rfl⟩)) nofun
       refine core_keeps (P := fun e => ∃ t a m, e = spot d start loop recall t a m ∧ ¬ Open d start loop t a m) ?_ ?_ _ ⟨0, a, _, rfl, b⟩
       · rintro _ ⟨t, a, m, rfl, b⟩
-        obtain ⟨r, hr, -⟩ := Run.total (A := fun s => forever start loop (s + t)) (fun _ => legal.1 _) d.succ_pos a
+        obtain ⟨r, hr, -⟩ := Run.total legal d.succ_pos t a
         exact spot_mem (mem_memories.2 fun h => b ⟨r, hr, fun v => .inl (h v)⟩)
       · rintro Y hY _ ⟨t, a, m, rfl, b⟩
         refine List.all_eq_true.2 fun s hs => ?_

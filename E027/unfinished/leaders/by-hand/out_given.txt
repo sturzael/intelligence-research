@@ -1,0 +1,70 @@
+d=4 n=4 lead: 3963 different phases, 252960 STAY cases (0 by OUT), 174240 DEC cases; so far 7 runs, 0 not fine, 3s
+d=4 n=6 lead: 3042 different phases, 286382 STAY cases (0 by OUT), 171458 DEC cases; so far 14 runs, 0 not fine, 7s
+d=4 n=7 lead: 3072 different phases, 333700 STAY cases (208 by OUT), 196793 DEC cases; so far 21 runs, 0 not fine, 12s
+d=4 n=8 lead: 3036 different phases, 579756 STAY cases (4780 by OUT), 310955 DEC cases; so far 28 runs, 0 not fine, 17s
+d=4 n=9 lead: 3254 different phases, 571064 STAY cases (5856 by OUT), 305900 DEC cases; so far 35 runs, 0 not fine, 23s
+d=4 n=10 lead: 3240 different phases, 761078 STAY cases (10784 by OUT), 390596 DEC cases; so far 42 runs, 0 not fine, 30s
+d=4 n=4 ts+lead: 2404 different phases, 129241 STAY cases (0 by OUT), 399614 DEC cases; so far 48 runs, 0 not fine, 36s
+d=4 n=6 ts+lead: 1679 different phases, 191028 STAY cases (0 by OUT), 605004 DEC cases; so far 54 runs, 0 not fine, 44s
+d=4 n=7 ts+lead: 1733 different phases, 270903 STAY cases (46 by OUT), 870462 DEC cases; so far 60 runs, 0 not fine, 51s
+d=4 n=8 ts+lead: 1718 different phases, 325670 STAY cases (196 by OUT), 1030848 DEC cases; so far 66 runs, 0 not fine, 59s
+d=4 n=9 ts+lead: 1662 different phases, 379655 STAY cases (352 by OUT), 1232383 DEC cases; so far 72 runs, 0 not fine, 68s
+d=4 n=10 ts+lead: 1714 different phases, 488724 STAY cases (690 by OUT), 1546447 DEC cases; so far 78 runs, 0 not fine, 81s
+d=4 n=4 rand+lead: 4050 different phases, 350774 STAY cases (0 by OUT), 204046 DEC cases; so far 85 runs, 0 not fine, 86s
+d=4 n=6 rand+lead: 3009 different phases, 392542 STAY cases (8 by OUT), 208583 DEC cases; so far 92 runs, 0 not fine, 91s
+d=4 n=7 rand+lead: 3144 different phases, 498870 STAY cases (8 by OUT), 257932 DEC cases; so far 99 runs, 0 not fine, 98s
+d=4 n=8 rand+lead: 3064 different phases, 809092 STAY cases (5040 by OUT), 374623 DEC cases; so far 106 runs, 0 not fine, 104s
+d=4 n=9 rand+lead: 3042 different phases, 770366 STAY cases (7040 by OUT), 368572 DEC cases; so far 113 runs, 0 not fine, 114s
+d=4 n=10 rand+lead: 3151 different phases, 1035577 STAY cases (12624 by OUT), 480788 DEC cases; so far 120 runs, 0 not fine, 125s
+d=5 n=5 lead: 5755 different phases, 559042 STAY cases (0 by OUT), 348054 DEC cases; so far 13 runs, 0 not fine, 6s
+d=5 n=7 lead: 4701 different phases, 497552 STAY cases (0 by OUT), 289165 DEC cases; so far 26 runs, 0 not fine, 11s
+d=5 n=8 lead: 4704 different phases, 636476 STAY cases (0 by OUT), 357277 DEC cases; so far 39 runs, 0 not fine, 21s
+d=5 n=9 lead: 4762 different phases, 810826 STAY cases (0 by OUT), 434422 DEC cases; so far 52 runs, 0 not fine, 30s
+d=5 n=11 lead: 4989 different phases, 1247838 STAY cases (11616 by OUT), 633080 DEC cases; so far 65 runs, 0 not fine, 40s
+d=5 n=5 ts+lead: 3518 different phases, 303065 STAY cases (0 by OUT), 952989 DEC cases; so far 75 runs, 0 not fine, 47s
+d=5 n=7 ts+lead: 2709 different phases, 437119 STAY cases (0 by OUT), 1454876 DEC cases; so far 85 runs, 0 not fine, 56s
+d=5 n=8 ts+lead: 2744 different phases, 563464 STAY cases (0 by OUT), 1852538 DEC cases; so far 95 runs, 0 not fine, 64s
+d=5 n=9 ts+lead: 2688 different phases, 695046 STAY cases (0 by OUT), 2266023 DEC cases; so far 105 runs, 0 not fine, 76s
+d=5 n=11 ts+lead: 2679 different phases, 967570 STAY cases (1336 by OUT), 3142871 DEC cases; so far 115 runs, 0 not fine, 85s
+d=5 n=5 rand+lead: 5249 different phases, 723161 STAY cases (0 by OUT), 374084 DEC cases; so far 128 runs, 0 not fine, 91s
+d=5 n=7 rand+lead: 4593 different phases, 687578 STAY cases (544 by OUT), 353480 DEC cases; so far 141 runs, 0 not fine, 98s
+d=5 n=8 rand+lead: 4658 different phases, 930905 STAY cases (224 by OUT), 460611 DEC cases; so far 154 runs, 0 not fine, 108s
+d=5 n=9 rand+lead: 4511 different phases, 1085825 STAY cases (1064 by OUT), 512702 DEC cases; so far 167 runs, 0 not fine, 116s
+d=5 n=11 rand+lead: 4626 different phases, 1720587 STAY cases (16224 by OUT), 781510 DEC cases; so far 180 runs, 0 not fine, 127s
+d=6 n=6 lead: 5736 different phases, 770868 STAY cases (0 by OUT), 447640 DEC cases; so far 18 runs, 0 not fine, 5s
+d=6 n=8 lead: 5041 different phases, 745764 STAY cases (0 by OUT), 405342 DEC cases; so far 36 runs, 0 not fine, 11s
+d=6 n=9 lead: 4995 different phases, 986776 STAY cases (0 by OUT), 518455 DEC cases; so far 54 runs, 0 not fine, 17s
+d=6 n=11 lead: 4950 different phases, 1201866 STAY cases (0 by OUT), 607663 DEC cases; so far 72 runs, 0 not fine, 25s
+d=6 n=13 lead: 5123 different phases, 1683904 STAY cases (12080 by OUT), 816891 DEC cases; so far 90 runs, 0 not fine, 37s
+d=6 n=6 ts+lead: 3969 different phases, 506132 STAY cases (0 by OUT), 1593851 DEC cases; so far 105 runs, 0 not fine, 53s
+d=6 n=8 ts+lead: 3362 different phases, 722133 STAY cases (118 by OUT), 2333577 DEC cases; so far 120 runs, 0 not fine, 65s
+d=6 n=9 ts+lead: 3337 different phases, 880538 STAY cases (0 by OUT), 2831243 DEC cases; so far 135 runs, 0 not fine, 76s
+d=6 n=11 ts+lead: 3315 different phases, 1271064 STAY cases (0 by OUT), 4147815 DEC cases; so far 150 runs, 0 not fine, 88s
+d=6 n=13 ts+lead: 3399 different phases, 1679232 STAY cases (2228 by OUT), 5551843 DEC cases; so far 165 runs, 0 not fine, 101s
+d=6 n=6 rand+lead: 4975 different phases, 1030547 STAY cases (0 by OUT), 490612 DEC cases; so far 183 runs, 0 not fine, 106s
+d=6 n=8 rand+lead: 4662 different phases, 1043946 STAY cases (0 by OUT), 494179 DEC cases; so far 201 runs, 0 not fine, 114s
+d=6 n=9 rand+lead: 4707 different phases, 1408350 STAY cases (0 by OUT), 636500 DEC cases; so far 219 runs, 0 not fine, 122s
+d=6 n=11 rand+lead: 4666 different phases, 1699813 STAY cases (464 by OUT), 761704 DEC cases; so far 237 runs, 0 not fine, 134s
+d=6 n=13 rand+lead: 4650 different phases, 2379942 STAY cases (9008 by OUT), 1021820 DEC cases; so far 255 runs, 0 not fine, 150s
+d=4 n=1 lead soft: 3269 different phases, 12006 STAY cases (0 by OUT), 25716 DEC cases; so far 7 runs, 0 not fine, 6s
+d=4 n=2 lead soft: 4011 different phases, 69226 STAY cases (0 by OUT), 69286 DEC cases; so far 14 runs, 0 not fine, 10s
+d=4 n=3 lead soft: 3944 different phases, 87270 STAY cases (0 by OUT), 78930 DEC cases; so far 21 runs, 0 not fine, 14s
+d=4 n=1 ts+lead soft: 2603 different phases, 23256 STAY cases (0 by OUT), 61356 DEC cases; so far 27 runs, 0 not fine, 24s
+d=4 n=2 ts+lead soft: 2595 different phases, 53208 STAY cases (0 by OUT), 157948 DEC cases; so far 33 runs, 0 not fine, 33s
+d=4 n=3 ts+lead soft: 2388 different phases, 87452 STAY cases (0 by OUT), 274407 DEC cases; so far 39 runs, 0 not fine, 44s
+d=4 n=1 rand+lead soft: 4233 different phases, 22395 STAY cases (0 by OUT), 42604 DEC cases; so far 46 runs, 0 not fine, 49s
+d=4 n=2 rand+lead soft: 4398 different phases, 99562 STAY cases (0 by OUT), 89910 DEC cases; so far 53 runs, 0 not fine, 55s
+d=4 n=3 rand+lead soft: 3505 different phases, 107358 STAY cases (0 by OUT), 84153 DEC cases; so far 60 runs, 0 not fine, 61s
+d=5 n=1 lead soft: 5006 different phases, 19398 STAY cases (0 by OUT), 39168 DEC cases; so far 13 runs, 0 not fine, 6s
+d=5 n=2 lead soft: 5879 different phases, 67210 STAY cases (0 by OUT), 76758 DEC cases; so far 26 runs, 0 not fine, 11s
+d=5 n=3 lead soft: 5797 different phases, 128098 STAY cases (0 by OUT), 113072 DEC cases; so far 39 runs, 0 not fine, 18s
+d=5 n=4 lead soft: 5678 different phases, 204874 STAY cases (0 by OUT), 155360 DEC cases; so far 52 runs, 0 not fine, 22s
+d=5 n=1 ts+lead soft: 3901 different phases, 40152 STAY cases (0 by OUT), 106778 DEC cases; so far 62 runs, 0 not fine, 33s
+d=5 n=2 ts+lead soft: 3809 different phases, 89590 STAY cases (0 by OUT), 275188 DEC cases; so far 72 runs, 0 not fine, 41s
+d=5 n=3 ts+lead soft: 3593 different phases, 145198 STAY cases (0 by OUT), 457399 DEC cases; so far 82 runs, 0 not fine, 50s
+d=5 n=4 ts+lead soft: 3438 different phases, 220920 STAY cases (0 by OUT), 698181 DEC cases; so far 92 runs, 0 not fine, 59s
+d=5 n=1 rand+lead soft: 5534 different phases, 29550 STAY cases (0 by OUT), 55674 DEC cases; so far 105 runs, 0 not fine, 63s
+d=5 n=2 rand+lead soft: 5699 different phases, 91090 STAY cases (0 by OUT), 95389 DEC cases; so far 118 runs, 0 not fine, 68s
+d=5 n=3 rand+lead soft: 5153 different phases, 163371 STAY cases (0 by OUT), 128538 DEC cases; so far 131 runs, 0 not fine, 74s
+d=5 n=4 rand+lead soft: 5137 different phases, 271806 STAY cases (0 by OUT), 178377 DEC cases; so far 144 runs, 0 not fine, 81s
+finished

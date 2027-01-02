@@ -1,0 +1,5 @@
+./evaltool against bin/evaltool, n=2 seed=401: verdict pairs agree 2000, differ 0; phase relations agree 3934, differ 0; verdicts (disagree, hang) {('1', '1'): 1084, ('0'
+./evaltool against bin/evaltool, n=3 seed=402: verdict pairs agree 2000, differ 0; phase relations agree 3990, differ 0; verdicts (disagree, hang) {('1', '1'): 1173, ('1'
+./evaltool against bin/evaltool, n=4 seed=403: verdict pairs agree 2000, differ 0; phase relations agree 4044, differ 0; verdicts (disagree, hang) {('1', '1'): 1206, ('1'
+./evaltool against bin/evaltool, n=7 seed=404: verdict pairs agree 300, differ 0; phase relations agree 598, differ 0; verdicts (disagree, hang) {('1', '1'): 197, ('1', '
+./evaltool against bin/evaltool, n=11 seed=405: verdict pairs agree 60, differ 0; phase relations agree 118, differ 0; verdicts (disagree, hang) {('1', '1'): 31, ('0', '1

@@ -1,0 +1,6 @@
+n=1 seed=71: verdict pairs agree 200, differ 0; phase relations agree 415, differ 0; verdicts seen (disagree, hang): {(False, True): 120, (False, False): 80}; 0s
+n=2 seed=72: verdict pairs agree 300, differ 0; phase relations agree 596, differ 0; verdicts seen (disagree, hang): {(True, True): 164, (False, True): 43, (True, False): 90, (False, False): 3}; 3s
+n=3 seed=73: verdict pairs agree 120, differ 0; phase relations agree 244, differ 0; verdicts seen (disagree, hang): {(False, True): 15, (True, True): 71, (True, False): 33, (False, False): 1}; 111s
+n=1 seed=81: verdict pairs agree 200, differ 0; phase relations agree 421, differ 0; verdicts seen (disagree, hang): {(False, True): 125, (False, False): 75}; 0s
+n=2 seed=82: verdict pairs agree 300, differ 0; phase relations agree 578, differ 0; verdicts seen (disagree, hang): {(True, True): 159, (False, True): 41, (True, False): 95, (False, False): 5}; 3s
+n=3 seed=83: verdict pairs agree 48, differ 0; phase relations agree 98, differ 0; verdicts seen (disagree, hang): {(True, True): 29, (False, True): 5, (True, False): 13, (False, False): 1}; 242s

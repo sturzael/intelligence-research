@@ -15,8 +15,8 @@ from two parts:
 
 ## What we have
 * `base/*.lean`: the finished proof for the basic language (no leaders, no timestamps), 2,488 lines, builds with `./build.sh` in 15 s. Read `Model, Base, Words`, then the statements of the rest. Its lemmas about single rounds, counting and sampling can be imported as they are.
-* `SCRATCH/cut/extend/argument.txt`: a handwritten proof for the full language (also with randomness, which we leave out). `semantics.txt` there lists the rules. Programs there checked its one-phase lemmas for d ≤ 3. Nobody has reviewed it.
-* `SCRATCH/cut/extend/naive_ext.py`: a slow simulator written straight from the thesis.
+* `by-hand/argument.txt`: a handwritten proof for the full language (also with randomness, which we leave out). `semantics.txt` there lists the rules. Programs there checked its one-phase lemmas for d ≤ 3. Nobody has reviewed it.
+* `by-hand/naive_ext.py`: a slow simulator written straight from the thesis.
 
 ## The plan (by the coordinator; treat every step as a claim to test by program before proving it)
 

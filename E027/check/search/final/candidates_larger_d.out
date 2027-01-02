@@ -1,0 +1,29 @@
+B_2: legal True. can disagree at [3, 4], can hang at [3, 4], sizes checked 1..4; 0s
+A_2: legal True. can hang at [5, 6], can disagree at [3, 4, 5, 6], sizes checked 1..6; 0s
+B_3: legal True. can disagree at [4, 5], can hang at [4, 5], sizes checked 1..5; 0s
+A_3: legal True. can hang at [7, 8], can disagree at [2, 3, 4, 5, 6, 7, 8], sizes checked 1..8; 0s
+B_4: legal True. can disagree at [5, 6], can hang at [5, 6], sizes checked 1..6; 0s
+A_4: legal True. can hang at [9, 10], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10], sizes checked 1..10; 0s
+B_5: legal True. can disagree at [6, 7], can hang at [6, 7], sizes checked 1..7; 0s
+A_5: legal True. can hang at [11, 12], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], sizes checked 1..12; 0s
+B_6: legal True. can disagree at [7, 8], can hang at [7, 8], sizes checked 1..8; 0s
+A_6: legal True. can hang at [13, 14], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], sizes checked 1..14; 0s
+B_7: legal True. can disagree at [8, 9], can hang at [8, 9], sizes checked 1..9; 0s
+A_7: legal True. can hang at [15, 16], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16], sizes checked 1..16; 1s
+B_8: legal True. can disagree at [9, 10], can hang at [9, 10], sizes checked 1..10; 0s
+A_8: legal True. can hang at [17, 18], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], sizes checked 1..18; 1s
+B_9: legal True. can disagree at [10, 11], can hang at [10, 11], sizes checked 1..11; 0s
+A_9: legal True. can hang at [19, 20], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20], sizes checked 1..20; 2s
+B_10: legal True. can disagree at [11, 12], can hang at [11, 12], sizes checked 1..12; 0s
+A_10: legal True. can hang at [21, 22], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22], sizes checked 1..22; 3s
+B_11: legal True. can disagree at [12, 13], can hang at [12, 13], sizes checked 1..13; 0s
+A_11: legal True. can hang at [23, 24], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], sizes checked 1..24; 3s
+B_12: legal True. can disagree at [13, 14], can hang at [13, 14], sizes checked 1..14; 0s
+A_12: legal True. can hang at [25, 26], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26], sizes checked 1..26; 5s
+B_13: legal True. can disagree at [14, 15], can hang at [14, 15], sizes checked 1..15; 0s
+A_13: legal True. can hang at [27, 28], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28], sizes checked 1..28; 7s
+B_14: legal True. can disagree at [15, 16], can hang at [15, 16], sizes checked 1..16; 0s
+A_14: legal True. can hang at [29, 30], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], sizes checked 1..30; 8s
+B_15: legal True. can disagree at [16, 17], can hang at [16, 17], sizes checked 1..17; 0s
+A_15: legal True. can hang at [31, 32], can disagree at [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32], sizes checked 1..32; 45s
+B_16: legal True. can disagree at [17, 18], can hang at [17, 18], sizes checked 1..18; 0s

@@ -35,13 +35,12 @@ The promises about the network are the authors' own. Both algorithms were known 
 In one round with n machines there are 2^(n × n) patterns of lost messages. For a two-thirds rule that is about 563 trillion with 7 machines and 65,536 with 4. In practice the gain is small for d = 2 or 3: the authors' own tool needed less than two seconds with 2d + 1 machines. It matters more for larger d.
 
 ## How it was checked
-- **Another proof checker,** [nanoda](https://github.com/ammkrn/nanoda_lib), shares no code with Lean. It accepts all 4,781 definitions and theorems that the files rest on. We wrote them out with [this script](check/ExportAll.lean) and lean4export.
-- **The newest Lean, 4.36,** accepts an earlier version, without the termination row and the two published algorithms. We have not run it on those. Both checkers refused six fake proofs that we planted.
-- **A search for counterexamples** covered every algorithm and every number of machines at once, for d = 2 to 7. It found none. The same search does find faults when the small system has only d machines.
+- **Two other proof checkers** accept all 4,781 definitions and theorems that the files rest on: [nanoda](https://github.com/ammkrn/nanoda_lib), which shares no code with Lean, and the newest Lean, 4.36. Both refused six fake proofs that we planted.
+- **A search for counterexamples** covered every algorithm and every number of machines at once, for d = 2 to 7. It found none. The same search does find faults when the small system has only d machines. [Programs and results](check/search/)
 - **A slow, simple program** written from the definitions tried 2,000 random algorithms with up to 4 machines. None goes against the theorem. [Code and output](check/)
-- **The definitions** were compared with the paper rule by rule. They are the paper's basic language, or slightly wider.
+- **The definitions** were compared with the paper rule by rule. They are the paper's basic language, or slightly wider. A [second version](check/paper/), written from the paper by an agent that had not seen ours, gives the same answers.
 
-The search programs are not in this folder yet.
+[All checks, and how to run them](check/README.md)
 
 ## Limits
 - **One language.** Everybody sends to everybody, in rounds, and messages can get lost. Machines never lie. The full language also has leaders, timestamps and coin flips, which [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science)) and others need. A handwritten argument and a search suggest that d + 1 works there too, if you also check the sizes below d. That is not proved in Lean.

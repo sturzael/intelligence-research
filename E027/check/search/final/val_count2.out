@@ -1,0 +1,16 @@
+count2.py against bin/evaltool, n=2 seed=1 d in [2, 3, 4, 5]: verdict pairs agree 400, differ 0; phase relations agree 608, differ 0
+count2.py against bin/evaltool, n=3 seed=2 d in [2, 3, 4, 5]: verdict pairs agree 400, differ 0; phase relations agree 603, differ 0
+count2.py against bin/evaltool, n=4 seed=4 d in [2, 3, 4, 5]: verdict pairs agree 300, differ 0; phase relations agree 457, differ 0
+count2.py against bin/evaltool, n=5 seed=5 d in [2, 3, 4, 5]: verdict pairs agree 200, differ 0; phase relations agree 292, differ 0
+count2.py against bin/evaltool, n=6 seed=6 d in [2, 3, 4, 5]: verdict pairs agree 150, differ 0; phase relations agree 227, differ 0
+count2.py against bin/evaltool, n=7 seed=7 d in [2, 3, 4, 5]: verdict pairs agree 100, differ 0; phase relations agree 148, differ 0
+count2.py against bin/evaltool, n=8 seed=8 d in [2, 3, 4, 5]: verdict pairs agree 60, differ 0; phase relations agree 88, differ 0
+count2.py against bin/evaltool, n=9 seed=9 d in [2, 3, 4, 5]: verdict pairs agree 40, differ 0; phase relations agree 54, differ 0
+count2.py against bin/evaltool, n=11 seed=11 d in [2, 3, 4, 5]: verdict pairs agree 15, differ 0; phase relations agree 22, differ 0
+count2.py against bin/evaltool, n=13 seed=13 d in [2, 3, 4, 5]: verdict pairs agree 6, differ 0; phase relations agree 8, differ 0
+count2.py against bin/evaltool, n=7 seed=21 d in [6]: verdict pairs agree 80, differ 0; phase relations agree 124, differ 0
+count2.py against bin/evaltool, n=8 seed=22 d in [7]: verdict pairs agree 60, differ 0; phase relations agree 93, differ 0
+count2.py against bin/evaltool, n=13 seed=23 d in [6]: verdict pairs agree 6, differ 0; phase relations agree 7, differ 0
+count2.py against bin/evaltool, n=15 seed=24 d in [7]: verdict pairs agree 5, differ 0; phase relations agree 8, differ 0
+count2.py against bin/evaltool, n=9 seed=25 d in [4]: verdict pairs agree 40, differ 0; phase relations agree 60, differ 0
+count2.py against bin/evaltool, n=11 seed=26 d in [5]: verdict pairs agree 20, differ 0; phase relations agree 25, differ 0

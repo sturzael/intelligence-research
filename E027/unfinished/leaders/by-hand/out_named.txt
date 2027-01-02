@@ -1,0 +1,26 @@
+Paxos, 3 rounds (thesis Fig. 6.5)
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00
+Paxos, 4 rounds (CAV Fig. 3)
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00
+New algorithm of MSB15 (thesis 6.2)
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00
+Ben-Or (thesis Fig. 6.6)
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+One Third Rule (thesis Fig. 6.3)
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00
+BROKEN Paxos: any input instead of the latest
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:10 4:10 5:10 6:10 7:10 8:10   naive 2:00 3:10
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:10 4:10 5:10 6:10 7:10 8:10
+BROKEN Paxos: vote share 0 instead of 1/2
+  0 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00   naive 2:00 3:00
+  2 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:10 4:10 5:10 6:10 7:10 8:10   naive 2:00 3:10
+  4 unpromised phases first. machines:(differ)(hang)  1:00 2:00 3:10 4:10 5:10 6:10 7:10 8:10

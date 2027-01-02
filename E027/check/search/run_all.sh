@@ -2,7 +2,7 @@
 # Reproduces the checks and searches with the tools from build.sh. Outputs go to final/. One thread. The long extras (sweep.sh, table.sh, everyn_simple.sh up to d=7, rules.sh, recheck.sh, cmp_naive at n=4) have their own scripts.
 echo 19 > /proc/self/autogroup
 export PYTHONDONTWRITEBYTECODE=1
-cd SCRATCH/cut/break
+cd "$(dirname "$0")"
 say() { echo "[$(date +%H:%M:%S)] $*" >> final/progress.out; }
 say start
 { for a in "1 200 71" "2 300 72" "3 120 73"; do python3 cmp_naive.py bin/evaltool $a 2 2 3 200; done; for a in "1 200 81" "2 300 82" "3 80 83"; do python3 cmp_naive.py bin/brute $a 2 2 3 200; done; } > final/val_naive.out 2>&1; say naive
