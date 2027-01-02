@@ -84,3 +84,11 @@ Plain-code loops in one toy world, no AI model, US$0. 128 lines each. [E022](E02
 - **E023, supported in this toy world.** Choosing improvers by their descendants beat choosing them by their own solving on a matched budget (+0.19, 0.12 to 0.26). Gains slowed and stayed below the best hand-set value.
 - Pilots pointed the same way before each run. The mechanisms are old, and we claim no novelty.
 - **Corrected 2 January 2027.** A literature search found both results already published, E022's in 2008 and 2021 and E023's in 2022 and 2026. Count them as small replications. Also, in E022 selection did move the setting: typical boldness fell to 0.05 against 0.12 under random drift. [Notes](E022/README.md#notes-added-after-the-literature-search)
+
+## How long to watch an improver (E024) · 2 January 2027 · Supported, for statements about closed loops
+
+[Results and proofs](E024/README.md) · Lean 4.24 and a separate brute-force check · US$0
+
+- Two closed loops with N possible memories and no luck: 2N − 1 generations of scores settle for good whether one ever falls behind. With only a record of who was ahead it takes N(N − 1) + 1.
+- With unlimited memory, or luck of unknown size, no number is enough. A proof can settle it without watching.
+- Nearly all of this was known, some of it since 1956. It is a machine-checked account, not a discovery. It says nothing about how real agents behave.

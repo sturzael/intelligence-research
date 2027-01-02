@@ -1,0 +1,18 @@
+{
+ "predictions": [
+  {"a": "skill-.05", "b": "look-10", "waits": ["all"]},
+  {"a": "search-1000", "b": "search-10", "waits": ["growth"]},
+  {"a": "look-10", "b": "own-16-10", "waits": ["all"], "starts": true}],
+ "also": [
+  {"a": "skill-.05", "b": "look-10", "waits": ["new", "first", "last"]},
+  {"a": "skill-.05", "b": "own-16-10", "waits": ["all"]},
+  {"a": "skill-.05", "b": "skill-.1", "waits": ["all"]},
+  {"a": "search-1000", "b": "search-10", "waits": ["first", "last"]},
+  {"a": "look-300", "b": "look-10", "waits": ["growth", "all"]},
+  {"a": "look-10", "b": "look-1", "waits": ["growth", "all"]},
+  {"a": "look-10", "b": "own-1-100", "waits": ["all"]},
+  {"a": "look-10", "b": "coin-10", "waits": ["all"]},
+  {"a": "look-10", "b": "mixed-10", "waits": ["all"]},
+  {"a": "look-10", "b": "count-10", "waits": ["all"]},
+  {"a": "look-10", "b": "hand-1.6", "waits": ["all"]}]
+}

@@ -78,6 +78,18 @@ A tiny self-improvement loop in plain code, run for 300 generations. It checks w
 
 The repair suggested by E022, in the same small world. **Result:** [it worked, then slowed](E023/README.md).
 
+## Completed: E024
+
+**[How long must you watch an improver?](E024/README.md)** · approved 2 January 2027 · US$0, local only
+
+What "it has looked better so far" can and cannot tell you about a self-improving loop, proved in Lean. **Result:** [exact answers for closed loops](E024/README.md), nearly all known before.
+
+## Running: E025
+
+**[Pass on the improver, or pass on the solver?](E025/protocol.md)** · approved 2 January 2027 · US$0, local only
+
+Swaps the toy problems of E022 and E023 for 1,532 real theorems from Lean's library. At equal work, is it better to hand down a trained solver or a way of learning, and how far ahead should you look when you pick one?
+
 ## What else we considered
 
 | Direction | If it worked | Closest work | Feasibility | Decision |
