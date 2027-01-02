@@ -64,7 +64,7 @@ Others have already shown that agents follow stale notes. We want to know how to
 
 This is step one of "If it works", brought forward: pass notes down a chain of five agents and see what survives. One note carries a lie, a useful lesson, a joke and a dull habit. It also tries two of the note versions above, "record" and "test", against a plain "try it first" instruction. The single-handover experiment on this page has not been run and is not approved.
 
-**Result, 2 January 2027:** [the plain instruction did at least as well as doubt](E020/README.md), without doubt's losses. The open question is what that instruction costs when a limit is real, or when checking is expensive.
+**Result, 2 January 2027:** [the plain instruction did at least as well as doubt](E020/README.md), without doubt's losses. The open question is what that instruction costs when a limit is real, or when checking is expensive. **Corrected the same day:** by what agents did, and not only whether they tried the tool, the instruction and doubt were level, and the instruction only worked where one try could settle the question.
 
 ## What else we considered
 
