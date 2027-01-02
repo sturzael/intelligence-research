@@ -66,6 +66,12 @@ This is step one of "If it works", brought forward: pass notes down a chain of f
 
 **Result, 2 January 2027:** [the plain instruction did at least as well as doubt](E020/README.md), without doubt's losses. The open question is what that instruction costs when a limit is real, or when checking is expensive. **Corrected the same day:** by what agents did, and not only whether they tried the tool, the instruction and doubt were level, and the instruction only worked where one try could settle the question.
 
+## Completed: E021
+
+**[Does the improver improve?](E021/README.md)** · scored 2 January 2027 · US$9.10 of a US$12 cap
+
+No. Handbooks passed down six generations helped a little on familiar machines and hurt on unfamiliar ones. Each worker rewrote the handbook, so evidence never built up. One of five predictions passed. The next test should let the system keep the record and something other than the worker check it.
+
 ## Completed: E022
 
 **[Better solver, worse improver?](E022/protocol.md)** · approved 2 January 2027 · US$0, local only

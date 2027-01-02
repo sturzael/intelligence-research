@@ -24,7 +24,7 @@ The bold numbers are exact: one generation fewer and some pair fools you. The st
 
 ## What it says about self-improving systems
 
-- **Keep the scores, not the verdicts.** Writing down only the winner can make you wait about N/2 times longer. In [E021](https://github.com/sturzael/intelligence-research/blob/claude/e021-improver-handbooks/E021/README.md) the notes leaked in a related way: each AI worker rewrote them as its own conclusions, and the evidence from earlier machines was gone.
+- **Keep the scores, not the verdicts.** Writing down only the winner can make you wait about N/2 times longer. In [E021](../E021/README.md) the notes leaked in a related way: each AI worker rewrote them as its own conclusions, and the evidence from earlier machines was gone.
 - **Compare with the best so far.** If the leader can't slip back, only the challenger's memory matters.
 - **"Ahead so far" means little until you know how rare a lucky break can be.** Say A always scores 1. B scores 0 until a 1-in-100 event, then 2 for ever. A's average leads until generation 68, and B's leads from 69 on. At one in a billion the switch comes at generation 693,147,181. With scores from 0 to 100, two memories each and no slipping back, watching up to generation 7 settles it for a fair coin, and up to generation 459 for a 1-in-100 event.
 - **A proof can do what watching can't, if you can find one.** One exists whenever A really never falls behind. But for one pair of simple loops, a proof exists exactly when Goldbach's conjecture, open since 1742, is true.

@@ -29,7 +29,7 @@ A pilot had pointed the same way, so these confirm a pattern on fresh seeds. The
 **The loop did not clearly cause the decline.** Random drift did the same damage: the two differ by −0.02 (−0.09 to 0.05). We began near the best boldness, so almost any change was likely to hurt. The supported reading is narrower than our title: choosing versions by how well they *solve* gave no protection to how well they *improve*.
 
 ## Why it matters here
-- **A solving test can't show recursive improvement,** even on unfamiliar problems. Generation 300 would pass one and was a worse improver. This applies to our own [E021](https://github.com/sturzael/intelligence-research/blob/claude/e021-improver-handbooks/E021/protocol.md): its "different maker" test measures method, and a pass there would still need a transplant test like this one.
+- **A solving test can't show recursive improvement,** even on unfamiliar problems. Generation 300 would pass one and was a worse improver. This applies to our own [E021](../E021/protocol.md): its "different maker" test measures method, and a pass there would still need a transplant test like this one.
 - Gains were quick and then stopped. The first ten generations gave +0.23. Generations 100 to 300 gave −0.07 (−0.13 to −0.01).
 
 ## Limits
