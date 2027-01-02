@@ -3,6 +3,8 @@
 Stopped on 2 January 2027 to save budget. **Nothing in this folder is a result.** The finished part is [one level up](../README.md).
 
 ## Leaders and timestamps
+**Finished the same day in [E029](../../E029/).** What follows is the record of where it stood.
+
 **Goal:** the same theorem for algorithms with leaders and timestamps, such as Paxos. If it holds, checking 3 machines settles Paxos for every number of machines from 2 up. Some algorithms with a leader also need a check of the sizes below d.
 
 | File or folder | What it is | State |

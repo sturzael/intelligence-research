@@ -1,0 +1,12 @@
+routing lemma: n=6..18 ok, both bounds are attained
+doubly bad n 6 distance (middle blank) 5 2n-7 = 5
+doubly bad n 7 distance (middle blank) 7 2n-7 = 7
+doubly bad n 8 distance (middle blank) 9 2n-7 = 9
+doubly bad n 9 distance (middle blank) 11 2n-7 = 11
+doubly bad n 10 distance (middle blank) 13 2n-7 = 13
+doubly bad n 11 distance (middle blank) 15 2n-7 = 15
+doubly bad n 12 distance (middle blank) 17 2n-7 = 17
+S6,S7,S8 maxima ok
+n=7 not reduced to S6: 120   n=8 not reduced to S6: 216
+lower-bound witness: bound n(n-1)/6+1 for n=2..59; true distance equals it for n=6,7,8
+identities ok

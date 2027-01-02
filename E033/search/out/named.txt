@@ -1,0 +1,10 @@
+d=3 ir=2 [u1,2smor] [u0,1smor] [u2] G -1 -1 -1 | 2 0= 2  repaired:0 printed12:0 asm1:1 corner:1
+  n=2: n=3: n=4: n=5: n=6:HANG n=7:HANG n=8:HANG n=9:HANG n=10:HANG n=11:HANG n=12:HANG n=13:HANG
+d=2 ir=1 [u1,1smor] [u1] G -1 -1 | 1= 1  repaired:0 printed12:0 asm1:1 corner:0
+  n=2: n=3:DIS n=4: n=5:DIS n=6:DIS n=7:DIS n=8:DIS n=9:DIS n=10:DIS n=11:DIS n=12:DIS n=13:DIS
+d=3 ir=1 [u2,1smor] [u2] G -1 -1 | 2= 2  repaired:0 printed12:0 asm1:1 corner:0
+  n=2: n=3: n=4:DIS n=5:DIS n=6: n=7:DIS n=8:DIS n=9:DIS n=10:DIS n=11:DIS n=12:DIS n=13:DIS
+d=6 ir=1 [u5,4smor] [u3] G 4 4 | 5= 4  repaired:1 printed12:0 asm1:1 corner:0
+  n=2: n=3: n=4: n=5: n=6: n=7: n=8: n=9: n=10: n=11: n=12: n=13:
+d=4 ir=2 [u2,3smor] [u0,1smor] [u2] G -1 0 3 | 3 3= 3  repaired:0 printed12:0 asm1:1 corner:1
+  n=2: n=3: n=4: n=5:DIS n=6: n=7:DIS n=8: n=9:DIS n=10:DIS n=11:DIS n=12:DIS n=13:DIS

@@ -1,0 +1,8 @@
+d=5 r=2 J<=2: 20000 algorithms, 2973 correct by repaired theorem, 16729 obey Assumption 1; there repaired != Theorem 12: 0
+ predicted correct but fails: 0
+ n=6: predicted wrong but works: 0 (without corner 0)
+ n=11: predicted wrong but works: 0 (without corner 0)
+d=5 r=3 J<=1: 3000 algorithms, 267 correct by repaired theorem, 2507 obey Assumption 1; there repaired != Theorem 12: 0
+ predicted correct but fails: 0
+ n=6: predicted wrong but works: 0 (without corner 0)
+ n=11: predicted wrong but works: 0 (without corner 0)

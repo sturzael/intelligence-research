@@ -1,0 +1,5 @@
+late 3 n=1: disagree=False wait=False; n=2: disagree=False wait=False; n=3: disagree=False wait=False; n=4: disagree=False wait=False;
+odd 2 n=1: disagree=False wait=False; n=2: disagree=False wait=False; n=3: disagree=True wait=None; n=4: disagree=False wait=False;
+odd 3 n=1: disagree=False wait=False; n=2: disagree=False wait=False; n=3: disagree=False wait=False; n=4: disagree=True wait=None;
+overlooked n=1: disagree=False wait=False; n=2: disagree=False wait=False; n=3: disagree=False wait=False; n=4: disagree=False wait=False;
+timestamps, halves n=1: disagree=False wait=False; n=2: disagree=False wait=False; n=3: disagree=False wait=False; n=4: disagree=False wait=True;
