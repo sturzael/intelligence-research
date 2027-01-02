@@ -19,6 +19,13 @@ divisible by four, even arbitrarily many independent counters with the
 same allowed multipliers fail. [Try the checker](discovery/representation/).
 There was no further empirical grid.
 
+**R06 mathematical prerequisite completed, US$0.** For any fixed local
+move given by swaps inside positions 0 through g, at a cap of g+2,
+[one larger ring or two smaller ones suffice](discovery/representation/proofs/LocalGate.md).
+The [line computation](discovery/representation/local_gate.py) supplies a
+second exact reference. A [counterexample](discovery/representation/proofs/Boundary.lean)
+shows why the length limit matters. No R06 scoring.
+
 ### Next · R06, can the learner choose a missing operation?
 
 **Proposed, unscored.** Replace X with a three-cycle on positions
@@ -27,9 +34,12 @@ Its prefix questions currently reduce counts modulo two. A swap undoes
 itself in two steps. A three-cycle takes three. Will the learner find a
 counterexample and choose the right counting operation from observations?
 
-1. Establish a finite verification range for the new move. The previous
-   swap theorem alone does not establish it. Keep the original regime
-   as an unchanged control.
+1. Use the [verified three-cycle](discovery/representation/proofs/LocalGate.lean)
+   sending 0 to 1, 1 to g and g to 0. Keep the original swap regime as
+   an unchanged control. Cross-check the line computation against a
+   separate implementation on a single larger ring. Compare both costs.
+   The learner receives equality labels only, so keep oracle internals
+   out of the search.
 2. Compare the frozen R05 menu, a learner allowed to infer the order
    of a repeated token, and fresh search over the same expanded menu.
    Include a control that always uses the operation suggested by the

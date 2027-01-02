@@ -10,6 +10,20 @@ On four tiles, six different programs give exactly the same answer. Add one tile
 
 **[Read the original one-bit review](review.md)** · **[R01 · fit](experiments/R01/)** · **[R02 · transfer](experiments/R02/)** · **[Proof guide](proofs/)**
 
+## A direct test for other local moves
+
+For at most g+2 moves, [one larger ring suffices](proofs/LocalGate.md) even when X performs a fixed sequence of swaps inside positions 0 through g. On 16 starting tiles with a ten-move cap, the old reference tried all twelve sizes from 17 to 28. Testing 28 alone gives the same answer. The proof also gives a [direct method](local_gate.py) from the program. From the repository root try
+
+```python
+from discovery.representation.local_gate import line_key
+
+cycle = ((0, 1), (0, 4))
+assert line_key(4, "XXX", cycle) == line_key(4, "", cycle)
+assert line_key(4, "XX", cycle) != line_key(4, "", cycle)
+```
+
+Each key stores a signed displacement and every label that changed position before the final rotation. This can take more space than a small tag. It answers the question about larger sizes even without a starting-order match.
+
 ## Try the one-pass checker
 
 The [one-pass construction](proofs/Online.lean) was derived after R05. For g ≥ 5 it remembers at most two exchange addresses. The [command](online.py) also computes the starting orders. Here X swaps positions 0 and g on every ring, so the two examples use positions 0 and 4. From the repository root run

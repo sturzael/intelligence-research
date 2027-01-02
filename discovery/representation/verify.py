@@ -9,6 +9,7 @@ from collections import Counter
 import unittest
 
 from evaluate import grid, models
+from local_gate import line_key
 from lab.observations import words, play
 
 HERE = Path(__file__).resolve().parent
@@ -62,6 +63,27 @@ class Recheck(unittest.TestCase):
 
     def test_r05(self):
         subprocess.run([sys.executable, "-B", HERE / "experiments/R05/check.py"], check=True)
+
+    def test_local_gate(self):
+        cycle = ((0, 1), (0, 4))
+        self.assertEqual(line_key(4, "X", cycle), (0, {(0, 1), (1, 4), (4, 0)}))
+        self.assertEqual(line_key(4, "XXX", cycle), line_key(4, "", cycle))
+        self.assertEqual(line_key(4, "RXL"), (0, {(-1, 3), (3, -1)}))
+        self.assertEqual(line_key(4, "XXX", ()), (0, set()))
+        self.assertEqual(line_key(4, "XX"), line_key(4, ""))
+        self.assertNotEqual(line_key(4, "LLXLLX"), line_key(4, "XLLXLL"))
+        for args in ((0, ""), (1, "LLLL"), (2, "T"), (3, "", ((0,4),)), (3, "", ((-1,0),))):
+            with self.assertRaises(ValueError):
+                line_key(*args)
+
+    def test_length_boundary(self):
+        for g in range(2, 7):
+            trip = "L"*(g+1) + "X" + "R"*(g+1)
+            p, q = "X" + trip, trip + "X"
+            with self.assertRaises(ValueError):
+                line_key(g, p)
+            for n in range(2*g, 3*g+5):
+                self.assertEqual(reference(p, n, g) == reference(q, n, g), n != 2*g+1)
 
     def test_witnesses(self):
         group = ("LLX", "LXR", "RRX", "RXL", "XLL", "XRR")
@@ -136,7 +158,7 @@ def proofs():
             Path("discovery/representation/proofs") / (name + ".lean")
             for name in ("Horizon", "Six", "Opposite", "Readout", "Context", "Anonymity",
                          "Residues", "Edge", "Repair", "Small", "Large", "AffineLimit",
-                         "Online", "MemoryLimit")
+                         "Online", "MemoryLimit", "LocalGate", "Boundary")
         ]:
             target = Path(build) / path.with_suffix(".olean")
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -147,8 +169,8 @@ def proofs():
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions for verification")
-    if sys.argv[1:] == ["--python"]:
-        sys.argv.pop()
+    if sys.argv[1:2] == ["--python"]:
+        sys.argv.pop(1)
     else:
         proofs()
     unittest.main(verbosity=2)

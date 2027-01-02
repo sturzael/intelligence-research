@@ -10,6 +10,7 @@ import unittest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 from online import tag, compare
+from local_gate import line_key
 
 PLAIN = str.maketrans("012", "LRX")
 
@@ -59,6 +60,9 @@ def independent(g, d):
     total = Counter()
     attained = [set(), set()]
     stream_codes = set()
+    # Cross-check the later theorem across ALL words, even when starting
+    # orders differ. A bijection of partitions checks both error directions.
+    maps = [({}, {}) for _ in range(3)]
     for length in range(d+1):
         for tokens in product("012", repeat=length):
             w = "".join(tokens)
@@ -66,10 +70,15 @@ def independent(g, d):
             total["words"] += 1
             order = reference(w, 2*g, g)
             trace = tuple(reference(w, n, g) for n in range(2*g+1, stop+1))
+            keys = (line_key(g, w.translate(PLAIN)), trace[1:3], trace[-1])
+            for kind, (key, (fwd, rev)) in enumerate(zip(keys, maps, strict=True)):
+                if fwd.setdefault(key, trace) != trace or rev.setdefault(trace, key) != key:
+                    raise AssertionError(("local gate", kind, g, d, w))
             ab, old, repair = features(w, g)
             attained[0].add(old)
             attained[1].add(repair)
             by_order[order][w] = (trace, old, repair, ab)
+    del maps
     total["initial"] = len(by_order)
     total["future_simulations"] = total["words"]*(stop-2*g)
     total["future_moves"] = total["moves"]*(stop-2*g)

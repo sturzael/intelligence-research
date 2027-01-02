@@ -87,6 +87,8 @@ The diagnosis skipped two insufficient widths, saving 210 recursive calls. It st
 
 ## After the experiment
 
+**The direct comparison got cheaper.** A [later theorem](../../proofs/LocalGate.md) shows that the last ring in each range is enough by itself. This would reduce the challenge reference from 1,486,050 to 127,938 future simulations, or 1,166,220 instruction visits. The selected two-pass tag used 2,332,440 visits. A simulation and a tag update have different costs. The original timing table cannot establish a speed advantage over this stronger reference. The [direct line method](../../local_gate.py) is another exact baseline with a larger output record. Neither method needs training.
+
 We derived a [one-pass checker](../../online.py) that meets the sharp output bounds. [Lean](../../proofs/Online.lean) verifies its mathematical definition. For every g ≥ 5 the tag alone needs a running displacement, at most two saved exchange addresses and an overflow indication. The starting-order comparison requires its own information. This program was checked against the frozen tasks. Its costs are outside the table above.
 
 [MemoryLimit.lean](../../proofs/MemoryLimit.lean) generalises the counterexample above to every even gap from four. With two **further** moves, at g+4, a different obstruction applies to arbitrarily many independent affine counters at every gap divisible by four. See the [proof guide](../../proofs/) for the exact assumptions.

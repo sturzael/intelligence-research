@@ -2,6 +2,10 @@
 
 Use [the verifier](../verify.py) from the repository root. It compiles the original [Cutoff.lean](../../Cutoff.lean) first. S in the shared syntax means X here. Labels are distinct. Each word has its own length bound d. The gap g stays fixed when the ring grows.
 
+## A stronger direct test for local permutations
+
+For programs of length at most g+2, one ring at 3g+4 or the pair at 2g+2 and 2g+3 determines agreement at **all** sizes above 2g. This covers any fixed list of swaps within positions 0 through g as a single move. Reading the program permits [direct comparison on the line](../local_gate.py). See the [argument, cost and counterexample](LocalGate.md), [formal proof](LocalGate.lean) and [length restriction](Boundary.lean). These were derived after the experiments below.
+
 ## A finite test for an infinite tail
 
 [Horizon.lean](Horizon.lean) generalises the cursor argument. An exchange at signed cursor address i touches i and i+g. A word of length at most d can only exchange within the interval from 1−d through d−1+g. At size 2d+g or larger, that interval embeds without collisions and the label at −d is untouched. Its final position determines the signed displacement. Equality lifts to the integer line and then projects to any other size at least 2d+g.

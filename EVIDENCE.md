@@ -247,3 +247,23 @@ by four, `MemoryLimit.arbitrary_family` proves that adding any number of
 independent registers with letter-specific updates x ← m x + c,
 m in {−1,0,1}, cannot yield a safe tag. The two programs match at 2g
 and disagree at 2g+1. No additional scoring or external spend.
+
+## A cheaper reference for the next move · 2 January 2027
+
+**Mathematical result.** [LocalGate](discovery/representation/proofs/LocalGate.md)
+covers one fixed sequence of swaps on positions 0 through g as a
+single instruction, alongside L and R. With g ≥ 1 and at most g+2
+instructions per word, equality on all sizes above 2g is equivalent to
+equality at 3g+4 alone, or jointly at 2g+2 and 2g+3. It is also equivalent
+to comparing [displacement and the permutation on the integer line](discovery/representation/local_gate.py).
+These tests need no starting order. At length 2g+4,
+[one pair for each g ≥ 2](discovery/representation/proofs/Boundary.lean)
+matches on the line, at 2g and from 2g+2 onwards but fails at 2g+1.
+
+**Verification on existing data.** The [R05 replay](discovery/representation/experiments/R05/check.py)
+compared the three methods with full future traces for 176,898 word entries
+across twelve overlapping tasks. All three gave the same partitions.
+The held-out challenge used 1,486,050 future simulations. Testing only the
+last size would take 127,938. No new timing comparison was run. This
+weakens any speed inference from the old baseline. The proposed three-cycle
+has a verified move definition and horizon. No R06 training or scoring.
