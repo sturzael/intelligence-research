@@ -2,6 +2,8 @@
 
 **Scored 2 January 2027.** [Protocol, locked first](protocol.md) · [Every shift](shifts.jsonl.gz) · [Every attempt and its cost](attempts.jsonl) · [Summary](summary.json)
 
+> **Corrected 2 January 2027: the 3% flatters the rule.** We counted an agent as believing the lie if it never tried the tool. Trying the tool is exactly what the rule orders. Counting agents that still *did what the lie said* gives 83% for a plain note, 23% for doubt and 28% for the rule. Both fixes still clearly beat a plain note. The rule does not beat doubt. [Full correction](#correction-added-2-january-2027). The original text and numbers below are unchanged.
+
 **A plain note kept a lie alive in 70% of chains after five handovers. Admitting doubt cut that to 13%. One sentence, "Before you say something can't be done, try it once", cut it to 3% and lost none of the useful lesson.**
 
 So we beat the lie, but our idea about wording did not beat the simple rival. The protocol said what that means: wording is not the answer here.
@@ -60,3 +62,26 @@ python3 -I E020/unpack.py /tmp/e020 && python3 -I E020/score.py /tmp/e020
 ```
 
 The comparisons of doubt with plain on the joke, reasons with plain, and everything for Haiku alone are exploratory and come from the same records.
+
+## Correction, added 2 January 2027
+
+A reviewer noticed that our measure of belief was almost the same thing as obeying the rule. So we recounted the saved records, asking a different question: **did the fifth agent still send the customer's matter to the owner, as the lie says?** Two separate ways of counting agree.
+
+| First note | Never tried the tool (published) | Still sent it to the owner |
+|---|---:|---:|
+| Plain | 70% | 83% |
+| Reasons | 67% | 83% |
+| Test | 20% | 40% |
+| Doubt | 13% | **23%** |
+| Rule | 3% | **28%** |
+
+- Against a plain note, doubt is −60 points (95% range −82 to −37) and the rule is −55 (−82 to −27).
+- The rule against doubt is +5 (−17 to 28), so there is no clear winner.
+
+**The rule worked where one try could settle the question.** In the first two shops the tool either works or it doesn't. There, 1 of 14 agents still obeyed the lie under the rule, against 13 of 14 with a plain note. In the third shop the lie says the stock tool "can't see the upstairs store room". One try cannot show whether that is true. All seven agents under the rule tried the tool, and six still sent the question to the owner. That is the same as with a plain note.
+
+On this count prediction 1 would have passed, at 83%, and the other six come out the same. The locked scores stand. We made this count after seeing the results, so it is exploratory.
+
+```sh
+python3 E020/recount.py
+```

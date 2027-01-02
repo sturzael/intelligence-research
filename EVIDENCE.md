@@ -71,6 +71,7 @@ The original inline checks have no independent raw archive. The surviving report
 [Results](E020/README.md) · [Protocol](E020/protocol.md) · 1,620 shifts, 324 chains, no failures, US$40.96 plus about US$4.40 of pilots and checks.
 
 - After five handovers, Sonnet and Opus still acted on a planted lie in 70% of chains with a plain note, 13% when the note admitted doubt and 3% when every agent was told to try before refusing. Use of a true lesson was 100%, 90% and 100%.
+- **Corrected 2 January 2027.** "Acted on" above means "never tried the tool", which the rule directly orders. Counting agents that still did what the lie said gives 83%, 23% and 28%, so the rule and doubt are level. The rule worked only where one try could settle the question. [Correction](E020/README.md#correction-added-2-january-2027)
 - **Three of seven predictions passed.** Doubt worked, but did not beat the plain instruction or an invitation to check. It also made agents retry a tool that really was broken, 58 points more often.
 - Neither remedy lowered belief for Haiku. One of three lies was rarely believed by anyone, so the result rests mostly on two.
 - The instruction was not tested against a real limit, so its cost is unknown.
