@@ -1,0 +1,2 @@
+d=2 stamped=0 n=1..5 mix=85 seed=185: 2500 algorithms (2442 light). With d+1 machines: 430 solve, 1117 decide and never disagree, 1037 always decide, 1184 can disagree, 1463 can hang. VIOLATIONS 0.
+   controls: right with d machines but wrong with d+1: 135 (first disagreement at d+1: 282, first hang at d+1: 9); wrong only for some 2 <= n < d without the side condition: 0; hang with n but only disagree with d+1: 0

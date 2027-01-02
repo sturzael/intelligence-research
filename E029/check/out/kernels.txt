@@ -1,0 +1,120 @@
+== the proof
+nanoda: ACCEPTED
+theorem Machines.led_cutoff :
+  forall {d : Nat} {stamped : Bool} {A : Nat → Machines.Stage},
+  LT.lt (OfNat.ofNat 0) d → Machines.LedLegal d stamped A → Machines.LedSolves d
+      (HAdd.hAdd d (OfNat.ofNat 1)) stamped A →
+  (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Or (LE.le d n)
+      (forall (t : Nat), Machines.Stage.light Bool.false (A t)) →
+  Machines.LedSolves d n stamped A) :=
+  _
+theorem Machines.paxos_all (T n : Nat) (hn : LT.lt (OfNat.ofNat 0) n) :
+  Machines.LedSolves (OfNat.ofNat 2) n Bool.true (Machines.paxos T) :=
+  _
+theorem Machines.paxos4_all (T n : Nat) (hn : LT.lt (OfNat.ofNat 0) n) :
+  Machines.LedSolves (OfNat.ofNat 2) n Bool.true (Machines.paxos4 T) :=
+  _
+theorem Machines.hasty_exactly :
+  forall {d : Nat},
+  LE.le (OfNat.ofNat 2) d → And (Machines.LedLegal d Bool.true (Machines.hasty d))
+    (forall (n : Nat), Iff (Machines.LedSolves d n Bool.true (Machines.hasty d)) (LE.le n d)) :=
+  _
+theorem Machines.covered_exactly :
+  forall {d : Nat},
+  LE.le (OfNat.ofNat 2) d → (forall (stamped : Bool) (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Iff
+    (forall (A : Nat → Machines.Stage),
+    Machines.LedLegal d stamped A → Machines.LedSolves d (HAdd.hAdd d (OfNat.ofNat 1)) stamped
+        A →
+    Machines.LedSolves d n stamped A) (Or (Eq n (OfNat.ofNat 1)) (LE.le d n))) :=
+  _
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+Checked 5503 declarations with no errors
+  exit 0
+Lean 4.37.1: ACCEPTED
+Lean 4.37.1: 5151 calls of the kernel, 5503 declarations compared, axioms #[propext, Quot.sound, Classical.choice]
+ACCEPTED
+== fake: bent-recursor
+nanoda: REFUSED
+thread 'thread_0' (9917) panicked at src/inductive.rs:1355:21:
+assertion failed: old_r.aux_data_ck(new_r)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.Link.rec: not what the kernel makes of it
+== fake: hidden-axiom
+nanoda: REFUSED
+ Error: export file declares unpermitted axiom "Machines.count_helper"
+run with `-h` or `--help` for help
+ exit 1
+Lean 4.37.1: REFUSED
+Lean 4.37.1: 5153 calls of the kernel, 5505 declarations compared, axioms #[propext, Quot.sound, Classical.choice, Machines.count_helper]
+REFUSED: an axiom that is not allowed
+== fake: lost-condition
+nanoda: REFUSED
+thread 'thread_0' (10072) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.small: (kernel) declaration type mismatch, 'Machines.small' has type
+  ∀ {d k t : Nat}, LT.lt k d → Iff (LT.lt (HMul.hMul k (HAdd.hAdd d 1)) (HMul.hMul d t)) (LT.lt k t)
+but it is expected to have type
+  ∀ {d k t : Nat}, Iff (LT.lt (HMul.hMul k (HAdd.hAdd d 1)) (HMul.hMul d t)) (LT.lt k t)
+== fake: no-side-condition
+nanoda: REFUSED
+thread 'thread_0' (10176) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.led_cutoff: (kernel) declaration type mismatch, 'Machines.led_cutoff' has type
+  ∀ {d : Nat} {stamped : Bool} {A : Nat → Machines.Stage},
+    LT.lt 0 d →
+      Machines.LedLegal d stamped A →
+== fake: one-vote-paxos
+nanoda: REFUSED
+thread 'thread_0' (10287) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.paxos_legal: (kernel) declaration type mismatch, 'Machines.paxos_legal' has type
+  ∀ (g : Nat → Bool), Machines.LedLegal 2 Bool.true fun t => Machines.ballot 1 1 (g t)
+but it is expected to have type
+  ∀ (g : Nat → Bool), Machines.LedLegal 2 Bool.true (Machines.paxosOn g)
+== fake: stronger-claim
+nanoda: REFUSED
+thread 'thread_0' (10395) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.led_cutoff: (kernel) declaration type mismatch, 'Machines.led_cutoff' has type
+  ∀ {d : Nat} {stamped : Bool} {A : Nat → Machines.Stage},
+    LT.lt 0 d →
+      Machines.LedLegal d stamped A →
+== fake: unsafe-loop
+nanoda: REFUSED
+thread 'thread_0' (10520) panicked at src/tc.rs:238:17:
+infer_const: declaration Machines.planted depends on Machines.loop which was not found in the environment
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.planted: (kernel) unknown constant 'Machines.loop'
+== fake: wrong-proof
+nanoda: REFUSED
+thread 'thread_0' (10597) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+Lean 4.37.1: REFUSED
+REFUSED Machines.planted: (kernel) declaration type mismatch, 'Machines.planted' has type
+  True
+but it is expected to have type
+  False
+temporary folder: /tmp/tmp.PIzM48eYup

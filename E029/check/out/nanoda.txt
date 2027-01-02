@@ -1,0 +1,88 @@
+== the proof
+5154
+theorem Machines.led_cutoff :
+  forall {d : Nat} {stamped : Bool} {A : Nat → Machines.Stage},
+  LT.lt (OfNat.ofNat 0) d → Machines.LedLegal d stamped A → Machines.LedSolves d
+      (HAdd.hAdd d (OfNat.ofNat 1)) stamped A →
+  (forall (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Or (LE.le d n)
+      (forall (t : Nat), Machines.Stage.light Bool.false (A t)) →
+  Machines.LedSolves d n stamped A) :=
+  _
+
+theorem Machines.paxos_all (T n : Nat) (hn : LT.lt (OfNat.ofNat 0) n) :
+  Machines.LedSolves (OfNat.ofNat 2) n Bool.true (Machines.paxos T) :=
+  _
+
+theorem Machines.hasty_exactly :
+  forall {d : Nat},
+  LE.le (OfNat.ofNat 2) d → And (Machines.LedLegal d Bool.true (Machines.hasty d))
+    (forall (n : Nat), Iff (Machines.LedSolves d n Bool.true (Machines.hasty d)) (LE.le n d)) :=
+  _
+
+theorem Machines.covered_exactly :
+  forall {d : Nat},
+  LE.le (OfNat.ofNat 2) d → (forall (stamped : Bool) (n : Nat),
+  LT.lt (OfNat.ofNat 0) n → Iff
+    (forall (A : Nat → Machines.Stage),
+    Machines.LedLegal d stamped A → Machines.LedSolves d (HAdd.hAdd d (OfNat.ofNat 1)) stamped
+        A →
+    Machines.LedSolves d n stamped A) (Or (Eq n (OfNat.ofNat 1)) (LE.le d n))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 5503 declarations with no errors
+  exit 0
+== fake: bent-recursor
+REFUSED
+thread 'thread_0' (9424) panicked at src/inductive.rs:1355:21:
+assertion failed: old_r.aux_data_ck(new_r)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: hidden-axiom
+REFUSED
+ Error: export file declares unpermitted axiom "Machines.count_helper"
+run with `-h` or `--help` for help
+ exit 1
+== fake: lost-condition
+REFUSED
+thread 'thread_0' (9483) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: no-side-condition
+REFUSED
+thread 'thread_0' (9501) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: one-vote-paxos
+REFUSED
+thread 'thread_0' (9519) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: stronger-claim
+REFUSED
+thread 'thread_0' (9537) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: unsafe-loop
+REFUSED
+thread 'thread_0' (9556) panicked at src/tc.rs:238:17:
+infer_const: declaration Machines.planted depends on Machines.loop which was not found in the environment
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
+== fake: wrong-proof
+REFUSED
+thread 'thread_0' (9666) panicked at src/tc.rs:1006:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ exit 101
