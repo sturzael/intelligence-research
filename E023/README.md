@@ -1,5 +1,7 @@
 # E023: Judge an improver by its descendants
 
+> **Added 2 January 2027, after a proper literature search: the idea and the result were already known.** See [the notes at the end](#notes-added-after-the-literature-search). The original text and numbers are unchanged.
+
 **Scored 2 January 2027.** [Protocol, locked first](protocol.md) · [Code](descend.py) · [Raw scores](raw/) · [Summary](summary.json) · US$0, no AI model
 
 **Judged by its own results, an improver barely got better at improving. Judged by the solvers its descendants ended up with, on the same budget, it improved more than twice as much. It was still rising when we stopped, but more slowly, and it stayed below settings we chose by hand.**
@@ -35,3 +37,12 @@ A pilot pointed the same way on all five, though its range for prediction 4 incl
 seq 1 8 | xargs -P 4 -I{} python3 E023/descend.py /tmp/seed{}.json --seed {} --lines 16   # needs numpy
 python3 E023/score.py E023/raw
 ```
+
+## Notes added after the literature search
+
+**This is a small replication.**
+- [GESMR, 2022](https://arxiv.org/abs/2204.04817) used the same rule as a yardstick: try every size of change for 100 generations and keep the one whose run ends best. It also found a much cheaper rule that matched it, which we have not tried.
+- With real AI agents the idea is known from the [Huxley-Gödel Machine, 2025](https://arxiv.org/abs/2510.21614). In December 2026 [ClinEvolve](https://arxiv.org/abs/2612.41292) and [Looped-RSI](https://arxiv.org/abs/2612.47265) both chose improvers by their offspring and reported better improvers.
+- **It may not carry over.** [Waiting for Gödel, 2026](https://arxiv.org/abs/2612.06167) favoured good editors in five models on three benchmarks. Solving improved every time. Editing did not reliably improve.
+
+**What we left out:** keeping many lines alive, a one-step look ahead, and how the answer changes with how far ahead you look. [E025](https://github.com/sturzael/intelligence-research/blob/claude/e024-watching-improvers/E025/README.md) tests all three on real theorems.

@@ -1,5 +1,7 @@
 # E022: Better solver, worse improver?
 
+> **Added 2 January 2027, after a proper literature search. This was already known, and one of our conclusions needs correcting.** See [the notes at the end](#notes-added-after-the-literature-search). The original text and numbers are unchanged.
+
 **Scored 2 January 2027.** [Protocol, locked first](protocol.md) · [Code](loop.py) · [Raw scores](raw/) · [Summary](summary.json) · US$0, no AI model
 
 **A tiny self-improvement loop made its solver better, even on unfamiliar problems. Over the same 300 generations, its ability to produce better solvers from a fresh start got worse. Nothing in the loop was protecting it.**
@@ -37,3 +39,12 @@ One toy world, one number standing in for "the ability to improve", and a mechan
 seq 1 8 | xargs -P 4 -I{} python3 E022/loop.py /tmp/seed{}.json --seed {} --lines 16   # needs numpy
 python3 E022/score.py E022/raw
 ```
+
+## Notes added after the literature search
+
+**1. The main finding is not new.** Treat E022 as a small replication.
+- [Simulated organisms, 2008](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000187): ordinary selection settled on mutation rates far below the ones that gave the best long-term progress.
+- [Population-Based Evolution Optimizes a Meta-Learning Objective, 2021](https://arxiv.org/abs/2103.06435): almost our toy, including the random-drift control. Keeping only the single best version did not improve the ability to improve. Keeping many lines alive did.
+- The transplant is also known, as an "editor swap". An [audit of self-improvement claims](https://arxiv.org/abs/2610.27610) found only 4 of 26 that ran one from the same start on the same budget.
+
+**2. Correction to "The loop did not clearly cause the decline".** That is true of the transplant scores. It is not true of the setting itself. By generation 300 typical boldness had gone from 0.20 to 0.05 when versions were chosen by solving, and to 0.12 when it only drifted. The gap in average log boldness is −0.72 (95% range −1.08 to −0.36), and it pointed that way in 7 of 8 seeds. **Choosing better solvers actively made the improver more timid,** which is what the 2008 paper found. We spotted this in saved data after scoring, so it is an observation to repeat and not a confirmed result.
