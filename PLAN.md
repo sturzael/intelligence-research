@@ -66,6 +66,12 @@ This is step one of "If it works", brought forward: pass notes down a chain of f
 
 **Result, 2 January 2027:** [the plain instruction did at least as well as doubt](E020/README.md), without doubt's losses. The open question is what that instruction costs when a limit is real, or when checking is expensive.
 
+## Approved and running: E022
+
+**[Better solver, worse improver?](E022/protocol.md)** · approved 2 January 2027 · US$0, local only
+
+A tiny self-improvement loop in plain code, run for 300 generations. It checks whether getting better at solving also means getting better at improving.
+
 ## What else we considered
 
 | Direction | If it worked | Closest work | Feasibility | Decision |
