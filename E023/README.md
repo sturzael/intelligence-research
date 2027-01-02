@@ -42,7 +42,7 @@ python3 E023/score.py E023/raw
 
 **This is a small replication.**
 - [GESMR, 2022](https://arxiv.org/abs/2204.04817) used the same rule as a yardstick: try every size of change for 100 generations and keep the one whose run ends best. It also found a much cheaper rule that matched it, which we have not tried.
-- With real AI agents the idea is known from the [Huxley-Gödel Machine, 2025](https://arxiv.org/abs/2510.21614). In December 2026 [ClinEvolve](https://arxiv.org/abs/2612.41292) and [Looped-RSI](https://arxiv.org/abs/2612.47265) both chose improvers by their offspring and reported better improvers.
-- **It may not carry over.** [Waiting for Gödel, 2026](https://arxiv.org/abs/2612.06167) favoured good editors in five models on three benchmarks. Solving improved every time. Editing did not reliably improve.
+- With real AI agents, [STOP](https://arxiv.org/abs/2310.02304) scored improvers by what they produce in 2023, one step ahead. The [Huxley-Gödel Machine](https://arxiv.org/abs/2510.21614) looked further ahead in 2025. In December 2026 [ClinEvolve](https://arxiv.org/abs/2612.41292) and [Looped-RSI](https://arxiv.org/abs/2612.47265) both chose improvers by their offspring and reported better improvers.
+- **Whether it works for real agents is disputed.** [Hyperagents](https://arxiv.org/abs/2603.19461) and [FreeEvolve](https://arxiv.org/abs/2610.09197) moved an evolved improver to a fresh agent and saw gains. [Waiting for Gödel](https://arxiv.org/abs/2612.06167) and a [matched-budget study](https://arxiv.org/abs/2612.04773) found no reliable gain from agents that rewrite how they improve.
 
 **What we left out:** keeping many lines alive, a one-step look ahead, and how the answer changes with how far ahead you look. [E025](https://github.com/sturzael/intelligence-research/blob/claude/e024-watching-improvers/E025/README.md) tests all three on real theorems.
