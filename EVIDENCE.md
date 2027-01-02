@@ -267,3 +267,10 @@ The held-out challenge used 1,486,050 future simulations. Testing only the
 last size would take 127,938. No new timing comparison was run. This
 weakens any speed inference from the old baseline. The proposed three-cycle
 has a verified move definition and horizon. No R06 training or scoring.
+
+## E025 budget check · 2 January 2027
+
+**Observation at a187081.** The [verification and replay](reviews/2027-01-02/)
+found that Search 1000 gets 13,920 fewer solver tests per line than Search 10.
+Look 300 gets 17,920 above the target. The first and third predictions have
+matched counts. This audit makes no claim about the outcome of any prediction.

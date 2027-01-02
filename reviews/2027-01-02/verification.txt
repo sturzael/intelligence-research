@@ -1,0 +1,28 @@
+'Watch.same_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Watch.scores_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Watch.verdicts_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Watch.leader_exact' depends on axioms: [propext, Quot.sound]
+'Watch.no_watch_is_enough' depends on axioms: [propext, Quot.sound]
+'Watch.certificate_enough' does not depend on any axioms
+'Watch.doubling_beats_counting' depends on axioms: [propext, Quot.sound]
+'Watch.goldbach' depends on axioms: [propext]
+'Watch.descendants_protect' depends on axioms: [propext]
+'Watch.blind_does_not_protect' depends on axioms: [propext, Quot.sound]
+'Luck.rare_luck_defeats_watching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Luck.exact_with_luck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.every_gate_is_fooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.no_perfect_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.count_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.by_heart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.timed_gate_is_perfect' depends on axioms: [propext]
+'Gate.quick_gates_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+1 memories, 2 score levels, 4 pairs | scores 1 (2N-1 = 1) | verdicts 1 (N(N-1)+1 = 1) | leader never slips 1 (N = 1)
+2 memories, 4 score levels, 784 pairs | scores 3 (2N-1 = 3) | verdicts 3 (N(N-1)+1 = 3) | leader never slips 2 (N = 2)
+3 memories, 4 score levels, 29,584 pairs | scores 5 (2N-1 = 5) | verdicts 7 (N(N-1)+1 = 7) | leader never slips 3 (N = 3)
+3 memories, 6 score levels, 367,236 pairs | scores 5 (2N-1 = 5) | verdicts 7 (N(N-1)+1 = 7) | leader never slips 3 (N = 3)
+4 memories, 4 score levels, 861,184 pairs | scores 7 (2N-1 = 7) | verdicts 13 (N(N-1)+1 = 13) | leader never slips 4 (N = 4)
+1 tries: sampled minus exact -0.00008, spread 0.0048, expected about 0.0048 or less
+4 tries: sampled minus exact +0.00017, spread 0.0053, expected about 0.0054 or less
+exact scores against a slow count: largest gap 1.8e-07
+stopping and restarting changes nothing: True; 1994 thousand generations a second
+practice never includes kin of the test: True | halves do not overlap: True
