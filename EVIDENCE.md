@@ -74,3 +74,11 @@ The original inline checks have no independent raw archive. The surviving report
 - **Three of seven predictions passed.** Doubt worked, but did not beat the plain instruction or an invitation to check. It also made agents retry a tool that really was broken, 58 points more often.
 - Neither remedy lowered belief for Haiku. One of three lies was rarely believed by anyone, so the result rests mostly on two.
 - The instruction was not tested against a real limit, so its cost is unknown.
+
+## Solving against improving (E022, E023) · 2 January 2027
+
+Plain-code loops in one toy world, no AI model, US$0. 128 lines each. [E022](E022/README.md) · [E023](E023/README.md)
+
+- **E022, observation.** Over 300 generations a loop's solver improved on unfamiliar problems (+0.35, 0.28 to 0.41). Its ability to grow a good solver from scratch fell (−0.29, −0.35 to −0.23). Random drift did equal damage, so selection on solving failed to protect that ability. We can't say it caused the loss.
+- **E023, supported in this toy world.** Choosing improvers by their descendants beat choosing them by their own solving on a matched budget (+0.19, 0.12 to 0.26). Gains slowed and stayed below the best hand-set value.
+- Pilots pointed the same way before each run. The mechanisms are old, and we claim no novelty.

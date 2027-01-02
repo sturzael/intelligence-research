@@ -72,11 +72,11 @@ This is step one of "If it works", brought forward: pass notes down a chain of f
 
 A tiny self-improvement loop in plain code, run for 300 generations. It checks whether getting better at solving also means getting better at improving. **Result:** [it does not](E022/README.md). Nothing in the loop protected its ability to improve.
 
-## Approved and running: E023
+## Completed: E023
 
 **[Judge an improver by its descendants](E023/protocol.md)** · approved 2 January 2027 · US$0, local only
 
-The repair suggested by E022, in the same small world.
+The repair suggested by E022, in the same small world. **Result:** [it worked, then slowed](E023/README.md).
 
 ## What else we considered
 
