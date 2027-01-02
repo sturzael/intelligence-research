@@ -1,0 +1,4 @@
+ir=1 (one:0 two:1min) (one:0 two:-) (one:- two:0most) global 0 1 0 | 1S 1S 0 | 1S 1S 1
+ir=1 (one:0 two:1min) (one:1 two:-) global 0 - | 0S 1
+ir=1 (one:0 two:1min) (one:0 two:-) global - - | 0S -S | 1 0S
+ir=2 (one:1 two:0most) (one:0 two:1min) (one:1 two:-) global 0 0 1 | 1 0S 1

@@ -1,0 +1,14 @@
+agree d=2 m=3 n=4, 1 orders of guards together:  paths to the decision: 3 with 1 round, 2 with 2 rounds,  paths to the input: 14 with 1 round, 19 with 2 rounds,  stems: 11 with 1 round, 11 with 2 rounds, 1 with 3 rounds,
+   same as the C++ program
+term d=2 m=5 n=4, 1 orders of guards together:  paths to the decision: 4 with 1 round, 1 with 2 rounds,  paths to the input: 14 with 1 round, 19 with 2 rounds,  stems: 11 with 1 round, 11 with 2 rounds, 1 with 3 rounds,
+   same as the C++ program
+cons d=2 m=3 n=2, 1 orders of guards together:  paths to the decision: 7 with 1 round, 5 with 2 rounds,  paths to the input: 14 with 1 round, 27 with 2 rounds,  stems: 11 with 1 round, 17 with 2 rounds, 1 with 3 rounds,
+   same as the C++ program
+cons d=3 m=4 n=5, 4 orders of guards together:  paths to the decision: 40 with 1 round, 32 with 2 rounds,  paths to the input: 76 with 1 round, 124 with 2 rounds, 18 with 3 rounds, 2 with 4 rounds,  stems: 52 with 1 round, 58 with 2 rounds, 15 with 3 rounds, 3 with 4 rounds,
+   same as the C++ program
+agree d=3 m=4 n=7, 4 orders of guards together:  paths to the decision: 16 with 1 round, 10 with 2 rounds,  paths to the input: 76 with 1 round, 124 with 2 rounds, 18 with 3 rounds, 2 with 4 rounds,  stems: 52 with 1 round, 58 with 2 rounds, 15 with 3 rounds, 3 with 4 rounds,
+   same as the C++ program
+cons d=4 m=5 n=9, 7 orders of guards together:  paths to the decision: 85 with 1 round, 64 with 2 rounds,  paths to the input: 166 with 1 round, 247 with 2 rounds, 21 with 3 rounds, 2 with 4 rounds,  stems: 113 with 1 round, 106 with 2 rounds, 21 with 3 rounds, 3 with 4 rounds,
+   same as the C++ program
+agree d=4 m=5 n=6, 7 orders of guards together:  paths to the decision: 32 with 1 round, 19 with 2 rounds,  paths to the input: 166 with 1 round, 247 with 2 rounds, 21 with 3 rounds, 2 with 4 rounds,  stems: 113 with 1 round, 106 with 2 rounds, 21 with 3 rounds, 3 with 4 rounds,
+   same as the C++ program

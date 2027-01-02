@@ -1,0 +1,78 @@
+agree d=2 m=3 n=7 ORDER 1 0any 1any 1min 1all: 182 phases, 43 different states, 7826 steps: complete, nothing found
+cons d=2 m=3 n=6 ORDER 1 0any 1any 1min 1all: 542 phases, 132 different states, 71544 steps: complete, nothing found
+cons d=2 m=3 n=7 ORDER 1 0any 1any 1min 1all: 539 phases, 128 different states, 68992 steps: complete, nothing found
+term d=2 m=5 n=6 ORDER 1 0any 1any 1min 1all: 78 phases, 73 different states, 5694 steps: complete, nothing found
+term d=2 m=5 n=7 ORDER 1 0any 1any 1min 1all: 76 phases, 41 different states, 3116 steps: complete, nothing found
+agree d=3 m=4 n=6 ORDER 1 0any 1any 1min 1all 2all: 371 phases, 89 different states, 33019 steps: complete, nothing found
+agree d=3 m=4 n=6 ORDER 2 0any 1any 1min 2min 2all: 343 phases, 94 different states, 32242 steps: complete, nothing found
+agree d=3 m=4 n=6 ORDER 3 0any 1any 2any 2min 2all: 182 phases, 58 different states, 10556 steps: complete, nothing found
+agree d=3 m=4 n=6 ORDER 4 0any 1any 2any 2most 2all: 139 phases, 24 different states, 3336 steps: complete, nothing found
+agree d=3 m=4 n=7 ORDER 1 0any 1any 1min 1all 2all: 395 phases, 74 different states, 29230 steps: complete, nothing found
+agree d=3 m=4 n=7 ORDER 2 0any 1any 1min 2min 2all: 367 phases, 88 different states, 32296 steps: complete, nothing found
+agree d=3 m=4 n=7 ORDER 3 0any 1any 2any 2min 2all: 200 phases, 58 different states, 11600 steps: complete, nothing found
+agree d=3 m=4 n=7 ORDER 4 0any 1any 2any 2most 2all: 148 phases, 19 different states, 2812 steps: complete, nothing found
+agree d=3 m=4 n=8 ORDER 1 0any 1any 1min 1all 2all: 395 phases, 74 different states, 29230 steps: complete, nothing found
+agree d=3 m=4 n=8 ORDER 2 0any 1any 1min 2min 2all: 367 phases, 91 different states, 33397 steps: complete, nothing found
+agree d=3 m=4 n=8 ORDER 3 0any 1any 2any 2min 2all: 200 phases, 58 different states, 11600 steps: complete, nothing found
+agree d=3 m=4 n=8 ORDER 4 0any 1any 2any 2most 2all: 155 phases, 25 different states, 3875 steps: complete, nothing found
+cons d=3 m=4 n=6 ORDER 1 0any 1any 1min 1all 2all: 1486 phases, 173 different states, 257078 steps: complete, nothing found
+cons d=3 m=4 n=6 ORDER 2 0any 1any 1min 2min 2all: 1022 phases, 273 different states, 279006 steps: complete, nothing found
+cons d=3 m=4 n=6 ORDER 3 0any 1any 2any 2min 2all: 568 phases, 159 different states, 90312 steps: complete, nothing found
+cons d=3 m=4 n=6 ORDER 4 0any 1any 2any 2most 2all: 430 phases, 38 different states, 16340 steps: complete, nothing found
+cons d=3 m=4 n=7 ORDER 1 0any 1any 1min 1all 2all: 1542 phases, 163 different states, 251346 steps: complete, nothing found
+cons d=3 m=4 n=7 ORDER 2 0any 1any 1min 2min 2all: 1057 phases, 266 different states, 281162 steps: complete, nothing found
+cons d=3 m=4 n=7 ORDER 3 0any 1any 2any 2min 2all: 596 phases, 159 different states, 94764 steps: complete, nothing found
+cons d=3 m=4 n=7 ORDER 4 0any 1any 2any 2most 2all: 449 phases, 34 different states, 15266 steps: complete, nothing found
+cons d=3 m=4 n=8 ORDER 1 0any 1any 1min 1all 2all: 1542 phases, 163 different states, 251346 steps: complete, nothing found
+cons d=3 m=4 n=8 ORDER 2 0any 1any 1min 2min 2all: 1057 phases, 272 different states, 287504 steps: complete, nothing found
+cons d=3 m=4 n=8 ORDER 3 0any 1any 2any 2min 2all: 596 phases, 159 different states, 94764 steps: complete, nothing found
+cons d=3 m=4 n=8 ORDER 4 0any 1any 2any 2most 2all: 452 phases, 37 different states, 16724 steps: complete, nothing found
+term d=3 m=7 n=4 ORDER 1 0any 1any 1min 1all 2all: 219 phases, 183 different states, 40077 steps: complete, nothing found
+term d=3 m=7 n=4 ORDER 2 0any 1any 1min 2min 2all: 165 phases, 280 different states, 46200 steps: complete, nothing found
+term d=3 m=7 n=4 ORDER 3 0any 1any 2any 2min 2all: 101 phases, 216 different states, 21816 steps: complete, nothing found
+term d=3 m=7 n=4 ORDER 4 0any 1any 2any 2most 2all: 75 phases, 9 different states, 675 steps: complete, nothing found
+term d=3 m=7 n=5 ORDER 1 0any 1any 1min 1all 2all: 219 phases, 211 different states, 46209 steps: complete, nothing found
+term d=3 m=7 n=5 ORDER 2 0any 1any 1min 2min 2all: 165 phases, 404 different states, 66660 steps: complete, nothing found
+term d=3 m=7 n=5 ORDER 3 0any 1any 2any 2min 2all: 101 phases, 290 different states, 29290 steps: complete, nothing found
+term d=3 m=7 n=5 ORDER 4 0any 1any 2any 2most 2all: 77 phases, 14 different states, 1078 steps: complete, nothing found
+term d=3 m=7 n=6 ORDER 1 0any 1any 1min 1all 2all: 225 phases, 355 different states, 79875 steps: complete, nothing found
+term d=3 m=7 n=6 ORDER 2 0any 1any 1min 2min 2all: 170 phases, 522 different states, 88740 steps: complete, nothing found
+term d=3 m=7 n=6 ORDER 3 0any 1any 2any 2min 2all: 103 phases, 368 different states, 37904 steps: complete, nothing found
+term d=3 m=7 n=6 ORDER 4 0any 1any 2any 2most 2all: 77 phases, 12 different states, 924 steps: complete, nothing found
+term d=3 m=7 n=8 ORDER 1 0any 1any 1min 1all 2all: 175 phases, 65 different states, 11375 steps: complete, nothing found
+term d=3 m=7 n=8 ORDER 2 0any 1any 1min 2min 2all: 147 phases, 149 different states, 21903 steps: complete, nothing found
+term d=3 m=7 n=8 ORDER 3 0any 1any 2any 2min 2all: 88 phases, 107 different states, 9416 steps: complete, nothing found
+term d=3 m=7 n=8 ORDER 4 0any 1any 2any 2most 2all: 65 phases, 7 different states, 455 steps: complete, nothing found
+term d=3 m=6 n=7 ORDER 1 0any 1any 1min 1all 2all: 225 phases, 28 different states, 493 steps: BROKEN
+term d=3 m=6 n=7 ORDER 2 0any 1any 1min 2min 2all: 170 phases, 31 different states, 380 steps: BROKEN
+term d=3 m=6 n=7 ORDER 3 0any 1any 2any 2min 2all: 103 phases, 31 different states, 338 steps: BROKEN
+term d=3 m=6 n=7 ORDER 4 0any 1any 2any 2most 2all: 77 phases, 12 different states, 924 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 1 0any 1any 1min 1all 2all 3all: 434 phases, 100 different states, 43400 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 2 0any 1any 1min 2min 2all 3all: 435 phases, 131 different states, 56985 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 3 0any 1any 2any 2min 2all 3all: 261 phases, 85 different states, 22185 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 4 0any 1any 2any 2most 2all 3all: 211 phases, 103 different states, 21733 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 5 0any 1any 1min 2min 3min 3all: 527 phases, 138 different states, 72726 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 6 0any 1any 2any 2min 3min 3all: 370 phases, 106 different states, 39220 steps: complete, nothing found
+agree d=4 m=5 n=6 ORDER 7 0any 1any 2any 3any 3min 3all: 194 phases, 71 different states, 13774 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 1 0any 1any 1min 1all 2all 3all: 437 phases, 100 different states, 43700 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 2 0any 1any 1min 2min 2all 3all: 434 phases, 125 different states, 54250 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 3 0any 1any 2any 2min 2all 3all: 254 phases, 79 different states, 20066 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 4 0any 1any 2any 2most 2all 3all: 216 phases, 34 different states, 7344 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 5 0any 1any 1min 2min 3min 3all: 527 phases, 142 different states, 74834 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 6 0any 1any 2any 2min 3min 3all: 364 phases, 109 different states, 39676 steps: complete, nothing found
+agree d=4 m=5 n=7 ORDER 7 0any 1any 2any 3any 3min 3all: 194 phases, 71 different states, 13774 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 1 0any 1any 1min 1all 2all 3all: 507 phases, 100 different states, 50700 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 2 0any 1any 1min 2min 2all 3all: 483 phases, 122 different states, 58926 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 3 0any 1any 2any 2min 2all 3all: 272 phases, 79 different states, 21488 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 4 0any 1any 2any 2most 2all 3all: 226 phases, 25 different states, 5650 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 5 0any 1any 1min 2min 3min 3all: 588 phases, 135 different states, 79380 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 6 0any 1any 2any 2min 3min 3all: 393 phases, 106 different states, 41658 steps: complete, nothing found
+agree d=4 m=5 n=9 ORDER 7 0any 1any 2any 3any 3min 3all: 218 phases, 71 different states, 15478 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 1 0any 1any 1min 1all 2all 3all: 1734 phases, 202 different states, 350268 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 2 0any 1any 1min 2min 2all 3all: 1248 phases, 335 different states, 418080 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 3 0any 1any 2any 2min 2all 3all: 758 phases, 204 different states, 154632 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 4 0any 1any 2any 2most 2all 3all: 628 phases, 97 different states, 60916 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 5 0any 1any 1min 2min 3min 3all: 1580 phases, 419 different states, 662020 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 6 0any 1any 2any 2min 3min 3all: 1085 phases, 303 different states, 328755 steps: complete, nothing found
+cons d=4 m=5 n=6 ORDER 7 0any 1any 2any 3any 3min 3all: 607 phases, 186 different states, 112902 steps: complete, nothing found
+cons d=4 m=5 n=9 ORDER 1 0any 1any 1min 1all 2all 3all: 1899 phases, 205 different states, 389295 steps: complete, nothing found

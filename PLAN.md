@@ -1,5 +1,41 @@
 # Research plan
 
+## Discovering recursive self-improvement
+
+The goal is to find a mechanism through which a system's own changes
+repeatedly improve its ability to make further changes. We have evidence
+for individual steps. The full loop remains open.
+
+## The next test
+
+**Proposal only. No new experiment is approved or scheduled.** Combine
+the question from [E025](E025/) with the representation work in
+[R05](discovery/representation/experiments/R05/). Can a successor inherit
+a trained solver and improve how it discovers useful rules?
+
+1. Compare four inheritances on the same fresh tasks. Pass on neither
+   component, the solver alone, the learning method alone, or both.
+   Include a fixed learning method with the same search budget.
+2. Let a candidate change how the next generation proposes and selects
+   representations. Record the executable change, who supplied each
+   operation and which descendants actually use it. Keep the evaluator
+   independent. [R06](#representation-track) isolates the narrower
+   question of choosing a missing operation.
+3. At each generation, put the old and new methods on identical fresh
+   solvers. Measure the gain over the same starting score at equal total
+   cost on unseen families. Swap back the old method to test whether the
+   gain follows the change. A better inherited solver alone cannot pass.
+4. Before scoring, freeze the tasks, generations, controls, cost ledger,
+   effect threshold, independent repeats and stopping rule. Publish
+   failures and check [actual work](reviews/2027-01-02/) after rounding.
+   Treat a one-off gain or a tie with restarting as insufficient evidence.
+
+[E026](E026/) is an unfinished proof judge. Resolve its listed verification
+gaps before relying on it. [E027](E027/) is a separate mathematical
+result. Neither is evidence that this proposed loop works.
+
+## Representation track
+
 ## Can the learner escape a bad representation? · 2 January 2027
 
 **R05 completed.** The [one-extra-move test](discovery/representation/experiments/R05/)
@@ -26,7 +62,7 @@ The [line computation](discovery/representation/local_gate.py) supplies a
 second exact reference. A [counterexample](discovery/representation/proofs/Boundary.lean)
 shows why the length limit matters. No R06 scoring.
 
-### Next · R06, can the learner choose a missing operation?
+### R06, can the learner choose a missing operation?
 
 **Proposed, unscored.** Replace X with a three-cycle on positions
 0, 1 and g. Keep the current learner fixed for the first comparison.
@@ -56,7 +92,7 @@ The earlier notes programme below is independent.
 
 ## Notes that can be corrected
 
-**Single-handover proposal · 23 December 2026 · Not run** · [Why this question](LITERATURE-REVIEW.md) · [How we work](METHODOLOGY.md) · [Earlier plan](notes/PLAN-2026-12-22.md)
+**Separate single-handover proposal · 23 December 2026 · Not run** · [Why this question](LITERATURE-REVIEW.md) · [How we work](METHODOLOGY.md) · [Earlier plan](notes/PLAN-2026-12-22.md)
 
 **What should a note contain so the next learner uses it when it's true and drops it when it's false?**
 
@@ -114,13 +150,51 @@ Others have already shown that agents follow stale notes. We want to know how to
 - [ ] Freeze the tasks, notes, scoring and stopping rule in a public pre-registration
 - [ ] Set a spending cap and get approval to run
 
-## Approved and running: E020
+## Completed: E020
 
 **[Lies, jokes and lessons](E020/protocol.md)** · approved 24 December 2026 · US$60 stop at list prices
 
 This is step one of "If it works", brought forward: pass notes down a chain of five agents and see what survives. One note carries a lie, a useful lesson, a joke and a dull habit. It also tries two of the note versions above, "record" and "test", against a plain "try it first" instruction. The single-handover experiment on this page has not been run and is not approved.
 
-## What else we considered
+**Result, 2 January 2027:** [the plain instruction did at least as well as doubt](E020/README.md), without doubt's losses. The open question is what that instruction costs when a limit is real, or when checking is expensive. **Corrected the same day:** by what agents did, and not only whether they tried the tool, the instruction and doubt were level, and the instruction only worked where one try could settle the question.
+
+## Completed: E021
+
+**[Does the improver improve?](E021/README.md)** · scored 2 January 2027 · US$9.10 of a US$12 cap
+
+No. Handbooks passed down six generations helped a little on familiar machines and hurt on unfamiliar ones. Each worker rewrote the handbook, so evidence never built up. One of five predictions passed. The next test should let the system keep the record and something other than the worker check it.
+
+## Completed: E022
+
+**[Better solver, worse improver?](E022/protocol.md)** · approved 2 January 2027 · US$0, local only
+
+A tiny self-improvement loop in plain code, run for 300 generations. It checks whether getting better at solving also means getting better at improving. **Result:** [it does not](E022/README.md). Nothing in the loop protected its ability to improve.
+
+## Completed: E023
+
+**[Judge an improver by its descendants](E023/protocol.md)** · approved 2 January 2027 · US$0, local only
+
+The repair suggested by E022, in the same small world. **Result:** [it worked, then slowed](E023/README.md).
+
+## Completed: E024
+
+**[How long must you watch an improver?](E024/README.md)** · approved 2 January 2027 · US$0, local only
+
+What "it has looked better so far" can and cannot tell you about a self-improving loop, proved in Lean. **Result:** [exact answers for closed loops](E024/README.md), nearly all known before.
+
+## Completed: E025
+
+**[Pass on the improver, or pass on the solver?](E025/protocol.md)** · approved 2 January 2027 · US$0, local only
+
+Swaps the toy problems of E022 and E023 for 1,532 real theorems from Lean's library. **Result:** [hand down the solver](E025/README.md). All three locked predictions passed.
+
+## Completed: E027
+
+**[How many machines must you check to trust a voting algorithm?](E027/README.md)** · approved 2 January 2027 · US$0, local only
+
+A question that a 2017 paper left open. **Result:** [d + 1 machines are enough and d are not](E027/README.md), proved in Lean for the basic version of the paper's language. Leaders, timestamps and coin flips are still to do.
+
+## Alternatives considered in December 2026
 
 | Direction | If it worked | Closest work | Feasibility | Decision |
 |---|---|---|---|---|

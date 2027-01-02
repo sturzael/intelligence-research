@@ -1,0 +1,56 @@
+agree d=2 m=3 n=0: exit 0 (0 = nothing found), 1 orders complete, phases 165, states 43, 1s
+agree d=2 m=3 n=1: exit 0 (0 = nothing found), 1 orders complete, phases 142, states 43, 1s
+agree d=2 m=3 n=2: exit 0 (0 = nothing found), 1 orders complete, phases 171, states 109, 0s
+agree d=2 m=3 n=4: exit 0 (0 = nothing found), 1 orders complete, phases 165, states 46, 0s
+agree d=2 m=3 n=5: exit 0 (0 = nothing found), 1 orders complete, phases 182, states 43, 0s
+agree d=2 m=3 n=6: exit 0 (0 = nothing found), 1 orders complete, phases 189, states 45, 0s
+agree d=2 m=3 n=7: exit 0 (0 = nothing found), 1 orders complete, phases 182, states 43, 0s
+agree d=2 m=3 n=8: exit 0 (0 = nothing found), 1 orders complete, phases 189, states 45, 0s
+agree d=2 m=3 n=9: exit 0 (0 = nothing found), 1 orders complete, phases 182, states 43, 0s
+agree d=2 m=3 n=10: exit 0 (0 = nothing found), 1 orders complete, phases 189, states 45, 1s
+agree d=2 m=3 n=11: exit 0 (0 = nothing found), 1 orders complete, phases 182, states 43, 0s
+cons d=2 m=3 n=0: exit 0 (0 = nothing found), 1 orders complete, phases 559, states 126, 1s
+cons d=2 m=3 n=1: exit 0 (0 = nothing found), 1 orders complete, phases 469, states 47, 1s
+cons d=2 m=3 n=2: exit 0 (0 = nothing found), 1 orders complete, phases 540, states 192, 0s
+cons d=2 m=3 n=4: exit 0 (0 = nothing found), 1 orders complete, phases 515, states 128, 0s
+cons d=2 m=3 n=5: exit 0 (0 = nothing found), 1 orders complete, phases 539, states 128, 0s
+cons d=2 m=3 n=6: exit 0 (0 = nothing found), 1 orders complete, phases 542, states 132, 0s
+cons d=2 m=3 n=7: exit 0 (0 = nothing found), 1 orders complete, phases 539, states 128, 0s
+cons d=2 m=3 n=8: exit 0 (0 = nothing found), 1 orders complete, phases 542, states 132, 1s
+cons d=2 m=3 n=9: exit 0 (0 = nothing found), 1 orders complete, phases 539, states 128, 0s
+cons d=2 m=3 n=10: exit 0 (0 = nothing found), 1 orders complete, phases 542, states 132, 0s
+cons d=2 m=3 n=11: exit 0 (0 = nothing found), 1 orders complete, phases 539, states 128, 1s
+agree d=3 m=4 n=0: exit 0 (0 = nothing found), 4 orders complete, phases 1032, states 249, 11s
+agree d=3 m=4 n=1: exit 0 (0 = nothing found), 4 orders complete, phases 930, states 239, 0s
+agree d=3 m=4 n=2: exit 0 (0 = nothing found), 4 orders complete, phases 1227, states 654, 1s
+agree d=3 m=4 n=3: exit 0 (0 = nothing found), 4 orders complete, phases 1826, states 899, 0s
+agree d=3 m=4 n=5: exit 0 (0 = nothing found), 4 orders complete, phases 968, states 249, 1s
+agree d=3 m=4 n=6: exit 0 (0 = nothing found), 4 orders complete, phases 1035, states 265, 0s
+agree d=3 m=4 n=7: exit 0 (0 = nothing found), 4 orders complete, phases 1110, states 239, 1s
+agree d=3 m=4 n=8: exit 0 (0 = nothing found), 4 orders complete, phases 1117, states 248, 1s
+agree d=3 m=4 n=9: exit 0 (0 = nothing found), 4 orders complete, phases 1132, states 261, 1s
+agree d=3 m=4 n=10: exit 0 (0 = nothing found), 4 orders complete, phases 1110, states 239, 1s
+agree d=3 m=4 n=11: exit 0 (0 = nothing found), 4 orders complete, phases 1117, states 248, 2s
+cons d=3 m=4 n=0: exit 0 (0 = nothing found), 4 orders complete, phases 3798, states 617, 13s
+cons d=3 m=4 n=1: exit 0 (0 = nothing found), 4 orders complete, phases 3211, states 268, 0s
+cons d=3 m=4 n=2: exit 0 (0 = nothing found), 4 orders complete, phases 3898, states 1114, 1s
+cons d=3 m=4 n=3: exit 0 (0 = nothing found), 4 orders complete, phases 4772, states 1393, 1s
+cons d=3 m=4 n=5: exit 0 (0 = nothing found), 4 orders complete, phases 3327, states 607, 1s
+cons d=3 m=4 n=6: exit 0 (0 = nothing found), 4 orders complete, phases 3506, states 643, 2s
+cons d=3 m=4 n=7: exit 0 (0 = nothing found), 4 orders complete, phases 3644, states 622, 2s
+cons d=3 m=4 n=8: exit 0 (0 = nothing found), 4 orders complete, phases 3647, states 631, 2s
+cons d=3 m=4 n=9: exit 0 (0 = nothing found), 4 orders complete, phases 3671, states 651, 2s
+cons d=3 m=4 n=10: exit 0 (0 = nothing found), 4 orders complete, phases 3644, states 622, 3s
+cons d=3 m=4 n=11: exit 0 (0 = nothing found), 4 orders complete, phases 3647, states 631, 6s
+term d=2 m=5 n=0: exit 0, 1 orders complete, phases 82, 3s
+term d=2 m=5 n=1: exit 0, 1 orders complete, phases 76, 0s
+term d=2 m=5 n=2: exit 0, 1 orders complete, phases 92, 1s
+term d=2 m=5 n=3: exit 0, 1 orders complete, phases 87, 0s
+term d=2 m=5 n=4: exit 0, 1 orders complete, phases 89, 0s
+term d=3 m=7 n=0: exit 0, 4 orders complete, phases 517, 12s
+term d=3 m=7 n=1: exit 0, 4 orders complete, phases 473, 1s
+term d=3 m=7 n=2: exit 0, 4 orders complete, phases 695, 1s
+term d=3 m=7 n=3: exit 0, 4 orders complete, phases 799, 0s
+term d=3 m=7 n=4: exit 0, 4 orders complete, phases 560, 1s
+term d=3 m=7 n=5: exit 0, 4 orders complete, phases 562, 0s
+term d=3 m=7 n=6: exit 0, 4 orders complete, phases 575, 2s

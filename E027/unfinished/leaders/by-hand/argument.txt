@@ -1,0 +1,168 @@
+WHY d+1 MACHINES ARE ENOUGH, ALSO WITH LEADERS, TIMESTAMPS AND RANDOMNESS
+
+Status: a proof by hand, for every d. Nobody else has read it and it is not in Lean. What programs have confirmed is listed in section 7.
+Words and rules (R1 to R8) as in semantics.txt. N = d+1. "Small" = the system with N machines, "large" = the system with n machines. -v is the other value than v.
+
+THE IDEA. Trouble can only come from a field that holds 0s, 1s and blanks at once, because three groups may not fit into d+1 machines. The small system then uses
+no blanks and only the two values. Hearing everybody now lets each machine take either value (guard any) or block the vote (guard all=). So either it can still stop
+every decision that the large system can stop, or it can decide v while the inputs turn to the other value, and the next decision is then a disagreement.
+
+0. CLAIM
+Let n >= d. (If no conv round is directly followed by a round with a positive share, any n >= 1. This covers every algorithm without leaders, and Paxos.)
+Take any finite list of phases with their promises.
+  (1) If two machines can decide differently with n machines, two can with N.
+  (2) If a machine can be undecided at the end with n machines, then with N a machine can be undecided at the end, or two can decide differently.
+  (3) If n machines that start with equal inputs v can decide -v, so can N. (Only randomness makes this possible at all.)
+Finite lists are enough (semantics.txt, 1). So "correct with d+1" gives "correct with n", whatever the communication predicate is.
+
+Counting. For a of the n machines let slot(a) = ceil(d*a/n).
+  C1  a machines pass share k in the large system iff slot(a) >= k+1, and in the small one iff a >= k+1 (k <= d-1). The same for promises "hear c".
+  C2  slot(a+b) <= slot(a) + slot(b), and slot(n) = d.
+  C3  slot(a) + slot(n-a) <= d+1 = N: TWO groups always fit. Three groups may need d+2. That is the whole difficulty.
+  C4  if n >= d then slot(1) = 1.
+
+1. FROM MANY PHASES TO ONE
+Small inputs e' REPRESENT large inputs e if at least slot(e_w) small machines have input w, for w = 0, 1. With timestamps e_w means m_w, the size of the
+largest group whose latest value is w. By C3 every e is represented by some e'. MOSTLY w: at least d small machines have input w (timestamps: m'_w >= d).
+A phase has two LINES of rounds, inp to dec and inp to inp, with a common stem. A line is DEAD if it is missing, or if a conv round on it is directly
+followed by an all-to-all or conv round with positive share (one machine has a value then, and one machine is too few: C4). A dead line delivers nothing.
+  L0  From inputs mostly w a live line can deliver w to everybody. First round: hear exactly d machines with w, or have a leader with w. d machines pass
+      every share and every promise. After that there is no other value, and everybody can hear everybody.
+RESET: a phase with a toss promise in which the input line is there but dead. Afterwards all inputs, small and large, are the same bit Lt(nobody, nobody).
+
+One-phase lemmas. Small c' represents large c, and the large system goes through one phase from c to e.
+  IN    Small can reach some e' that represents e.
+  DEC   If v is decided in the large phase: small can decide v and represent e, or decide v and end mostly -v. If both values are decided, small can decide both.
+  STAY  If a large machine does not decide in the phase: small can keep a given machine q* undecided and represent e; or for some v it can decide v and
+        end mostly -v; or it can decide both values.
+  Q     If a large machine does not decide in the phase, small can keep q* undecided (whatever happens to the inputs).
+
+(3). IN keeps the inputs represented up to the phase in which the large system decides -v, and DEC gives -v there.
+(1). Follow the large run. IN keeps the inputs represented up to the first decision, v in phase s.
+  Both values in phase s: DEC. Otherwise -v is decided in a later phase t. If DEC at s leaves the inputs represented, use IN up to t and DEC at t.
+  If it leaves them mostly -v, take the first phase after s whose decision line is live or which is a reset (t itself is live). Before it the inputs can stay
+  mostly -v: a live input line can give -v to all, a dead one changes nothing, failed random updates take -v. If its decision line is live, -v can be
+  decided (L0). If not, the reset makes the inputs represented again: go on with IN up to t, then DEC.
+(2). Follow the large run with STAY as long as the inputs stay represented. If small can decide both values in some phase, we are done. Suppose that in phase s it
+  can only decide v and end mostly -v.
+  Take the first later phase whose decision line is live or which is a reset. Live: -v can be decided, disagreement. Reset and not live: use Q in phase s;
+  nothing can be decided until the reset; after it the inputs are represented again, go on. No such phase: use Q in phase s, and nothing is decided later.
+
+2. READING ONE FIELD
+A field is FULL if it has no blanks (inputs always are).
+COPY. Let x be full and x' full with x'_w >= slot(x_w). Whatever one large machine can get in a round from x, in one field or as a pair of results in two
+  fields, one small machine can get from x'. In a "same" round there is a common small heard set that offers at least the same choices, with one exception
+  (X): one round has the guards "any 0" and "any 1 or min 1", and the large heard set has both values but does not pass share 1.
+  Why. One value heard, a times: hear it slot(a) times. Both values heard, a0 and a1 times, and the stronger guard passes in number: hear slot(a0) and slot(a1)
+  of them; for smor, if the slots are equal but a1 > a0, leave out one 0 (enough remain, since the share of smor is even). If only the weaker guard, share j,
+  passes in number, or none, there is no positive promise (L3): hear j+1 machines including the wanted value, or nobody. In (X) this would be one machine, and two are needed.
+  maxts: hear slot(a) machines of a group with the same latest value.
+Fields with blanks are read only by any and all= (R3, R8). Two kinds of small copy are used:
+  EXACT  x has at most one value w besides blanks, x' too, x'_w >= slot(x_w), x'_blank >= slot(x_blank), and x' has nothing that x lacks.
+         Then every result, pair and promise is copied by scaling each heard set down. Both groups fit by C3. After a conv round this needs C4.
+  RICH   x' has no blanks, has both values, and x'_w >= slot(x_w). (x may have blanks.)
+         any: hear everybody and take either value; this meets every promise, also "same". all=: hear everybody and get a blank, or hear only the w's and
+         get w, which works if it worked for a large machine. cast: the leader can be taken with either value.
+
+3. ONE LINE
+Follow a large run along one line. Let y be its last result. Each of these can be reached in the small system:
+  (blank) a blank in y' if y has one;   (value) every value of y occurs in y';   (inputs) for an input line: new inputs that represent e.
+The same holds for the rest of a line, from an EXACT copy or a copy of a full field on; for (value), and for (inputs) if the large run writes something, also from any RICH copy on.
+Proof. Copy while the large field is full or has one value: RICH if it has both values, else EXACT. At the first field with 0, 1 and blank (call it MIXED) each
+  small machine can take any of the three, by COPY. For (blank), and for (inputs) if the large run writes nothing: all take blank, and all stays blank.
+  Otherwise make it RICH and go on. After any, the next small field can be any pattern without blanks: make it RICH, or w everywhere if the large one is.
+  After all=, every large result is available: RICH or EXACT as needed. After cast and conv, give the leader its large value: EXACT from there on.
+  The writing itself is section 4.
+This proves IN, Q and the second half of DEC, and everything for phases in which one line is dead. From now on both lines are live.
+
+4. WRITING THE INPUTS
+In the large run u_0 machines write 0, u_1 write 1, the others fail.
+  W1  If every small machine is free to write 0 or 1, any e' can be made, so one that represents e. This is so after RICH and any, and if both values are written.
+  W2  If only b is written, let slot(u_b) small machines write b (all of them if u_b = n). They can be chosen so that e' represents e:
+      plain: with r' writers that had -b before, we need slot(e_b) - c'_b <= r' <= c'_-b - slot(e_-b) and slot(u_b) - c'_b <= r' <= slot(u_b) and 0 <= r'.
+        Every lower bound is at most every upper bound, by C2, C3, e_-b <= c_-b and u_b + e_-b <= n.
+      random: the failed machines take the bits that are missing. Lucky toss: slot(u_b) writers pass the same shares as u_b, so Lt gives the same bit.
+      timestamps: new m_b = n, and new m_-b <= min(old m_-b, n - u_b). Take slot(new m_-b) machines of a small group with latest value -b and let machines
+        outside it write. There is room by C3.
+  W3  If both are written and some fail, then for either b one can have exactly slot(u_b) writers of b, while the others write -b or fail as needed for e'.
+      With a toss let slot(u_0) write 0, slot(u_1) write 1 and the rest fail: same bit as in the large system (if nobody is left over, no toss is needed).
+  W4  If a machine fails in the large run, q* can be one that fails. Plain: let only max(0, slot(e_b) - c'_b) machines write, all with -b before; that leaves a -b over.
+      Timestamps: always keep, for each w, a small group T_w with latest value w and at least slot(m_w) machines such that q* is in T_w or T_w has fewer than d machines.
+
+5. THE ROUND WHERE THE TWO PATHS SEPARATE
+x is the field sent there, in one round for both, or in two rounds. y = result on the way to inp, z = result on the way to dec, pairs are written (y, z), * = blank.
+"Written" = the large run writes some input in this phase. If a field of the stem is mixed and nothing is written, STAY holds: make everything blank there.
+So x' is EXACT, or a copy of a full x, or FREE: x has blanks, and after a mixed field x' can be given any content without blanks that we like.
+If z is the decision itself and has both values, small simply decides both; so in STAY we leave this case out.
+A path is STOPPABLE if it has an all= guard that is not preceded by a leader round, otherwise OPEN.
+  P1  An open path can deliver v to everybody if it starts from a field with at least one v and at least d values. Every live path can if it starts from d times v,
+      or right after a conv round whose leader took v (the next round is a cast or has share 0).
+  P2  A stoppable path can be made to deliver nothing if it starts from a field with both values. Any path of at least one round can, if it starts from a
+      field in which at most one machine has a value (hear only the d blanks).
+  P3  If y' is RICH and nothing is written, small can make the new inputs represent e, or make all of them -v. Stoppable: P2. Open without a leader round:
+      everybody writes what we like, its old input or the bit of the toss (timestamps: one writes 0, the others 1, then m' = (N, d), which represents everything).
+      Open with a leader round: the leader brings -v.
+  P4  If v arrives in the large system from z, it can arrive in the small one from every z' with z'_v >= slot(z_v) and at least slot(number of values in z) values.
+      (any: hear everybody and take v. all=: hear only the v's. Leader round: a leader with v. From then on everybody has v.)
+  OUT(v) means: v is decided and the inputs end mostly -v. This is allowed in STAY and in DEC (there for the v that the large run decides).
+5a. x' EXACT. Two rounds: independent copies. One round: the weaker guard passes whenever the stronger one does, so {y = w} and {z = w} are nested. Give them slot sizes, nested.
+5b. Two rounds. x full: two independent copies. x' FREE:
+    STAY  decision path stoppable: x' RICH, stop it, section 3 for the inputs. Open: x' = d times -v, once v: OUT(v).
+    DEC   x' RICH. v arrives by P4, the inputs follow by section 3 if something is written and by P3 if not.
+5c. Only the leader's pair counts: conv or cast round, or both paths go on with a cast round (also in 5b). If the small leader can get the same pair, both fields are
+    EXACT from there on. It can if x is full (COPY). If x' is FREE it can too, except: (any, any) where one result is blank for lack of values: take (-v, v), OUT(v);
+    and STAY with (any, all=): take (w, *), then z' is blank everywhere.
+5d. One round, all-to-all, "same". Both results come from one heard set and can be chosen independently, and no field is mixed.
+    x full: COPY. In case (X): if any 0 fills y, z is blank everywhere, so we are in STAY: all hear all, y' = 1 and z' = 0 everywhere, OUT(0). If any 0 fills z:
+    STAY: z' = 1 and y' = 0 everywhere, OUT(1); DEC: all hear one machine with v, and y' is blank everywhere as y is.
+    x' FREE, guards (for y, for z):  (any, any): all hear all; STAY: OUT(v); DEC: z' = v everywhere and y' RICH if something is written, else OUT(v).
+    (any, all=): STAY: all hear all, z' blank, y' RICH. DEC: large heard only v's, everybody has (v, v); copy that.
+    (all=, any): if y has a value w, everybody has (w, w); copy that. If y is blank everywhere (only DEC): all hear all and take (*, v).   (all=, all=): copy.
+5e. One round, all-to-all, not "same", x' FREE. Every machine has its own heard set.
+    (any, any)   STAY: everybody takes (-v, v): OUT(v). DEC: z' = v everywhere and y' RICH if something is written, else everybody takes (-v, v): OUT(v).
+    (any, all=)  STAY: all hear all: z' blank, y' RICH. DEC: z = v only where y = v. Take y' RICH (v everywhere if y is), z' = v where y' = v, elsewhere -v if that
+                 occurs in z, else blank. P4, and section 3 or P3 for the inputs.
+    (all=, any)  STAY: y has a value w. Decision path open: x' = d times w, once -w; d machines take (w, w), one takes (*, -w): OUT(-w). Stoppable: y' EXACT or RICH,
+                 blanks of y' take z' = -w, so z' has both values: P2. (If y = w everywhere, copy.)
+                 DEC: nothing written: everybody takes (*, v). Otherwise y' EXACT or RICH with exactly slot(y_-v) times -v, and z' = v wherever y' is not -v: P4.
+    (all=, all=) same share: y = z, this is 5a or 5b for the field y. Different shares: then there is no promise, every large pair is available, and 5f applies.
+5f. One round, all-to-all, not "same", x full. Every pair that occurs in the large system is available to every small machine. If the guard of y is the weaker one:
+    y = * only with z = *, and if z = v occurs, (v, v) is available. If the guard of z is the weaker one: the same with y and z exchanged.
+  STAY
+    y and z have at most one value each: nested, as in 5a.
+    z has at most one value b, y has both. If (-b, b) occurs, all take it: OUT(b). If y is mixed and nothing is written, (*, *) occurs: all take it. Otherwise z = b
+       occurs only with y = b: slot(z_b) machines take (b, b), slot(y_b) - slot(z_b) take (b, *), the others (-b, *). y' is RICH, z' EXACT.
+    z has both values, y at most one, w. If y is blank everywhere: all take (*, *) if it occurs; if not, z is full, copy it. If (w, *) occurs: z' blank everywhere, y' EXACT.
+       Otherwise w comes only with values. Path of z open: d machines take (w, some value), one takes a pair with z = -w: OUT(-w).
+       Stoppable: y' EXACT, and the pairs can be chosen so that z' has both values or only one value in all: P2.
+    Both have both values. If y is mixed and nothing is written: all take (*, *) if it occurs. If not, z is full and blanks of y come with values. Open: as below.
+       Stoppable: y' blank everywhere if (*, 0) and (*, 1) occur; if only (*, b) does, one machine takes a pair with z = -b and d take (*, b). P2 on both sides.
+       Otherwise y' will be RICH. If (0, *) and (1, *) both occur: z' blank everywhere. If not, some w comes only with values. Open: d machines take (w, some value),
+       one takes a pair with z = -w: OUT(-w). Stoppable: choose the pairs so that z' has both values or only one value in all: P2. This fails only if a value -b of z
+       occurs just with y = *. Then the guard of z is the weaker one, (-b, b) occurs, and all take it: OUT(b).
+  DEC
+    y has at most one value: y' EXACT. Each machine takes z' = v if its y' comes with v, else -v if it comes with that, else blank. P4 holds.
+    y has both. If (-v, v) occurs, all take it: OUT(v). Otherwise slot(y_-v) machines take (-v, -v), or (-v, *) if that does not occur; the others take (v, v).
+       P4 holds, since z = v only where y is not -v, and if (-v, -v) does not occur the same is true for all values of z. y' is RICH: section 3 if something is
+       written, P3 if not.
+  If y is the new input itself, W2 and W3 say which machines write, and those that should fail take a pair (*, .) that occurs, in DEC (*, v). If (*, v) does not occur
+  there, nobody needs to fail (W1): then z = v comes only with y = v, and P4 holds with e' for y'.
+
+6. WHERE THE EXTENSIONS COME IN
+  Leaders: L0, 5c and P1, P3. A leader round makes things easier: after it only one value is left. The price is C4, so n >= d.
+  Timestamps: only the two numbers m_0, m_1 count, and they behave like the two groups of the core language (COPY for maxts, W2, W4, P3).
+  Randomness: a failed update is free, which only helps; a lucky toss depends on slots only, so slot-exact copies toss the same bit; the one new thing is the reset.
+
+7. WHAT IS CHECKED BY PROGRAM, AND WHAT IS NOT TRUE
+  a. The one-phase lemmas IN, DEC, STAY, Q, and L0 with the resets in the form section 1 uses them (letter K in the outputs), for EVERY phase of the language, with any
+     number of rounds, all chains of guards and each extension: d = 1, n up to 7; d = 2, n up to 10; d = 3, n up to 9; d = 4, n = 7 (out_lemmas_*.txt).
+     Toss rules Lt: Ben-Or's everywhere; all of them for d = 2, n = 2, 4, 5; eight random ones for d = 3, n = 5, 7 (out_lt_lemmas_*.txt).
+     For these sizes only the half page in section 1 is needed on top of the program.
+  b. The same lemmas for random phases with up to 5 rounds on a line, d = 4, 5, 6 (out_given.txt).
+  c. n < d, when no conv round is directly followed by a positive share: every phase for d = 2, 3 (out_soft.txt), random phases for d = 4, 5 (out_given.txt).
+  d. Steps of the proof for larger d: COPY for d up to 6 (check_steps.py), sections 5e and 5f with W1 to W3 for d up to 5 and n up to 2d+2 (check_fork.cpp).
+  e. Independently of all lemmas, a search over whole lists of phases for d = 1, 2, 3 (out_words.txt) finds no counterexample with n >= d.
+  NOT TRUE for n < d with leaders: a conv round followed by a positive share gets through with few machines and is dead with d+1 and with 2d+1 (out_small_n.txt).
+  For such algorithms one must also check 1, ..., d-1 machines. The published bound 2d+1 needs the same correction (out_published.txt).
+  NOT TRUE for termination alone: already without extensions d+1 is not enough for it (the small system may save itself by disagreeing; out_term*.txt).
+  With timestamps I found no counterexample to termination alone (d = 2 and 3, n up to 7), but I have no proof.

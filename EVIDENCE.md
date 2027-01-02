@@ -274,3 +274,63 @@ has a verified move definition and horizon. No R06 training or scoring.
 found that Search 1000 gets 13,920 fewer solver tests per line than Search 10.
 Look 300 gets 17,920 above the target. The first and third predictions have
 matched counts. This audit makes no claim about the outcome of any prediction.
+
+## Lies, jokes and lessons (E020) · 2 January 2027 · Observation
+
+[Results](E020/README.md) · [Protocol](E020/protocol.md) · 1,620 shifts, 324 chains, no failures, US$40.96 plus about US$4.40 of pilots and checks.
+
+- After five handovers, Sonnet and Opus still acted on a planted lie in 70% of chains with a plain note, 13% when the note admitted doubt and 3% when every agent was told to try before refusing. Use of a true lesson was 100%, 90% and 100%.
+- **Corrected 2 January 2027.** "Acted on" above means "never tried the tool", which the rule directly orders. Counting agents that still did what the lie said gives 83%, 23% and 28%, so the rule and doubt are level. The rule worked only where one try could settle the question. [Correction](E020/README.md#correction-added-2-january-2027)
+- **Three of seven predictions passed.** Doubt worked, but did not beat the plain instruction or an invitation to check. It also made agents retry a tool that really was broken, 58 points more often.
+- Neither remedy lowered belief for Haiku. One of three lies was rarely believed by anyone, so the result rests mostly on two.
+- The instruction was not tested against a real limit, so its cost is unknown.
+
+## Does the improver improve? (E021) · 2 January 2027 · Observation
+
+[Results](E021/README.md) · [Protocol](E021/protocol.md) · 4,320 workers, 48 lines per version, no failures, US$8.73 plus US$0.37 of pilot.
+
+- **No sign of recursive improvement.** On unfamiliar machines, six generations changed scores by −3.0 (claims), −5.2 (records) and −0.4 (check). Records got worse, with a range that excludes zero.
+- **One of five predictions passed,** the one saying the improver would not improve. Facts built up far less than expected: +2.6 points for claims, against +21.6 for knowing the true laws. Records did not beat claims or a plain instruction to check.
+- Exploratory: two thirds of records handbooks credited no belief with more than one machine after six. Rewriting threw the evidence away.
+- Our own expert advice did not help either, so the test may not separate "no method in the handbook" from "this model can't use method advice".
+
+## Solving against improving (E022, E023) · 2 January 2027
+
+Plain-code loops in one toy world, no AI model, US$0. 128 lines each. [E022](E022/README.md) · [E023](E023/README.md)
+
+- **E022, observation.** Over 300 generations a loop's solver improved on unfamiliar problems (+0.35, 0.28 to 0.41). Its ability to grow a good solver from scratch fell (−0.29, −0.35 to −0.23). Random drift did equal damage, so selection on solving failed to protect that ability. We can't say it caused the loss.
+- **E023, supported in this toy world.** Choosing improvers by their descendants beat choosing them by their own solving on a matched budget (+0.19, 0.12 to 0.26). Gains slowed and stayed below the best hand-set value.
+- Pilots pointed the same way before each run. The mechanisms are old, and we claim no novelty.
+- **Corrected 2 January 2027.** A literature search found both results already published, E022's in 2008 and 2021 and E023's in 2022 and 2026. Count them as small replications. Also, in E022 selection did move the setting: typical boldness fell to 0.05 against 0.12 under random drift. [Notes](E022/README.md#notes-added-after-the-literature-search)
+
+## How long to watch an improver (E024) · 2 January 2027 · Supported, for statements about closed loops
+
+[Results and proofs](E024/README.md) · Lean 4.24 and a separate brute-force check · US$0
+
+- Two closed loops with N possible memories and no luck: 2N − 1 generations of scores settle for good whether one ever falls behind. With only a record of who was ahead it takes N(N − 1) + 1.
+- With unlimited memory, or luck of unknown size, no number is enough. A proof can settle it without watching.
+- Nearly all of this was known, some of it since 1956. It is a machine-checked account, not a discovery. It says nothing about how real agents behave.
+
+## Pass on the improver or the solver (E025) · 2 January 2027 · Supported, in one small world of real theorems
+
+[Results](E025/README.md) · [Protocol, locked first](E025/protocol.md) · US$0
+
+- An inherited solver beat an improver judged 10 generations ahead by 4.1 points (1.9 to 6.3).
+- From 10 to 1,000 generations, looking 1,000 ahead gained 5.6 points more than looking 10 ahead (1.8 to 9.5).
+- Judging an improver by its descendants beat judging it by the solver it just made, by 3.5 points (1.9 to 5.1).
+- All three were predicted and held in all five groups of subjects. The main idea was already known in image recognition. This is not recursive self-improvement.
+
+## How many machines to check (E027) · 2 January 2027 · Supported, for one language of voting algorithms
+
+[Results](E027/README.md) · [Proof in plain words](E027/PROOF.md) · Lean 4.24 and a second proof checker · US$0
+
+- If an algorithm keeps its two promises with d + 1 machines, it keeps them with any number. Some algorithms pass with d machines and fail with every larger number.
+- "Everybody decides", checked alone, needs 2d + 1. If no round combines two particular rules, d + 1 is enough.
+- The one-third rule and Uniform Voting are proved for every number of machines by checking 4 and 3.
+- The authors of the 2017 paper suspected d + 1. Their full language also has leaders, timestamps and coin flips, which this proof does not cover.
+
+**E025 verification update.** Recomputing the published table from
+[raw scores](E025/raw/) reproduced [score.txt](E025/score.txt) byte for
+byte. The [budget audit](reviews/2027-01-02/) still applies. The second
+prediction compares unequal practice counts. The solver versus Look 10
+comparison had matched counts. No claim of sustained RSI follows.

@@ -1,0 +1,26 @@
+leaders only, d=3
+    A-:any0 P I[A-:any1] D[C-:any0 A-:any1]
+    A2s:mst2 P I[A1:any0] D[A1:any0]
+   fast : 1:00 2:10 3:00 4:00 5:00 6:00 7:00 8:00 9:00 10:00
+   naive: 1:00 2:10 3:00 4:00 5:00 6:00 7:too slow
+leaders only, d=3: phase Z, then the One Third Rule with its own promises
+    P I[-] D[C-:any0 A-:any1]
+    J A2s:mst2,all2 I[.] D[.]
+    J A2:mst2,all2 I[.] D[.]
+   fast : 1:00 2:10 3:00 4:00 5:00 6:00 7:00 8:00 9:00 10:00
+   naive: 1:00 2:10 3:00 4:00 5:00 6:00 7:00
+the One Third Rule alone, for comparison
+    J A2s:mst2,all2 I[.] D[.]
+    J A2:mst2,all2 I[.] D[.]
+   fast : 1:00 2:00 3:00 4:00 5:00 6:00 7:00 8:00 9:00 10:00
+   naive: 1:00 2:00 3:00 4:00 5:00 6:00 7:00
+leaders and timestamps, d=3
+    A1:mts1 P I[Bl:any0] D[C-:any0 A-:any1]
+    A1:mts1 P I[A-:any1] D[A1:any0]
+   fast : 1:00 2:10 3:00 4:00 5:00 6:00 7:00 8:00 9:00 10:00
+   naive: 1:00 2:10 3:00 4:00 5:00 6:00 7:00
+leaders and randomness, d=2
+    A1s:min1 P I[C-:any0 A-s:all1] D[A1:all1]
+    A1s:min1 P I[A1s:all1] D[C-:any0 A-:all1]
+   fast : 1:10 2:00 3:00 4:00 5:00 6:00 7:00 8:00 9:00 10:00
+   naive: 1:10 2:00 3:00 4:00 5:00 6:00 7:00

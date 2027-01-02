@@ -1,0 +1,23 @@
+chain (0,'any') (1,'any') (1,'all') : 55 input lines, 22 decision lines, 15 stems, 198 forks, 31 + 15 lines from the inputs, 2.75e+05 phases at most, share tested 0.109
+d=2 N=3 n=2 timestamps R7=1 soft=0 lines<=2 stem<=1 rounds<=6: 29151 phases
+  IN    2611624 tests, 0 phases fail
+  DEC   2191442 tests, 0 phases fail
+  BOTH  23062 tests, 0 phases fail
+  STAY  5538119 tests, 0 phases fail
+  Q     1548072 tests, 0 phases fail
+  ALL   1574810 tests, 0 phases fail
+  CALM  991134 tests, 0 phases fail
+  LIVE  719202 tests, 0 phases fail
+  OUT used 0 times, both values 0 times
+chain (0,'any') (1,'any') (1,'all') : 40 input lines, 18 decision lines, 15 stems, 160 forks, 22 + 13 lines from the inputs, 1.37e+05 phases at most, share tested 0.22
+d=2 N=3 n=4 timestamps R7=1 soft=0 lines<=2 stem<=1 rounds<=6: 29037 phases
+  IN    7793284 tests, 0 phases fail
+  DEC   8415804 tests, 0 phases fail
+  BOTH  110820 tests, 0 phases fail
+  STAY  17917987 tests, 0 phases fail
+  Q     2847964 tests, 0 phases fail
+  ALL   3413008 tests, 0 phases fail
+  CALM  987258 tests, 0 phases fail
+  LIVE  750176 tests, 0 phases fail
+  OUT used 1540 times, both values 1340 times
+chain (0,'any') (1,'any') (1,'all') : 40 input lines, 18 decision lines, 15 stems, 160 forks, 22 + 13 lines from the inputs, 1.37e+05 phases at most, share tested 0.22

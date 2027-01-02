@@ -1,0 +1,1 @@
+["intros; simp_all", "intros; grind", "intros; first | omega | simp_all | grind | (ext; simp_all; done) | (ext; grind)", "intros; exact?", "sorry", "intros; native_decide", "run_tac (do pure ())", "intros; simp [Nat.lt_add_of_pos_right]", "exact Nat.lt_add_of_pos_right", "intros; first | grind | (simp_all; try grind)", "intros; (( bad"]

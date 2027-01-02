@@ -1,0 +1,42 @@
+all-sizes system: positions only (simple.hpp); pruned
+d=1, 2 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (1 orders of guards, 0 with a hit; 70 phases offered, 4 kept, 1 states; 0s)
+d=1, 2 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (1 orders of guards, 0 with a hit; 93 phases offered, 5 kept, 1 states; 0s)
+d=1, 2 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (1 orders of guards, 0 with a hit; 80 phases offered, 4 kept, 1 states; 0s)
+d=1, 3 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (1 orders of guards, 0 with a hit; 80 phases offered, 4 kept, 1 states; 0s)
+d=1, 3 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (1 orders of guards, 0 with a hit; 70 phases offered, 4 kept, 1 states; 0s)
+all-sizes system: positions only (simple.hpp); pruned
+d=2, 3 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (1 orders of guards, 0 with a hit; 3561 phases offered, 139 kept, 43 states; 0s)
+d=2, 3 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (1 orders of guards, 0 with a hit; 2013 phases offered, 75 kept, 26 states; 0s)
+d=2, 3 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (1 orders of guards, 0 with a hit; 3873 phases offered, 155 kept, 63 states; 0s)
+d=2, 5 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (1 orders of guards, 0 with a hit; 1834 phases offered, 71 kept, 37 states; 0s)
+d=2, 5 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (1 orders of guards, 0 with a hit; 3561 phases offered, 154 kept, 43 states; 0s)
+all-sizes system: positions only (simple.hpp); pruned
+d=3, 4 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (4 orders of guards, 0 with a hit; 22279 phases offered, 917 kept, 239 states; 1s)
+d=3, 4 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (4 orders of guards, 0 with a hit; 12465 phases offered, 510 kept, 104 states; 1s)
+d=3, 4 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (4 orders of guards, 0 with a hit; 24032 phases offered, 991 kept, 328 states; 0s)
+d=3, 7 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (4 orders of guards, 0 with a hit; 11126 phases offered, 436 kept, 181 states; 1s)
+d=3, 7 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (4 orders of guards, 0 with a hit; 22569 phases offered, 995 kept, 239 states; 1s)
+all-sizes system: positions only (simple.hpp); pruned
+d=4, 5 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (7 orders of guards, 0 with a hit; 43276 phases offered, 2373 kept, 638 states; 3s)
+d=4, 5 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (7 orders of guards, 0 with a hit; 25861 phases offered, 1223 kept, 266 states; 2s)
+d=4, 5 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (7 orders of guards, 0 with a hit; 46513 phases offered, 2498 kept, 892 states; 2s)
+d=4, 9 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (7 orders of guards, 0 with a hit; 22902 phases offered, 1054 kept, 550 states; 5s)
+d=4, 9 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (7 orders of guards, 0 with a hit; 43590 phases offered, 2489 kept, 638 states; 4s)
+all-sizes system: positions only (simple.hpp); pruned
+d=5, 6 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (13 orders of guards, 0 with a hit; 108757 phases offered, 6119 kept, 1519 states; 9s)
+d=5, 6 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (13 orders of guards, 0 with a hit; 65602 phases offered, 3237 kept, 513 states; 10s)
+d=5, 6 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (13 orders of guards, 0 with a hit; 116536 phases offered, 6382 kept, 2059 states; 10s)
+d=5, 11 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (13 orders of guards, 0 with a hit; 58649 phases offered, 2702 kept, 1425 states; 19s)
+d=5, 11 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (13 orders of guards, 0 with a hit; 110201 phases offered, 6318 kept, 1519 states; 17s)
+all-sizes system: positions only (simple.hpp); pruned
+d=6, 7 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (18 orders of guards, 0 with a hit; 165181 phases offered, 11094 kept, 2845 states; 31s)
+d=6, 7 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (18 orders of guards, 0 with a hit; 103864 phases offered, 5589 kept, 963 states; 36s)
+d=6, 7 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (18 orders of guards, 0 with a hit; 176386 phases offered, 11472 kept, 3843 states; 29s)
+d=6, 13 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (18 orders of guards, 0 with a hit; 92985 phases offered, 4757 kept, 2738 states; 62s)
+d=6, 13 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (18 orders of guards, 0 with a hit; 166721 phases offered, 11345 kept, 2847 states; 43s)
+all-sizes system: positions only (simple.hpp); pruned
+d=7, 8 machines against every n at once. claim 1: a size that can disagree is caught at d+1: nothing found, search complete (27 orders of guards, 0 with a hit; 298638 phases offered, 21055 kept, 5302 states; 74s)
+d=7, 8 machines against every n at once. claim 2: a size that can hang is caught at d+1, by a hang or a disagreement: nothing found, search complete (27 orders of guards, 0 with a hit; 191116 phases offered, 10683 kept, 1511 states; 106s)
+d=7, 8 machines against every n at once. one size for everything: if d+1 machines never hang and never disagree, no size can disagree: nothing found, search complete (27 orders of guards, 0 with a hit; 318082 phases offered, 21729 kept, 7065 states; 84s)
+d=7, 15 machines against every n at once. termination alone: a size that can hang is caught at 2d+1, by a hang: nothing found, search complete (27 orders of guards, 0 with a hit; 172040 phases offered, 9028 kept, 5707 states; 160s)
+d=7, 15 machines against every n at once. agreement alone at 2d+1 (the published bound): nothing found, search complete (27 orders of guards, 0 with a hit; 301864 phases offered, 21412 kept, 5302 states; 110s)

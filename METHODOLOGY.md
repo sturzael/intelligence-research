@@ -2,6 +2,24 @@
 
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
+## What would count as recursive self-improvement?
+
+The ambition is to discover a repeatable mechanism for RSI. Distinguish
+three questions in every relevant report.
+
+- **Solving.** Does the system perform better now?
+- **Improving.** Does its method produce more improvement on identical
+  fresh starts, with a matched budget and held-out tasks?
+- **Recursion.** Did a change the system made to its improvement method
+  help it produce a further, independently verified improvement to that
+  method? Does this persist over successive generations and fresh runs?
+
+Report what stayed fixed, what people supplied and which changes the
+system made. Count search, failed attempts, verification and transferred
+work. Keep the final evaluation outside the learner's control. A proof
+certifies its statement under its assumptions. A claim about learning
+also needs evidence that the learner produced the change.
+
 ## What we believe
 
 - **Invent, then check.** Reading tells us what's taken. It doesn't replace building something.

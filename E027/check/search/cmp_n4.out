@@ -1,0 +1,1 @@
+n=4 seed=21: verdict pairs agree 60, differ 0; phase relations agree 60, differ 0; verdicts seen (disagree, hang): {(True, True): 32, (False, True): 15, (True, False): 12, (False, False): 1}; 791s

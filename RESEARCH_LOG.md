@@ -3,7 +3,24 @@
 Read the newest entry first. [Plan](PLAN.md) controls what can run.
 [Evidence](EVIDENCE.md) records claims and limits. [Checkpoint procedure](METHODOLOGY.md#save-work-as-it-happens).
 
-## 2 January 2027 · Latest branch checked
+## 2 January 2027 · Combined research record
+
+Integrated discovery revision `4fa02d1` with `631f81e` from
+`claude/friendly-curie-99hm9o`. Both sets of evidence and the budget
+qualification survive. E021 is now included. The earlier snapshot below
+predates scoring. No new training or paid work.
+
+- [E025](E025/) is scored. In a clean copy, running
+  `python3 -B score.py raw` inside E025 reproduced score.txt exactly.
+  This verifies aggregation, without retraining.
+- [E027](E027/) passed `bash E027/lean/build.sh` with Lean 4.24.0 in a
+  clean copy. The 20 dependency reports contained no proof gaps.
+  The result is limited to the formal model. Priority remains open.
+- **Resume** at [the next test](PLAN.md#the-next-test). Define what the
+  learner can change and how to measure a causal gain before scoring.
+  E026 is unfinished and R06 is unscored.
+
+## 2 January 2027 · Earlier branch snapshot
 
 **Verified at a187081.** [E024 and E025 review](reviews/2027-01-02/)
 includes the exact commands, checks, budget discrepancy and output.
@@ -12,7 +29,7 @@ and two methods with different actual budgets. No scored run started here.
 E021 lives on a [separate branch](https://github.com/sturzael/intelligence-research/tree/884607464dd9747cc544f41f3062e69907205462/E021).
 No branches merged. Verification cost US$0.
 
-**Resume here.** Fetch the latest heads. Check for E025 results before
+**Earlier handoff, superseded.** Fetch the latest heads. Check for E025 results before
 considering any execution. Compare actual work against the locked predictions.
 For the separate discovery track, R06 has its mathematical prerequisite.
 Its protocol, control choices and cap remain open in [the plan](PLAN.md).

@@ -1,0 +1,69 @@
+bin/evaltool_bug_MOST against bin/brute, n=2 seed=301: verdict pairs agree 998, differ 2; phase relations agree 1945, differ 71; verdicts (disagree, hang) {('1', '1'): 572, ('0', '1'): 157, ('1', '0'): 256, ('0', '0'): 15}; 0s
+  first difference: ('4 2 3 2 -1 0 2 2 3 0 0 0 1 2 0 0 0 0 0 2 -1 1 1 0 -1 1 1 3 1 1 0 0 0 2 2 0 0 0 3 0 0 0 0 0 0 2 0 0 0 0 -1 0 2 3 1 3 0 0 0 0 0 0 0', '9 1 0 186 2 10 104 0 20', '9 1 0 1b 2 10 104 0 20')
+bin/evaltool_bug_MOST against bin/brute, n=3 seed=302: verdict pairs agree 1000, differ 0; phase relations agree 2027, differ 29; verdicts (disagree, hang) {('1', '0'): 280, ('1', '1'): 589, ('0', '1'): 118, ('0', '0'): 13}; 1s
+  first difference: ('5 3 3 0 0 2 -1 0 4 2 0 1 0 0 1 4 0 0 0 1 -1 1 2 2 1 4 0 4 0 0 0 2 1 0 1 0 0 0 0 0 2 2 0 2 0 1 1 1 0 0 0 1 1 0 1 0 1 0 0 0 0', '11 1 0 81b 2 20 80c 4 40 808 0 80', '11 1 0 13 2 20 81d 4 40 808 0 80')
+bin/evaltool_bug_MOST against bin/brute, n=4 seed=303: verdict pairs agree 300, differ 0; phase relations agree 600, differ 5; verdicts (disagree, hang) {('1', '1'): 172, ('0', '1'): 36, ('1', '0'): 88, ('0', '0'): 4}; 2s
+  first difference: ('5 4 3 0 1 4 0 4 1 4 2 2 2 0 0 0 -1 0 2 3 2 4 0 0 0 -1 0 0 0 1 1 0 1 0 0 1 -1 0 3 3 2 2 1 2 0 1 0 1 0 2 -1 0 0 0 0 1 0 0 0 2 3 1 0 0 -1 0 0 0 2 0 0 0 0 3 0 3 3', '21 1 0 63 3 41 1c07 7 c3 3c0f f 1c7 4010 0 200', '21 1 0 63 3 41 e7 7 c3 3c0f f 1c7 4010 0 200')
+n=2 seed=304: verdict pairs agree 200, differ 0; phase relations agree 387, differ 13; verdicts seen (disagree, hang): {(True, True): 118, (False, True): 28, (True, False): 51, (False, False): 3}; 2s
+  first difference: (4, ([], 'fork', (None, False), (2, 'any'), (2, 'most'), [((None, True), (1, 'all')), ((0, False), (0, 'any'))], []), '9 1 0 3f 23 31 104 0 20', '9 1 0 1c7 23 31 104 0 20')
+n=3 seed=305: verdict pairs agree 60, differ 0; phase relations agree 112, differ 0; verdicts seen (disagree, hang): {(True, True): 37, (True, False): 15, (False, True): 8}; 95s
+bin/evaltool_bug_THRESHOLD against bin/brute, n=2 seed=301: verdict pairs agree 978, differ 22; phase relations agree 1780, differ 236; verdicts (disagree, hang) {('1', '1'): 572, ('0', '1'): 157, ('1', '0'): 256, ('0', '0'): 15}; 0s
+  first difference: ('2 2 2 0 0 2 -1 1 0 0 -1 0 0 0 2 -1 0 1 1 0 1 0 0 1 0 0 0 0 1 1 1 0 0 1 0 2 -1 0 1 0 1 0 1 3 2 -1 1 0 0 0 1 0 0', '9 1 0 fff 33 33 104 0 20', '9 1 0 3f 33 33 104 0 20')
+bin/evaltool_bug_THRESHOLD against bin/brute, n=3 seed=302: verdict pairs agree 988, differ 12; phase relations agree 1878, differ 178; verdicts (disagree, hang) {('1', '0'): 280, ('1', '1'): 589, ('0', '1'): 118, ('0', '0'): 13}; 0s
+  first difference: ('3 3 3 2 -1 0 1 3 0 0 0 0 1 0 0 0 0 0 0 0 0 1 -1 0 1 1 0 0 0 2 -1 0 0 0 0 1 0 0 1 -1 1 1 3 2 3 1 1 1 1 3 0', '11 1 0 ffff 7 e0 ffff 7 e0 808 0 80', '11 1 0 33 3 20 c0c 4 c0 808 0 80')
+bin/evaltool_bug_THRESHOLD against bin/brute, n=4 seed=303: verdict pairs agree 296, differ 4; phase relations agree 536, differ 69; verdicts (disagree, hang) {('1', '1'): 172, ('0', '1'): 36, ('1', '0'): 88, ('0', '0'): 4}; 1s
+  first difference: ('2 4 2 0 1 -1 0 1 1 0 0 1 1 1 0 0 0 0 1 1 1 0 0 0 0 1 1 0 0 0 2 -1 1 1 0 0 0 0 0', '21 1 0 18c63 3 41 fffff 3cf 3cf fffff 3cf 3cf 4010 0 200', '21 1 0 18c63 3 41 294a5 5 81 fffff 3cf 3cf 4010 0 200')
+n=2 seed=304: verdict pairs agree 196, differ 4; phase relations agree 356, differ 44; verdicts seen (disagree, hang): {(True, True): 118, (False, True): 28, (True, False): 51, (False, False): 3}; 1s
+  first difference: (2, ([((1, True), (1, 'any'))], 'fork', (None, False), (0, 'any'), (1, 'all'), [((None, True), (0, 'any')), ((1, False), (1, 'any'))], [((1, True), (0, 'any'))]), '9 1 0 19f 33 33 104 0 20', '9 1 0 fff 33 33 104 0 20')
+n=3 seed=305: verdict pairs agree 58, differ 2; phase relations agree 103, differ 9; verdicts seen (disagree, hang): {(True, True): 37, (True, False): 15, (False, True): 8}; 89s
+  first difference: (3, ([], 'fork', (None, False), (2, 'all'), (0, 'any'), [((None, False), (1, 'all'))], []), '11 1 0 2222 2 20 4444 4 40 808 0 80', '11 1 0 3333 3 21 cccc 84 c0 808 0 80')
+bin/evaltool_bug_BLANK against bin/brute, n=2 seed=301: verdict pairs agree 840, differ 160; phase relations agree 352, differ 1664; verdicts (disagree, hang) {('1', '1'): 572, ('0', '1'): 157, ('1', '0'): 256, ('0', '0'): 15}; 0s
+  first difference: ('3 2 3 1 2 0 0 0 0 0 2 -1 1 1 3 -1 0 2 0 1 2 0 2 3 1 1 0 0 0 0 0 1 -1 0 0 0 2 0 1 0 0 1 1 1 3 1 -1 0 2 0 0 1 -1 0 2 0 1 2 0 2 0', ['1', '0'], ['1', '1'])
+bin/evaltool_bug_BLANK against bin/brute, n=3 seed=302: verdict pairs agree 866, differ 134; phase relations agree 337, differ 1719; verdicts (disagree, hang) {('1', '0'): 280, ('1', '1'): 589, ('0', '1'): 118, ('0', '0'): 13}; 0s
+  first difference: ('3 3 3 2 1 0 0 0 1 1 1 3 1 -1 0 2 0 2 0 2 -1 0 0 0 0 0 0 0 1 2 0 2 3 2 0 0 0 0 0 1 0 0 1 2 0 2 0 0 0 0 0 0 1 1 0 1 0 1 0 1 -1 0 2 0 0', '11 1 0 f1f e7 e7 f1f e7 e7 f0f 0 e7', '11 1 0 e3f c7 e1 c7f 87 e3 808 0 80')
+bin/evaltool_bug_BLANK against bin/brute, n=4 seed=303: verdict pairs agree 259, differ 41; phase relations agree 106, differ 499; verdicts (disagree, hang) {('1', '1'): 172, ('0', '1'): 36, ('1', '0'): 88, ('0', '0'): 4}; 1s
+  first difference: ('1 4 1 2 -1 1 0 0 -1 0 0 0 1 0 1 0 0 0 0 1 -1 0 0 0 2 -1 1 0 0 -1 1 0 0', '21 1 0 fffff 3cf 3cf fffff 3cf 3cf fffff 3cf 3cf 7c1f 0 3cf', '21 1 0 fffff 3cf 3cf fffff 3cf 3cf fffff 3cf 3cf 4010 0 200')
+n=2 seed=304: verdict pairs agree 167, differ 33; phase relations agree 51, differ 349; verdicts seen (disagree, hang): {(True, True): 118, (False, True): 28, (True, False): 51, (False, False): 3}; 2s
+  first difference: (2, ([((1, True), (1, 'any'))], 'fork', (None, False), (0, 'any'), (1, 'all'), [((None, True), (0, 'any')), ((1, False), (1, 'any'))], [((1, True), (0, 'any'))]), '9 1 0 19f 33 33 104 0 20', '9 1 0 14f 33 33 145 0 21')
+n=3 seed=305: verdict pairs agree 44, differ 6; phase relations agree 14, differ 80; verdicts seen (disagree, hang): {(True, True): 31, (True, False): 13, (False, True): 6}; 101s
+  first difference: (2, ([((1, False), (1, 'min')), ((None, False), (0, 'any'))], 'fork', (0, False), (0, 'any'), (0, 'any'), [], [((None, True), (0, 'any'))]), '11 1 0 33 3 21 ffff e7 e7 808 0 80', '11 1 0 11 1 1 ffff e7 e7 e0f 0 e7')
+== closed set built with planted bug SHORT
+cons d=2 m=3 n=5 {0any 1any 1min 1all} pruned: kept phases 75, search complete. backward: 75 equal, 0 different, 0 illegal. forward: 20000 random phases found in the set, 0 not (they had 421 different behaviours)
+term d=2 m=4 n=5 {0any 1any 1min 1all} pruned: kept phases 64, search BROKEN. backward: 64 equal, 0 different, 0 illegal. forward: 20000 random phases found in the set, 0 not (they had 69 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 1min 1all 2all} pruned: kept phases 191, search complete. backward: 191 equal, 0 different, 0 illegal. forward: 5000 random phases found in the set, 0 not (they had 489 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 1min 2min 2all} pruned: kept phases 151, search complete. backward: 151 equal, 0 different, 0 illegal. forward: 5000 random phases found in the set, 0 not (they had 503 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 2any 2min 2all} pruned: kept phases 97, search complete. backward: 97 equal, 0 different, 0 illegal. forward: 5000 random phases found in the set, 0 not (they had 303 different behaviours)
+cons d=3 m=4 n=7 {0any 1any 2any 2most 2all} pruned: kept phases 66, search complete. backward: 66 equal, 0 different, 0 illegal. forward: 5000 random phases found in the set, 0 not (they had 262 different behaviours)
+search with bug SHORT, agree 2 2 3: 1 orders broken (without the bug: 1)
+search with bug SHORT, cons 2 2 3: 1 orders broken (without the bug: 1)
+search with bug SHORT, term 2 4 5: 1 orders broken (without the bug: 1)
+search with bug SHORT, term 3 6 7: 3 orders broken (without the bug: 3)
+== closed set built with planted bug PRUNE
+  not covered: 0 1 -1 0 1 1 1 1 3 1 1 1 3 1 1 0 0 1 1 0 0 3 -1 1 1 0 -1 0 0 0 1 0 1 0
+  not covered: 1 1 0 1 1 1 -1 0 0 0 1 0 4 1 0 0 0 1 0 1 3 -1 0 1 3 1 1 1 3 3 1 1 1 0 1 0 1 0 0 0 0 0
+cons d=2 m=3 n=5 {0any 1any 1min 1all} pruned: kept phases 60, search complete. backward: 60 equal, 0 different, 0 illegal. forward: 19772 random phases found in the set, 228 not (they had 421 different behaviours)
+  not covered: 1 -1 0 1 1 1 1 1 1 0 1 3 1 -1 1 1 3 1 1 0 1 0
+  not covered: 1 -1 0 1 1 1 -1 1 1 0 1 0 4 -1 1 1 3 -1 1 0 0 1 0 1 3 0 1 0 0 3 1 0 0 0 1 0 0 0 1 1 1 3
+term d=2 m=4 n=5 {0any 1any 1min 1all} pruned: kept phases 37, search complete. backward: 37 equal, 0 different, 0 illegal. forward: 19968 random phases found in the set, 32 not (they had 69 different behaviours)
+  not covered: 0 0 1 -1 1 1 1 2 1 1 1 3 2 0 0 0
+  not covered: 0 1 1 0 0 0 1 1 1 2 0 0 0 1 2 0 2 3
+cons d=3 m=4 n=7 {0any 1any 1min 1all 2all} pruned: kept phases 114, search complete. backward: 114 equal, 0 different, 0 illegal. forward: 4970 random phases found in the set, 30 not (they had 489 different behaviours)
+  not covered: 0 0 3 -1 1 2 1 2 0 2 3 0 0 0 0 4 1 0 1 0 2 0 2 3 0 1 0 0 2 0 0 0
+  not covered: 0 1 -1 1 2 1 1 0 0 3 0 1 0 0 2 0 2 3 2 1 0 0
+cons d=3 m=4 n=7 {0any 1any 1min 2min 2all} pruned: kept phases 112, search complete. backward: 112 equal, 0 different, 0 illegal. forward: 4938 random phases found in the set, 62 not (they had 503 different behaviours)
+  not covered: 0 1 2 0 2 1 2 1 4 -1 0 0 0 -1 0 2 0 -1 0 2 3 2 1 2 0 3 2 0 2 0 2 0 0 0 2 0 2 3
+  not covered: 0 1 2 1 2 1 2 0 2 -1 0 2 0 -1 0 2 0 4 2 0 2 3 2 0 2 3 1 1 1 0 1 1 1 0
+cons d=3 m=4 n=7 {0any 1any 2any 2min 2all} pruned: kept phases 71, search complete. backward: 71 equal, 0 different, 0 illegal. forward: 4987 random phases found in the set, 13 not (they had 303 different behaviours)
+  not covered: 1 2 0 2 2 1 2 0 2 3 2 3 2 -1 0 2 3 -1 1 2 3 3 2 1 2 3 2 1 0 0 1 0 1 0
+  not covered: 2 -1 0 2 2 -1 1 2 0 1 1 1 0 0 1 0 4 2 0 0 0 1 0 0 0 -1 0 2 3 1 1 0 0 1 2 0 2 3
+cons d=3 m=4 n=7 {0any 1any 2any 2most 2all} pruned: kept phases 58, search complete. backward: 58 equal, 0 different, 0 illegal. forward: 4995 random phases found in the set, 5 not (they had 262 different behaviours)
+search with bug PRUNE, agree 2 2 3: 1 orders broken (without the bug: 1)
+search with bug PRUNE, cons 2 2 3: 0 orders broken (without the bug: 1)
+search with bug PRUNE, term 2 4 5: 0 orders broken (without the bug: 1)
+search with bug PRUNE, term 3 6 7: 0 orders broken (without the bug: 3)
+== all-sizes system with planted bug CELL
+d=2: 19 cells, exact linear programming (allsizes.hpp)
+  menus: 3282 compared, 0 missing from the all-sizes system, 32 (round, cell) pairs offer something no size up to 9 offers
+  joint menus: 9834 compared, 0 missing, 148 extra; 61 different joint menus
+  joint steps: 29585 words compared, 0 with something missing from the all-sizes system, 0 with something no size up to 9 has
+  random phases: 900 (phase, size) pairs compared, 0 not contained in the all-sizes system

@@ -1,0 +1,12 @@
+d=1: cells 7 and 7, same list: 1
+  ways to hear: same 42, simple has more 0, simple has less 0
+  input updates: same 2304, more 0, less 0
+  joint steps (7 joint menus): same 1253, more 0, less 0
+d=2: cells 19 and 19, same list: 1
+  ways to hear: same 167, simple has more 4, simple has less 0
+  input updates: same 3840, more 0, less 0
+  joint steps (61 joint menus): same 29555, more 30, less 0
+d=3: cells 37 and 37, same list: 1
+  ways to hear: same 429, simple has more 15, simple has less 0
+  input updates: same 5376, more 0, less 0
+  joint steps (106 joint menus): same 99580, more 166, less 0
