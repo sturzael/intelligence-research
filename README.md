@@ -4,7 +4,7 @@ Small, reproducible experiments on how learners improve, pass on what they know 
 
 > The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
 
-**[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
+**[Research log](RESEARCH_LOG.md)** · **[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
 
 **[When is one bit enough?](discovery/D15/)** A puzzle solver learned rules that lost 1,744 targets. We proved exactly how large a puzzle it needs to test for those rules to transfer. [Try the checker](discovery/).
 

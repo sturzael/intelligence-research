@@ -40,6 +40,33 @@ A pretrained model's behaviour tells us about that model. It isn't automatically
 
 Each experiment has its own folder with the protocol, code, seeds, raw results and conclusion. We count every attempt, including failed ones, and the cost of training, checking and human help.
 
+## Save work as it happens
+
+Start with the newest [research log](RESEARCH_LOG.md) entry. Check the
+branch, the last saved output and any running process before resuming.
+Keep [PLAN.md](PLAN.md) as the one work queue.
+
+- Before a long run, save its question, protocol, exact command, inputs,
+  limits and destination. Keep partial output separate from frozen data.
+  For a long sweep, save completed cases as they finish.
+- At a result, failed approach, changed assumption or interruption,
+  record what changed, the evidence, what remains uncertain and where
+  to resume. Distinguish observed results, proofs and proposals. Link
+  the scripts that produced a certificate as well as the proof.
+- Keep updates brief. Aim to checkpoint changed work at least every
+  five minutes while active. Mark incomplete work explicitly. Commit
+  reviewed, public-safe changes and push to the authorised branch when
+  permitted. Check that the remote revision contains the saved files.
+  If the push fails, record what is still local. Avoid empty commits.
+- On resumption, verify completed cases before repeating anything.
+  Preserve failed runs and add corrections beside the original record.
+  Finish with the tested revision, verification outcome, cost and next
+  unresolved question. Record any gaps in a retrospective entry.
+
+A checkpoint can be one short paragraph with a date, status, result,
+links to evidence and the first unfinished step. Keep private material,
+credentials and unrelated work out of this public record.
+
 ## How AI is used
 
 Much of this work is AI-assisted. Elliot Sturzaker sets the direction, questions and priorities. AI agents help search the literature, write code, run experiments, analyse results and draft these pages. Reruns by an AI agent are useful checks, but they are not independent human replication.
