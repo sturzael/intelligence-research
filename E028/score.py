@@ -19,7 +19,7 @@ if __name__ == "__main__":
             if (D / f"rounds-{w}-{arm}.json").exists(): r = R(f"rounds-{w}-{arm}"); print(f"{w:9s} {arm:10s}", " ".join(f"{100 * np.mean(q):5.1f}" for q in r["quality"]), "   ", *[int(v) for v in r["work"]])
     print("\nPREDICTIONS"); ed = lambda w, e: 100 * np.mean(R(f"editors-{w}-{e}")["quality"], 0)
     show("1 same meaning: self minus fixed, rounds 5 to 8", late("same", "self") - late("same", "fixed"))
-    show("2 shuffled meaning: fixed minus self, rounds 5 to 8", late("shuffled", "fixed") - late("shuffled", "self"))
+    show("2 (self minus fixed) in the same world, minus the same in the shuffled world", late("same", "self") - late("same", "fixed") - late("shuffled", "self") + late("shuffled", "fixed"))
     show("3 swap, same meaning: evolved editor minus untrained editor, on fresh methods", ed("same", "self") - ed("same", "untrained"))
     def corr(w, lines=None):
         r = R(f"transfer-{w}"); x, y = np.array(r["solving"]), np.array(r["editing"])
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     show("same meaning: self minus peer", late("same", "self") - late("same", "peer")); show("same meaning: peer minus fixed", late("same", "peer") - late("same", "fixed")); show("same meaning: hand-made editor minus self", late("same", "success") - late("same", "self")); show("same meaning: fixed minus coin", late("same", "fixed") - late("same", "coin"))
     show("noise floor: fixed (shuffled) minus fixed (same), which differ only by luck", late("shuffled", "fixed") - late("same", "fixed")); show("shuffled meaning: fixed minus peer", late("shuffled", "fixed") - late("shuffled", "peer"))
     show("swap, same meaning: hand-made editor minus evolved editor", ed("same", "success") - ed("same", "self")); show("swap, same meaning: peer's editor minus own", ed("same", "peer") - ed("same", "self")); show("swap, shuffled meaning: evolved editor minus untrained editor", ed("shuffled", "self") - ed("shuffled", "untrained"))
-    show("self minus fixed, same minus shuffled meaning", late("same", "self") - late("same", "fixed") - late("shuffled", "self") + late("shuffled", "fixed")); show("same meaning, final methods used for 300 edits: self minus fixed", 100 * (np.array(R("rounds-same-self")["quality300"][1]) - R("rounds-same-fixed")["quality300"][1]))
+    show("shuffled meaning: self minus fixed, rounds 5 to 8", late("shuffled", "self") - late("shuffled", "fixed")); show("same meaning, final methods used for 300 edits: self minus fixed", 100 * (np.array(R("rounds-same-self")["quality300"][1]) - R("rounds-same-fixed")["quality300"][1]))
     q = 100 * np.array(R("rounds-same-self")["quality"]); show("self, same meaning: gain of rounds 1 to 4 minus gain of rounds 5 to 8", (q[4] - q[0]) - (q[8] - q[4]))
     print("\nWhat to hand down, at equal work. Percent of exam theorems proved after growing for\n" + " " * 34 + "".join(f"{w:7d}" for w in W))
     for k, v in s.items(): print(f"{k:34s}" + "".join(f"{x.reshape(G, per).mean():7.1f}" for x in v))

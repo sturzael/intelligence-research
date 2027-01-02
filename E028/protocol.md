@@ -46,19 +46,19 @@ Scores are the share of theorems proved in the exam half of the line's own kin g
 ## Predictions
 | | We predict | Pilot, points |
 |---|---|---|
-| 1 | Same world: **self beats fixed**, average of rounds 5 to 8 | about +2 |
-| 2 | Shuffled world: **fixed beats self**, same rounds | about +2 |
-| 3 | Swap, same world: the evolved editor beats the untrained one on fresh methods | not run |
-| 4 | Random methods: the correlation between the two skills is higher in the same world than in the shuffled one | not run |
-| 5 | The inherited solver beats the inherited method, average of 10 to 1,000 edits | about +4 |
-| 6 | On an inherited solver the evolved method is **worse** than the untrained one after 1,000 edits, because it was judged on short growth from nothing | about +2 |
+| 1 | Same world: **self beats fixed**, average of rounds 5 to 8 | +2.1, then +2.6 |
+| 2 | **That advantage is larger in the same world than in the shuffled one,** same rounds | +4.4, then +2.6 |
+| 3 | Swap, same world: the evolved editor beats the untrained one on fresh methods | +5.1 |
+| 4 | Random methods: the correlation between the two skills is higher in the same world than in the shuffled one | +0.28, 12 methods |
+| 5 | The inherited solver beats the inherited method, average of 10 to 1,000 edits | about +4, then +7.1 |
+| 6 | On an inherited solver the evolved method is **worse** than the untrained one after 1,000 edits, because it was judged on short growth from nothing | about +2, then +2.2 |
 
 **PASS** follows E025: average the lines of a kin group, then the groups. The range is the wider of 2.776 × spread of the five numbers / √5 and twice the error from the luck of the lines. Prediction 4 uses 4,000 resamplings of the methods, compared only within kin groups. Everything else is description.
 
 **What would prove us wrong.** If self does no better than fixed in the same world, carry-over does not buy recursion here. If self does as well in the shuffled world, carry-over is not what matters.
 
 ## What was seen before locking
-All choices were made on E025's three pilot groups, 36 lines ([record](pilot/)). The scored families were never used with this learner, but E025 published scores on them with another one.
+All choices were made on E025's three pilot groups: one run with 36 lines, then the whole pipeline with 12 and another seed ([record](pilot/)). In the shuffled world self lost to fixed by 2.6 points in the first and tied in the second, so we predict only the difference between the worlds. All predictions point the way the pilots did. The scored families were never used with this learner, but E025 published scores on them with another one.
 
 ## Weak points
 - A toy learner. "Methods" are small tables, and the nine kinds of edit are ours. The learner chooses among them and cannot invent a new one.
