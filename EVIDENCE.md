@@ -65,3 +65,12 @@ These are summaries recovered from earlier reviews and research reports. Numbers
 - A 560-case enumeration with two probes per eight contexts held overall detection at 25%. Probing the least rehearsed contexts gave 0% versus 50% by exposure. This was a direct consequence of selection.
 
 The original inline checks have no independent raw archive. The surviving reports do not establish a complete chronology of every hourly run.
+
+## Does the improver improve? (E021) · 2 January 2027 · Observation
+
+[Results](E021/README.md) · [Protocol](E021/protocol.md) · 4,320 workers, 48 lines per version, no failures, US$8.73 plus US$0.37 of pilot.
+
+- **No sign of recursive improvement.** On unfamiliar machines, six generations changed scores by −3.0 (claims), −5.2 (records) and −0.4 (check). Records got worse, with a range that excludes zero.
+- **One of five predictions passed,** the one saying the improver would not improve. Facts built up far less than expected: +2.6 points for claims, against +21.6 for knowing the true laws. Records did not beat claims or a plain instruction to check.
+- Exploratory: two thirds of records handbooks credited no belief with more than one machine after six. Rewriting threw the evidence away.
+- Our own expert advice did not help either, so the test may not separate "no method in the handbook" from "this model can't use method advice".
