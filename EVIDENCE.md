@@ -65,3 +65,12 @@ These are summaries recovered from earlier reviews and research reports. Numbers
 - A 560-case enumeration with two probes per eight contexts held overall detection at 25%. Probing the least rehearsed contexts gave 0% versus 50% by exposure. This was a direct consequence of selection.
 
 The original inline checks have no independent raw archive. The surviving reports do not establish a complete chronology of every hourly run.
+
+## Lies, jokes and lessons (E020) · 2 January 2027 · Observation
+
+[Results](E020/README.md) · [Protocol](E020/protocol.md) · 1,620 shifts, 324 chains, no failures, US$40.96 plus about US$4.40 of pilots and checks.
+
+- After five handovers, Sonnet and Opus still acted on a planted lie in 70% of chains with a plain note, 13% when the note admitted doubt and 3% when every agent was told to try before refusing. Use of a true lesson was 100%, 90% and 100%.
+- **Three of seven predictions passed.** Doubt worked, but did not beat the plain instruction or an invitation to check. It also made agents retry a tool that really was broken, 58 points more often.
+- Neither remedy lowered belief for Haiku. One of three lies was rarely believed by anyone, so the result rests mostly on two.
+- The instruction was not tested against a real limit, so its cost is unknown.
