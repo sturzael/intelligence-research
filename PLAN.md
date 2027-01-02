@@ -12,22 +12,35 @@ are sharper than the original finite search could show.
 [Results](EVIDENCE.md) · [R04](discovery/representation/experiments/R04/).
 The US$0 grid stopped at g=8. No jobs are scheduled.
 
-### Next · Which changes in memory really matter?
+**Proof follow-up completed, US$0.** We derived a [one-pass tag](discovery/representation/proofs/Online.lean)
+and [proved](discovery/representation/proofs/MemoryLimit.lean) that the
+old counters fail at all even gaps from four. At length g+4 with g
+divisible by four, even arbitrarily many independent counters with the
+same allowed multipliers fail. [Try the checker](discovery/representation/).
+There was no further empirical grid.
 
-**Proof follow-up approved, US$0.** Derive the limits of the old
-counter family as the gap grows. Check whether the two-pass result can
-be computed with bounded numbers of stored exchange addresses in one
-pass. Use the existing task definitions. No additional empirical grid.
+### Next · R06, can the learner choose a missing operation?
 
-**Proposed next experiment.** Move to a different local operation.
-Freeze the original repair procedure before providing labels. Compare
-it with a fresh search using the same menu. Charge for generating
-observations, diagnosis, failed proposals, selecting a replacement and
-checking the answers. Require a counterexample before discarding a rule.
-Separate a failure of a single readout from a failure of an entire
-representation. If a new primitive is proposed, hold out another operation
-before assessing it. Fix a separate protocol, spending cap and stopping
-rule before further scoring.
+**Proposed, unscored.** Replace X with a three-cycle on positions
+0, 1 and g. Keep the current learner fixed for the first comparison.
+Its prefix questions currently reduce counts modulo two. A swap undoes
+itself in two steps. A three-cycle takes three. Will the learner find a
+counterexample and choose the right counting operation from observations?
+
+1. Establish a finite verification range for the new move. The previous
+   swap theorem alone does not establish it. Keep the original regime
+   as an unchanged control.
+2. Compare the frozen R05 menu, a learner allowed to infer the order
+   of a repeated token, and fresh search over the same expanded menu.
+   Include a control that always uses the operation suggested by the
+   shortest identity. Count label generation and failed searches.
+3. Reserve another move for a second transfer test before adapting any
+   search choices. Score false merges, false splits, unnecessary changes
+   and total work at matched coverage. A failure of one formula cannot
+   justify discarding a whole class of representations.
+4. Fix the exact alternatives, data split, stopping rule and spending
+   cap in a separate protocol before any scoring. Keep the hypothesis
+   that a change of modulus alone may be insufficient.
 
 The earlier notes programme below is independent.
 

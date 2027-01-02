@@ -81,3 +81,25 @@ These results were derived after selection. The tag is a function of one word. I
 ### Why two independent affine registers fail
 
 [AffineLimit.lean](AffineLimit.lean) gives eight pairs at gap four. For each of the 27 slope triples a register ends at a linear expression in its initial value and its three token offsets. `AffineLimit.symbolic` proves the symbolic evaluation correct for arbitrary integers. The kernel checks that every ordered pair of slope triples collides on at least one witness in **both** four-coefficient vectors. That witness matches at eight tiles and separates at nine. No output function of the two readings can restore the missing distinction. The theorem applies to independent updates with slopes −1, 0 or 1.
+
+## A one-pass implementation at the minimum output size
+
+[Online.lean](Online.lean) is a mathematical follow-up. The R05 learner chose a two-pass formula. A different implementation can answer the same equality question in one pass. Its numeric tags need not match the learner's numeric tags.
+
+For g ≥ 5, store signed displacement and the first two exchange addresses. On the third exchange, discard both and mark overflow. A third exchange leaves at most g−1 turns, so all exchanges lie in the inner band. The outer parity must then be zero. Otherwise count the saved addresses satisfying 2i−a ≥ g or 2i−a < −g, modulo two. Invert at zero displacement. Return that bit and the sign of a.
+
+When the two displacements coincide, `Repair.flag_iff` permits replacing the original parity with this outer parity. When they differ but the signs agree, `Large.exceptional` isolates the only possible case, gap five with displacements five and zero. Neither word has an outer site. The inversion resolves this case.
+
+At g=3 or 4, there are at most six moves. Retain the addresses and use the earlier six- or five-value construction. At g=4 the scan also tracks the three positions required by the missing-value table.
+
+- `Online.bounded` checks the number of retained addresses after any prefix.
+- `Online.range` checks the upper bound on the numeric tag.
+- `Online.exact_tag` proves the one-pass tag exact for every g ≥ 3, at most g+2 moves and equal starting orders.
+
+The address count is bounded. The number of bits required for each signed address and the drift grows with g. [online.py](../online.py) implements both the tag alone and a comparison that also computes the initial orders. Its sparse record of swapped positions is additional memory. The Python checks compare against the original frozen grid. Only the Lean definitions have the formal guarantee.
+
+## A uniform obstruction as word length grows
+
+[MemoryLimit.lean](MemoryLimit.lean) has two different length assumptions. For g=2k, k ≥ 2, consider X L^k X L^k and L^k X L^k X. The exchanges occur at (0,k) and (k,2k). On a ring of 4k tiles, the exchanges at 0 and 2k are the same pair of tiles and commute with the one at k. On 4k+1 tiles, following tile zero distinguishes the programs. Both inherited R04 counters have identical readings between the two words. This proves `MemoryLimit.even_gap` for length g+2.
+
+For g divisible by four, choose k=g/2 and append LX to both words. The common suffix preserves equality and inequality because both moves are bijections. For any independent register of the form x ← m x + c with m in {−1,0,1}, a reset on L or X erases the past during the suffix. Without resets on those letters, the even-length run of L acts as a translation. Applying that translation and X twice in either order gives identical readings. This works coordinate by coordinate with arbitrary integer offsets and starting values. Thus `MemoryLimit.arbitrary_family` rules out **any number** of these independent registers, with any final readout, at length **g+4** for gaps divisible by four. The proof makes no claim about interacting registers. It does not assert that g+4 is the first length where this happens.

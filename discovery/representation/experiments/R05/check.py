@@ -8,6 +8,10 @@ import sys
 import unittest
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1]))
+from online import tag, compare
+
+PLAIN = str.maketrans("012", "LRX")
 
 
 def records(name):
@@ -54,6 +58,7 @@ def independent(g, d):
     by_order = defaultdict(dict)
     total = Counter()
     attained = [set(), set()]
+    stream_codes = set()
     for length in range(d+1):
         for tokens in product("012", repeat=length):
             w = "".join(tokens)
@@ -79,9 +84,21 @@ def independent(g, d):
         no = Counter()
         joint = Counter()
         fwd, rev = {}, {}
+        code_to_label, label_to_code = {}, {}
+        first = next(iter(cell))
+        first_trace = cell[first][0]
         for idx, (w, (label, old, repair, ab)) in enumerate(cell.items()):
             if (fwd.setdefault(repair, label) != label or rev.setdefault(label, repair) != repair):
                 raise AssertionError(("repair disagrees", g, w))
+            # Post hoc proof implementation, verified against the same frozen grid.
+            code = tag(g, iter(w.translate(PLAIN)))
+            stream_codes.add(code)
+            if (code_to_label.setdefault(code, label) != label or
+                    label_to_code.setdefault(label, code) != code):
+                raise AssertionError(("one-pass tag", g, w))
+            comparison = compare(g, iter(first.translate(PLAIN)), iter(w.translate(PLAIN)))
+            if comparison["agree_on_every_larger_ring"] is not (first_trace == label):
+                raise AssertionError(("one-pass comparison", g, first, w))
             # Each pair enters only with its second word in shortlex order.
             counts = (idx, idx-nt[label], no[old]-joint[label, old], nt[label]-joint[label, old])
             for k, z in zip(("pairs", "different", "merges", "splits"), counts, strict=True):
@@ -116,6 +133,8 @@ def independent(g, d):
                     conflict = True
             stack.extend(links[v] & left)
             left.difference_update(links[v])
+    if d == g+2 and stream_codes != set(range(max_clique)):
+        raise AssertionError(("wrong output range", g, stream_codes, max_clique))
     return total, examples, max_clique, conflict, list(map(len, attained))
 
 
@@ -124,6 +143,22 @@ class Check(unittest.TestCase):
         for script, name in (("fit.py", "fit.jsonl"), ("transfer.py", "raw.jsonl")):
             actual = subprocess.check_output([sys.executable, "-B", HERE/script], stderr=subprocess.PIPE)
             self.assertEqual(actual, (HERE/name).read_bytes())
+
+    def test_online_domain(self):
+        with self.assertRaises(ValueError):
+            tag(2, "")
+        with self.assertRaises(ValueError):
+            tag(3, "LLLRRR")
+        with self.assertRaises(ValueError):
+            tag(4, "LX?")
+        self.assertIsNone(compare(4, "L", "R")["agree_on_every_larger_ring"])
+        self.assertIs(compare(4, "XLLXLL", "LLXLLX")["agree_on_every_larger_ring"], False)
+        self.assertIs(compare(4, "LXLX", "LLXRXL")["agree_on_every_larger_ring"], True)
+        words = ["".join(t) for n in range(6) for t in product("012", repeat=n)]
+        outputs = {w: reference(w, 6, 3) for w in words}
+        for u, v in combinations(words, 2):
+            self.assertEqual(compare(3, u.translate(PLAIN), v.translate(PLAIN))["same_at_start"],
+                             outputs[u] == outputs[v])
 
     def test_selection(self):
         frozen = records("fit.jsonl")

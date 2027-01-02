@@ -87,11 +87,13 @@ theorem five_necessary {α : Type} (f : Word → α) (safe : Safe 4 f) :
 
 -- Index by the position of label one, and which half contains labels
 -- two and three. Each entry gives a code absent in that starting cell.
-def missing (w : Word) : Nat :=
-  let key := 4*(position 4 8 w 1).toNat +
-    (if 4 ≤ position 4 8 w 2 then 2 else 0) + (if 4 ≤ position 4 8 w 3 then 1 else 0)
+def missingAt (x y z : Int) : Nat :=
+  let key := 4*x.toNat + (if 4 ≤ y then 2 else 0) + (if 4 ≤ z then 1 else 0)
   [0,4,4,2, 0,1,0,3, 0,0,1,0, 2,2,2,2,
    2,2,3,2, 0,2,3,2, 0,0,2,2, 1,2,2,2].getD key 0
+
+def missing (w : Word) : Nat :=
+  missingAt (position 4 8 w 1) (position 4 8 w 2) (position 4 8 w 3)
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 25000000 in

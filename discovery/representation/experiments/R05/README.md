@@ -85,6 +85,12 @@ The repair and cold restart caught all 10,759 unsafe pairs and kept all 60,254,6
 
 The diagnosis skipped two insufficient widths, saving 210 recursive calls. It still evaluated every candidate. Its measured training plus tag generation cost including training labels was about 1.685 s, versus 1.668 s for the expanded restart, before shared starts. Their small timing difference changes direction across phases. The direct reference used the full safe range without early exit. We did not compare with the fastest possible direct test. On the original regime the keep decision cost 0.0012 s, versus 0.421 s for the cold search. Peak parent RSS reached 34,580 KiB during fitting and 40,168 KiB during transfer. The R04 child reported up to 71,264 KiB. The peaks are process-wide. The repeated arms share generated labels.
 
+## After the experiment
+
+We derived a [one-pass checker](../../online.py) that meets the sharp output bounds. [Lean](../../proofs/Online.lean) verifies its mathematical definition. For every g ≥ 5 the tag alone needs a running displacement, at most two saved exchange addresses and an overflow indication. The starting-order comparison requires its own information. This program was checked against the frozen tasks. Its costs are outside the table above.
+
+[MemoryLimit.lean](../../proofs/MemoryLimit.lean) generalises the counterexample above to every even gap from four. With two **further** moves, at g+4, a different obstruction applies to arbitrarily many independent affine counters at every gap divisible by four. See the [proof guide](../../proofs/) for the exact assumptions.
+
 ## Reproduce
 
 From the repository root run `python3 -B discovery/representation/verify.py` with Python 3.12 and Lean 4.24.0. For the R05 Python portion alone, run `python3 -B discovery/representation/experiments/R05/check.py`. The [checker](check.py) replays the saved [fits](fit.py) and [transfer](transfer.py) byte for byte, then independently uses a stationary ring, counts from the opposite end of the word and checks the witnesses. No timing needs to reproduce. The tag transcription and Python implementation are outside the Lean kernel.

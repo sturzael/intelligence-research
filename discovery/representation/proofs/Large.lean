@@ -172,14 +172,26 @@ private theorem five (hq : (q.length : Int) ≤ g+2)
   rcases e with t|t <;> rcases rest with u|u <;> rw [t,u] <;>
     rcases cases with rfl|rfl|rfl <;> decide
 
-private theorem same_drift (hg : 5 ≤ g) (hp : (p.length : Int) ≤ g+2)
-    (hq : (q.length : Int) ≤ g+2) (h : Agree g (2*g) p q) (eq : tag p = tag q)
-    (lt : drift q < drift p) : False := by
+private theorem clear (w : Word) (range : ∀ i ∈ sites w, -g ≤ 2*i-drift w ∧ 2*i-drift w < g) :
+    Repair.flag g w = false := by
+  have go (l : List Int) (all : ∀ i ∈ l, -g ≤ 2*i-drift w ∧ 2*i-drift w < g) :
+      parity (Repair.outer g (drift w)) l = false := by
+    induction l with
+    | nil => rfl
+    | cons i l ih =>
+      have hi := all i (by simp)
+      have no : Repair.outer g (drift w) i = false := decide_eq_false (by omega)
+      rw [parity, no, ih (fun j m => all j (List.mem_cons_of_mem _ m))]
+      rfl
+  exact go _ range
+
+theorem exceptional (hg : 5 ≤ g) (hp : (p.length : Int) ≤ g+2)
+    (hq : (q.length : Int) ≤ g+2) (h : Agree g (2*g) p q)
+    (sign : drift p < 0 ↔ drift q < 0) (lt : drift q < drift p) :
+    g = 5 ∧ drift p = 5 ∧ drift q = 0 ∧ bit p = bit q ∧
+      Repair.flag g p = Repair.flag g q := by
   have bp := bounds p
   have bq := bounds q
-  have sign : drift p < 0 ↔ drift q < 0 := by
-    have e := congrArg Prod.fst eq
-    simpa only [tag, decide_eq_decide] using e
   have gap : drift p - drift q = g := by
     by_cases low : drift p - drift q < g
     · have := close low (by omega) (Opposite.congruent h)
@@ -192,14 +204,33 @@ private theorem same_drift (hg : 5 ≤ g) (hp : (p.length : Int) ≤ g+2)
   have cost := Opposite.budget (by omega) h lt (by omega)
   by_cases pos : 0 ≤ drift q
   · obtain ⟨e,dp,dq,b⟩ := force hg hp hq (by omega) (.inl gap) cost all
-    have same := five hq all e dp dq b
-    have f := congrArg Prod.snd eq
-    simp [tag, dp, dq, same] at f
+    refine ⟨e,dp,dq,five hq all e dp dq b,?_⟩
+    obtain ⟨l,lo,hi,sh,inside⟩ := b
+    have left : Repair.flag g p = false := by
+      apply clear
+      intro i mem
+      rcases sh with t|t <;> simp [t] at mem <;> omega
+    have right : Repair.flag g q = false := by
+      apply clear
+      intro i mem
+      have := inside i mem
+      omega
+    rw [left,right]
   · have all' (x : Int) : ∃ i ∈ sites q ++ sites p, i%g = x%g := by
       obtain ⟨i,mem,e⟩ := all x
       exact ⟨i,by simpa only [List.mem_append,or_comm] using mem,e⟩
     obtain ⟨_,_,_,_⟩ := force hg hq hp (by omega) (.inr gap) (by omega) all'
     omega
+
+private theorem same_drift (hg : 5 ≤ g) (hp : (p.length : Int) ≤ g+2)
+    (hq : (q.length : Int) ≤ g+2) (h : Agree g (2*g) p q) (eq : tag p = tag q)
+    (lt : drift q < drift p) : False := by
+  have sign : drift p < 0 ↔ drift q < 0 := by
+    have e := congrArg Prod.fst eq
+    simpa only [tag, decide_eq_decide] using e
+  obtain ⟨_,dp,dq,same,_⟩ := exceptional hg hp hq h sign lt
+  have f := congrArg Prod.snd eq
+  simp [tag, dp, dq, same] at f
 
 theorem exact_tag (hg : 5 ≤ g) (hp : (p.length : Int) ≤ g+2)
     (hq : (q.length : Int) ≤ g+2) (h : Agree g (2*g) p q) :

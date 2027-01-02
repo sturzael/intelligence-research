@@ -10,6 +10,17 @@ On four tiles, six different programs give exactly the same answer. Add one tile
 
 **[Read the original one-bit review](review.md)** · **[R01 · fit](experiments/R01/)** · **[R02 · transfer](experiments/R02/)** · **[Proof guide](proofs/)**
 
+## Try the one-pass checker
+
+The [one-pass construction](proofs/Online.lean) was derived after R05. For g ≥ 5 it remembers at most two exchange addresses. The [command](online.py) also computes the starting orders. Here X swaps positions 0 and g on every ring, so the two examples use positions 0 and 4. From the repository root run
+
+```sh
+python3 -B discovery/representation/online.py 4 LLXLLX XLLXLL
+python3 -B discovery/representation/online.py 4 LXLX LLXRXL
+```
+
+Both pairs match on eight tiles. The first separates at nine. The second agrees on every larger ring. If the initial orders differ, the conditional question returns null. The checker accepts g ≥ 3, at most g+2 moves, and only the letters L, R and X.
+
 ## Try it on paper
 
 Start with distinct letters in order. Read each program from left to right. L rotates left by one, R rotates right by one and X swaps the first and third letters. The choice of letters is immaterial.

@@ -229,3 +229,21 @@ The smaller codes were constructed after the experiment.
 [Eight pairs](discovery/representation/proofs/AffineLimit.lean)
 exclude any two independent integer registers with token-specific slopes
 in {−1,0,1}, even allowing arbitrary offsets, starting values and readout.
+
+## Memory limits after R05 · 2 January 2027
+
+**Mathematical results, derived after scoring.** [Online.exact_tag](discovery/representation/proofs/Online.lean)
+computes an optimal-size tag in one pass for g ≥ 3 at length ≤ g+2.
+It retains at most two exchange addresses for g ≥ 5, or six for the two
+smaller gaps. [Runnable checker](discovery/representation/online.py).
+The number of bits per address still depends on g. The starting-order
+comparison is separate. This construction was derived from the proof.
+The learned test in the frozen experiment used two passes.
+
+[MemoryLimit.even_gap](discovery/representation/proofs/MemoryLimit.lean)
+proves the original R04 counter collision at every even gap from four,
+with g+2 moves. In a distinct setting, with g+4 moves and a gap divisible
+by four, `MemoryLimit.arbitrary_family` proves that adding any number of
+independent registers with letter-specific updates x ← m x + c,
+m in {−1,0,1}, cannot yield a safe tag. The two programs match at 2g
+and disagree at 2g+1. No additional scoring or external spend.

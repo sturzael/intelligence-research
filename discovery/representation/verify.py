@@ -135,7 +135,8 @@ def proofs():
         for path in [Path("discovery/Cutoff.lean")] + [
             Path("discovery/representation/proofs") / (name + ".lean")
             for name in ("Horizon", "Six", "Opposite", "Readout", "Context", "Anonymity",
-                         "Residues", "Edge", "Repair", "Small", "Large", "AffineLimit")
+                         "Residues", "Edge", "Repair", "Small", "Large", "AffineLimit",
+                         "Online", "MemoryLimit")
         ]:
             target = Path(build) / path.with_suffix(".olean")
             target.parent.mkdir(parents=True, exist_ok=True)
