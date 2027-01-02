@@ -1,0 +1,5 @@
+d = 2, 2000 random algorithms, 1 to 4 machines: 0 go against the theorem
+  fails fails fails fails  1107
+  works fails fails fails  779
+  works works fails fails  100
+  works works works works  14

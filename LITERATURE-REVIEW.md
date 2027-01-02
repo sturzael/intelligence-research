@@ -12,6 +12,7 @@
 | A one-sentence rule gets agents to test a false note ([E020](E020/README.md), since corrected) | [Noted, Not Checked](https://arxiv.org/abs/2612.43858), 27 December 2026: a false note, four agents in a row, doubt wording and a one-sentence rule. For one handover, [stale constraints](https://arxiv.org/abs/2608.25553). | Main text |
 | Rewritten notes lose their evidence ([E021](https://github.com/sturzael/intelligence-research/blob/claude/e021-improver-handbooks/E021/README.md)) | [Useful Memories Become Faulty, 2026](https://arxiv.org/abs/2605.12978) | Parts |
 | How far ahead to judge an improver ([E025](E025/README.md)) | [Evolution strategies with an inner and an outer loop](https://gwern.net/doc/reinforcement-learning/model-free/2002-beyer.pdf), section 4.3.2, which traces them to 1978 to 1994. [Choosing the length of the inner loop, 2009](https://doi.org/10.1145/1569901.1569970). [The Time Value of Evolution, 2026](https://arxiv.org/abs/2608.13297). | That section, two abstracts and parts of the 2026 paper |
+| How many machines to check ([E027](E027/README.md)) | [Cutoff Bounds for Consensus Algorithms, 2017](https://link.springer.com/chapter/10.1007/978-3-319-63390-9_12): 2d + 1 machines are enough, and d + 1 is named as a suspicion. [A 2020 paper](https://arxiv.org/abs/2004.09621): its main theorem gives d + 1 for the algorithms that fit both languages. | Parts |
 | How long you must watch a loop ([E024](E024/README.md)) | [Moore, 1956](https://doi.org/10.1515/9781400882618-006). [Pighizzini and Shallit, 2002](https://doi.org/10.1142/s012905410200100x), restated in [a 2011 paper](https://arxiv.org/abs/1103.1622). | The 1956 and 2011 theorems. Not the 2002 paper. |
 
 **Our common question already has names.** "When does a finite check settle it forever?" is called a [*completeness threshold*](https://people.mpi-sws.org/~joel/publications/lct12.pdf) or a *cutoff* in program checking, and [*length complexity*](https://arxiv.org/abs/2506.03085) in learning theory.
@@ -22,7 +23,7 @@
 - **Mixed:** an [audit of Hyperagents](https://arxiv.org/abs/2612.16674) found the evolved improver fixed more and still broke too much.
 
 **What we did not find.** A search cannot show that something is new.
-1. The main ways of choosing improvers compared with simply passing on the trained solver, all at equal work and all judged on unfamiliar problems. [E025](E025/README.md) does this in a small world made of real theorems.
+1. The main ways of choosing improvers compared with simply passing on the trained solver, all at equal work and all judged on unfamiliar problems. [E025](E025/README.md) does this in a small world made of real theorems. In image recognition, handing down what was learned was already known to do most of the work ([2019](https://arxiv.org/abs/1909.09157), [2020](https://arxiv.org/abs/2003.11539)).
 2. Whether a library that Lean has checked makes later AI agents better at *extending* a library in an unfamiliar subject. The closest study, [CircuitProver](https://arxiv.org/abs/2607.27259), scored solving: checked lemmas made later proofs shorter and quicker to find.
 3. What "try it once" costs over several handovers when a limit is real.
 

@@ -84,11 +84,17 @@ The repair suggested by E022, in the same small world. **Result:** [it worked, t
 
 What "it has looked better so far" can and cannot tell you about a self-improving loop, proved in Lean. **Result:** [exact answers for closed loops](E024/README.md), nearly all known before.
 
-## Running: E025
+## Completed: E025
 
 **[Pass on the improver, or pass on the solver?](E025/protocol.md)** · approved 2 January 2027 · US$0, local only
 
-Swaps the toy problems of E022 and E023 for 1,532 real theorems from Lean's library. At equal work, is it better to hand down a trained solver or a way of learning, and how far ahead should you look when you pick one?
+Swaps the toy problems of E022 and E023 for 1,532 real theorems from Lean's library. **Result:** [hand down the solver](E025/README.md). All three locked predictions passed.
+
+## Completed: E027
+
+**[How many machines must you check to trust a voting algorithm?](E027/README.md)** · approved 2 January 2027 · US$0, local only
+
+A question that a 2017 paper left open. **Result:** [d + 1 machines are enough and d are not](E027/README.md), proved in Lean for the basic version of the paper's language. Leaders, timestamps and coin flips are still to do.
 
 ## What else we considered
 

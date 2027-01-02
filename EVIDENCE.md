@@ -92,3 +92,21 @@ Plain-code loops in one toy world, no AI model, US$0. 128 lines each. [E022](E02
 - Two closed loops with N possible memories and no luck: 2N − 1 generations of scores settle for good whether one ever falls behind. With only a record of who was ahead it takes N(N − 1) + 1.
 - With unlimited memory, or luck of unknown size, no number is enough. A proof can settle it without watching.
 - Nearly all of this was known, some of it since 1956. It is a machine-checked account, not a discovery. It says nothing about how real agents behave.
+
+## Pass on the improver or the solver (E025) · 2 January 2027 · Supported, in one small world of real theorems
+
+[Results](E025/README.md) · [Protocol, locked first](E025/protocol.md) · US$0
+
+- An inherited solver beat an improver judged 10 generations ahead by 4.1 points (1.9 to 6.3).
+- From 10 to 1,000 generations, looking 1,000 ahead gained 5.6 points more than looking 10 ahead (1.8 to 9.5).
+- Judging an improver by its descendants beat judging it by the solver it just made, by 3.5 points (1.9 to 5.1).
+- All three were predicted and held in all five groups of subjects. The main idea was already known in image recognition. This is not recursive self-improvement.
+
+## How many machines to check (E027) · 2 January 2027 · Supported, for one language of voting algorithms
+
+[Results](E027/README.md) · [Proof in plain words](E027/PROOF.md) · Lean 4.24 and a second proof checker · US$0
+
+- If an algorithm keeps its two promises with d + 1 machines, it keeps them with any number. Some algorithms pass with d machines and fail with every larger number.
+- "Everybody decides", checked alone, needs 2d + 1. If no round combines two particular rules, d + 1 is enough.
+- The one-third rule and Uniform Voting are proved for every number of machines by checking 4 and 3.
+- The authors of the 2017 paper suspected d + 1. Their full language also has leaders, timestamps and coin flips, which this proof does not cover.
