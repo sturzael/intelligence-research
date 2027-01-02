@@ -64,11 +64,11 @@ Others have already shown that agents follow stale notes. We want to know how to
 
 This is step one of "If it works", brought forward: pass notes down a chain of five agents and see what survives. One note carries a lie, a useful lesson, a joke and a dull habit. It also tries two of the note versions above, "record" and "test", against a plain "try it first" instruction. The single-handover experiment on this page has not been run and is not approved.
 
-## Proposed, not approved: E021
+## Approved and running: E021
 
-**[Does the improver improve?](E021/protocol.md)** · drafted 2 January 2027 · proposed cap US$12
+**[Does the improver improve?](E021/protocol.md)** · approved 2 January 2027 · US$12 stop at list prices
 
-AI workers pass a handbook down six generations. We then test whether later handbooks only carry more facts, or make a fresh worker better at unfamiliar problems. The second is what recursive self-improvement needs. The code and offline checks are ready. No model has been run.
+AI workers pass a handbook down six generations. We then test whether later handbooks only carry more facts, or make a fresh worker better at unfamiliar problems. The second is what recursive self-improvement needs. The protocol was locked after a two-line pilot.
 
 ## What else we considered
 
