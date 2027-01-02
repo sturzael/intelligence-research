@@ -1,0 +1,97 @@
+  none: agree d=2 N=5 n=1 chain any0,any1,min1,all1 lead  (2 phases, 2 word states, longest word 1)
+  none: agree d=2 N=5 n=2 chain any0,any1,min1,all1 lead  (37 phases, 17 word states, longest word 1)
+  none: agree d=2 N=5 n=3 chain any0,any1,min1,all1 lead  (159 phases, 48 word states, longest word 2)
+  none: agree d=2 N=5 n=4 chain any0,any1,min1,all1 lead  (174 phases, 49 word states, longest word 2)
+  none: agree d=2 N=5 n=6 chain any0,any1,min1,all1 lead  (198 phases, 49 word states, longest word 2)
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,min1,all1,all2 lead:
+    A1:min1 P I[A1s:all1] D[C-:any0 A-:all1]
+    A1:min1 P I[A1s:all1] D[C-:any0 A-:all1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,min1,min2,all2 lead:
+    A1:min1 P I[Bl:any0] D[C-:any0 A-:any1]
+    A1:min1 P I[Bl:any0] D[A-:any1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,any2,min2,all2 lead:
+    A0:any0 P I[Bl:any0] D[C-:any0 A-:any1]
+    A0:any0 P I[Bl:any0] D[A-:any1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,any2,mst2,all2 lead:
+    A0:any0 P I[Bl:any0] D[C-:any0 A-:any1]
+    A0:any0 P I[Bl:any0] D[A-:any1]
+  none: agree d=3 N=7 n=3 chain any0,any1,min1,all1,all2 lead  (178 phases, 45 word states, longest word 2)
+  none: agree d=3 N=7 n=3 chain any0,any1,min1,min2,all2 lead  (166 phases, 51 word states, longest word 3)
+  none: agree d=3 N=7 n=3 chain any0,any1,any2,min2,all2 lead  (59 phases, 25 word states, longest word 3)
+  none: agree d=3 N=7 n=3 chain any0,any1,any2,mst2,all2 lead  (46 phases, 11 word states, longest word 1)
+  none: term d=2 N=5 n=1 chain any0,any1,min1,all1 lead  (3 phases, 2 word states, longest word 1)
+  none: term d=2 N=5 n=2 chain any0,any1,min1,all1 lead  (15 phases, 5 word states, longest word 1)
+  none: term d=2 N=5 n=3 chain any0,any1,min1,all1 lead  (68 phases, 27 word states, longest word 4)
+  none: term d=2 N=5 n=4 chain any0,any1,min1,all1 lead  (72 phases, 29 word states, longest word 4)
+  none: term d=2 N=5 n=6 chain any0,any1,min1,all1 lead  (78 phases, 42 word states, longest word 4)
+  none: term d=3 N=7 n=2 chain any0,any1,min1,all1,all2 lead  (22 phases, 13 word states, longest word 2)
+  none: term d=3 N=7 n=2 chain any0,any1,min1,min2,all2 lead  (19 phases, 5 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,any2,min2,all2 lead  (9 phases, 4 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,any2,mst2,all2 lead  (9 phases, 3 word states, longest word 1)
+  none: term d=3 N=7 n=3 chain any0,any1,min1,all1,all2 lead  (70 phases, 22 word states, longest word 3)
+  none: term d=3 N=7 n=3 chain any0,any1,min1,min2,all2 lead  (59 phases, 9 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,any2,min2,all2 lead  (22 phases, 5 word states, longest word 1)
+  none: term d=3 N=7 n=3 chain any0,any1,any2,mst2,all2 lead  (19 phases, 3 word states, longest word 1)
+  none: agree d=2 N=5 n=1 chain any0,any1,mts1,all1 lead ts  (2 phases, 2 word states, longest word 1)
+  none: agree d=2 N=5 n=2 chain any0,any1,mts1,all1 lead ts  (11 phases, 7 word states, longest word 1)
+  none: agree d=2 N=5 n=3 chain any0,any1,mts1,all1 lead ts  (100 phases, 87 word states, longest word 5)
+  none: agree d=2 N=5 n=4 chain any0,any1,mts1,all1 lead ts  (100 phases, 87 word states, longest word 5)
+  none: agree d=2 N=5 n=6 chain any0,any1,mts1,all1 lead ts  (100 phases, 87 word states, longest word 5)
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,mts1,all1,all2 lead ts:
+    A1:mts1 P I[A1s:all1] D[C-:any0 A-:all1]
+    A-:mts1 P I[A-:all1] D[C-:any0 A-:all1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,mts1,mts2,all2 lead ts:
+    A1:mts1 P I[Bl:any0] D[C-:any0 A-:any1]
+    A-:mts1 P I[A-:any1] D[A-:any1]
+  none: agree d=3 N=7 n=2 chain any0,any1,any2,mts2,all2 lead ts  (2 phases, 3 word states, longest word 1)
+  none: agree d=3 N=7 n=3 chain any0,any1,mts1,all1,all2 lead ts  (98 phases, 82 word states, longest word 5)
+  none: agree d=3 N=7 n=3 chain any0,any1,mts1,mts2,all2 lead ts  (100 phases, 75 word states, longest word 4)
+  none: agree d=3 N=7 n=3 chain any0,any1,any2,mts2,all2 lead ts  (12 phases, 8 word states, longest word 1)
+  none: term d=2 N=5 n=1 chain any0,any1,mts1,all1 lead ts  (3 phases, 2 word states, longest word 1)
+  none: term d=2 N=5 n=2 chain any0,any1,mts1,all1 lead ts  (7 phases, 2 word states, longest word 1)
+  none: term d=2 N=5 n=3 chain any0,any1,mts1,all1 lead ts  (40 phases, 11 word states, longest word 2)
+  none: term d=2 N=5 n=4 chain any0,any1,mts1,all1 lead ts  (40 phases, 11 word states, longest word 2)
+  none: term d=2 N=5 n=6 chain any0,any1,mts1,all1 lead ts  (41 phases, 11 word states, longest word 2)
+  none: term d=3 N=7 n=2 chain any0,any1,mts1,all1,all2 lead ts  (25 phases, 6 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,mts1,mts2,all2 lead ts  (20 phases, 6 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,any2,mts2,all2 lead ts  (3 phases, 2 word states, longest word 1)
+  none: term d=3 N=7 n=3 chain any0,any1,mts1,all1,all2 lead ts  (41 phases, 11 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,mts1,mts2,all2 lead ts  (44 phases, 11 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,any2,mts2,all2 lead ts  (8 phases, 2 word states, longest word 1)
+  COUNTEREXAMPLE (agree) d=2 N=5 n=1 chain any0,any1,min1,all1 lead rand:
+    A-:any0 P I[C-:any0 A-s:all1] D[C-:any0 A-:all1]
+    A1s:min1 P I[A1s:all1] D[C-:any0 A-:all1]
+  none: agree d=2 N=5 n=2 chain any0,any1,min1,all1 lead rand  (95 phases, 26 word states, longest word 3)
+  none: agree d=2 N=5 n=3 chain any0,any1,min1,all1 lead rand  (232 phases, 36 word states, longest word 3)
+  none: agree d=2 N=5 n=4 chain any0,any1,min1,all1 lead rand  (232 phases, 36 word states, longest word 3)
+  none: agree d=2 N=5 n=6 chain any0,any1,min1,all1 lead rand  (232 phases, 36 word states, longest word 3)
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,min1,all1,all2 lead rand:
+    C-:any0 P I[A-:all1] D[A-:all1]
+    C-:any0 P I[A-:all1] D[A-:all1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,min1,min2,all2 lead rand:
+    C-:any0 P I[A-:any1] D[A-:any1]
+    C-:any0 P I[A-:any1] D[A-:any1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,any2,min2,all2 lead rand:
+    C-:any0 P I[A-:any1] D[A-:any1]
+    C-:any0 P I[A-:any1] D[A-:any1]
+  COUNTEREXAMPLE (agree) d=3 N=7 n=2 chain any0,any1,any2,mst2,all2 lead rand:
+    C-:any0 P I[A-:any1] D[A-:any1]
+    C-:any0 P I[A-:any1] D[A-:any1]
+  none: agree d=3 N=7 n=3 chain any0,any1,min1,all1,all2 lead rand  (274 phases, 35 word states, longest word 3)
+  none: agree d=3 N=7 n=3 chain any0,any1,min1,min2,all2 lead rand  (224 phases, 33 word states, longest word 3)
+  none: agree d=3 N=7 n=3 chain any0,any1,any2,min2,all2 lead rand  (103 phases, 30 word states, longest word 3)
+  none: agree d=3 N=7 n=3 chain any0,any1,any2,mst2,all2 lead rand  (109 phases, 26 word states, longest word 3)
+  none: term d=2 N=5 n=1 chain any0,any1,min1,all1 lead rand  (6 phases, 3 word states, longest word 1)
+  none: term d=2 N=5 n=2 chain any0,any1,min1,all1 lead rand  (18 phases, 5 word states, longest word 1)
+  none: term d=2 N=5 n=3 chain any0,any1,min1,all1 lead rand  (43 phases, 18 word states, longest word 2)
+  none: term d=2 N=5 n=4 chain any0,any1,min1,all1 lead rand  (44 phases, 19 word states, longest word 2)
+  none: term d=2 N=5 n=6 chain any0,any1,min1,all1 lead rand  (47 phases, 23 word states, longest word 2)
+  none: term d=3 N=7 n=2 chain any0,any1,min1,all1,all2 lead rand  (22 phases, 11 word states, longest word 2)
+  none: term d=3 N=7 n=2 chain any0,any1,min1,min2,all2 lead rand  (18 phases, 6 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,any2,min2,all2 lead rand  (14 phases, 4 word states, longest word 1)
+  none: term d=3 N=7 n=2 chain any0,any1,any2,mst2,all2 lead rand  (14 phases, 3 word states, longest word 1)
+  none: term d=3 N=7 n=3 chain any0,any1,min1,all1,all2 lead rand  (45 phases, 18 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,min1,min2,all2 lead rand  (40 phases, 12 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,any2,min2,all2 lead rand  (20 phases, 9 word states, longest word 2)
+  none: term d=3 N=7 n=3 chain any0,any1,any2,mst2,all2 lead rand  (23 phases, 8 word states, longest word 2)
+74 runs, 11 with a counterexample or not finished

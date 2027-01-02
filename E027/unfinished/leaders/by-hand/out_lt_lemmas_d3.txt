@@ -1,0 +1,2 @@
+d=3 n=7: so far 32 runs over 8 toss rules, 0 not fine
+d=3 n=5: so far 64 runs over 8 toss rules, 0 not fine

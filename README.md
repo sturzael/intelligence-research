@@ -1,12 +1,24 @@
-# How can intelligence correct what it inherits?
+# Can a system get better at improving itself?
 
-Small, reproducible experiments on how learners improve, pass on what they know and escape their own mistakes.
+Our ambition is to discover how **recursive self-improvement (RSI)** can work. Can a system change how it learns, then use that change to make its next improvement more effective?
 
-> The ambition is to discover new ways of building intelligence, rather than becoming exceptionally knowledgeable about how everyone else is building it.
+**We haven't demonstrated sustained RSI.** We measure what each generation can solve and, separately, how much its learning method helps a fresh solver improve on unfamiliar tasks.
 
-**[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
+**[Research log](RESEARCH_LOG.md)** · **[Current plan](PLAN.md)** · **[Evidence](EVIDENCE.md)** · **[Ideas](IDEAS.md)** · **[How we work](METHODOLOGY.md)**
 
-## The problem
+## What connects the experiments
+
+[Selecting for better answers](E022/) can leave a learner worse at improving. [Judging descendants](E023/) helped in a small model. On [Lean theorems](E025/), a trained solver beat an inherited learning method by 4.1 percentage points in the primary comparison. Can a learner keep that head start and also improve its method? [See the proposed test](PLAN.md#the-next-test).
+
+[Closed loops](E024/) and [voting algorithms](E027/) give us settings where we can prove how much checking is enough. Their guarantees depend on explicit assumptions. We use them to practise drawing a precise boundary around a claim.
+
+**[When is one bit enough?](discovery/D15/)** A puzzle solver learned rules that lost 1,744 targets. We proved exactly how large a puzzle it needs to test for those rules to transfer. [Try the checker](discovery/).
+
+**[What changes when the swap moves?](discovery/representation/)** At a move limit of half the starting ring size plus one, swapping opposite positions needs six tag values on four tiles and four on every larger even ring.
+
+**[Can a learner repair a rule?](discovery/representation/experiments/R05/)** One extra move broke the [previous solution](discovery/representation/experiments/R04/). The learner selected a different rule. Lean checked it for every allowed gap and established the exact number of tag values needed.
+
+## How inherited mistakes spread
 
 AI agents increasingly rely on notes left by earlier agents. We gave agents a working tool and one wrong note saying it couldn't do the job.
 
@@ -17,11 +29,7 @@ AI agents increasingly rely on notes left by earlier agents. We gave agents a wo
 
 In just over half of the false denials, the agent had already seen the tool that worked. This comes from our [450-run pre-registered pilot](https://github.com/sturzael/false-cant-pilot), which grew out of a failure in a real AI agent.
 
-## What we're asking next
-
-**What should a note contain so the next learner uses it when it's true and drops it when it's false?**
-
-Other researchers have already shown that agents trust stale notes. We want to find out which kinds of note keep their value and can still be overturned, then whether that holds down a chain of handovers. The [plan](PLAN.md) sets out the test, what it must beat and what would prove us wrong. **It hasn't been run yet.**
+[E020](E020/) tracked a false claim through five handovers. The apparent advantage of telling agents to try the tool disappeared when we measured what they actually did. [E021](E021/) found that passing down handbooks hurt on unfamiliar machines.
 
 ## We try to break our own results
 

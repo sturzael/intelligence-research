@@ -1,0 +1,142 @@
+$ ./lemmas 2 3 5 0 3 2 9 0 1 0
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 40 input lines, 18 decision lines, 37 stems, 292 forks, 28 + 15 lines from the inputs, 2.57e+05 phases at most, share tested 1
+d=2 N=3 n=5 plain R7=0 soft=0 lines<=3 stem<=2 rounds<=9: 249793 phases
+  IN    4020030 tests, 0 phases fail
+  DEC   4060558 tests, 0 phases fail
+  BOTH  52992 tests, 0 phases fail
+  STAY  6583836 tests, 0 phases fail
+  Q     1835408 tests, 0 phases fail
+  ALL   2016152 tests, 0 phases fail
+  CALM  999172 tests, 0 phases fail
+  LIVE  758392 tests, 0 phases fail
+  OUT used 9256 times, both values 4992 times
+  (exit 0, 9 s)
+$ ./lemmas 2 3 6 0 3 2 9 0 1 0
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 40 input lines, 18 decision lines, 37 stems, 292 forks, 28 + 15 lines from the inputs, 2.57e+05 phases at most, share tested 1
+d=2 N=3 n=6 plain R7=0 soft=0 lines<=3 stem<=2 rounds<=9: 249793 phases
+  IN    5688864 tests, 0 phases fail
+  DEC   5680578 tests, 0 phases fail
+  BOTH  71476 tests, 0 phases fail
+  STAY  9474328 tests, 0 phases fail
+  Q     2303684 tests, 0 phases fail
+  ALL   2515520 tests, 0 phases fail
+  CALM  999172 tests, 0 phases fail
+  LIVE  758392 tests, 0 phases fail
+  OUT used 12972 times, both values 6616 times
+  (exit 0, 19 s)
+$ ./lemmas 2 3 2 0 3 2 9 0 1 0
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 63 input lines, 26 decision lines, 52 stems, 436 forks, 44 + 20 lines from the inputs, 8.44e+05 phases at most, share tested 1
+d=2 N=3 n=2 plain R7=0 soft=0 lines<=3 stem<=2 rounds<=9: 828639 phases
+  IN    6496726 tests, 0 phases fail
+  DEC   5056074 tests, 0 phases fail
+  BOTH  35636 tests, 0 phases fail
+  STAY  8963050 tests, 0 phases fail
+  Q     4230566 tests, 0 phases fail
+  ALL   4130080 tests, 0 phases fail
+  CALM  3314556 tests, 0 phases fail
+  LIVE  2495000 tests, 0 phases fail
+  OUT used 24 times, both values 0 times
+  (exit 0, 3 s)
+$ ./lemmas 2 3 3 1 2 2 7 0 1 0
+chain (0,'any') (1,'any') (1,'all') : 40 input lines, 18 decision lines, 30 stems, 218 forks, 22 + 13 lines from the inputs, 1.93e+05 phases at most, share tested 1
+d=2 N=3 n=3 timestamps R7=0 soft=0 lines<=2 stem<=2 rounds<=7: 188086 phases
+  IN    31968472 tests, 0 phases fail
+  DEC   33745192 tests, 0 phases fail
+  BOTH  463056 tests, 0 phases fail
+  STAY  73994444 tests, 0 phases fail
+  Q     13960212 tests, 0 phases fail
+  ALL   16142870 tests, 0 phases fail
+  CALM  6394924 tests, 0 phases fail
+  LIVE  4801310 tests, 0 phases fail
+  OUT used 60 times, both values 0 times
+  (exit 0, 8 s)
+$ ./lemmas 2 3 5 1 1 1 3 0 1 0
+chain (0,'any') (1,'any') (1,'all') : 17 input lines, 9 decision lines, 15 stems, 160 forks, 11 + 10 lines from the inputs, 3.16e+04 phases at most, share tested 1
+d=2 N=3 n=5 timestamps R7=0 soft=0 lines<=1 stem<=1 rounds<=3: 8637 phases
+  IN    3636930 tests, 0 phases fail
+  DEC   4442332 tests, 0 phases fail
+  BOTH  124344 tests, 0 phases fail
+  STAY  7495261 tests, 0 phases fail
+  Q     923862 tests, 0 phases fail
+  ALL   1476120 tests, 0 phases fail
+  CALM  293658 tests, 0 phases fail
+  LIVE  255816 tests, 0 phases fail
+  OUT used 248 times, both values 1960 times
+  (exit 0, 28 s)
+$ ./lemmas 3 4 5 0 2 1 6 100000 1 0
+chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') : 60 input lines, 26 decision lines, 20 stems, 235 forks, 27 + 15 lines from the inputs, 4.2e+05 phases at most, share tested 0.238
+chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') : 47 input lines, 21 decision lines, 26 stems, 277 forks, 36 + 20 lines from the inputs, 3.21e+05 phases at most, share tested 0.312
+chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') : 60 input lines, 26 decision lines, 20 stems, 235 forks, 27 + 15 lines from the inputs, 4.2e+05 phases at most, share tested 0.238
+chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') : 67 input lines, 29 decision lines, 26 stems, 387 forks, 40 + 21 lines from the inputs, 8.43e+05 phases at most, share tested 0.119
+d=3 N=4 n=5 plain R7=0 soft=0 lines<=2 stem<=1 rounds<=6: 391950 phases
+  IN    6007493 tests, 0 phases fail
+  DEC   6066861 tests, 0 phases fail
+  BOTH  108533 tests, 0 phases fail
+  STAY  9763896 tests, 0 phases fail
+  Q     2844162 tests, 0 phases fail
+  ALL   2995672 tests, 0 phases fail
+  CALM  1567800 tests, 0 phases fail
+  LIVE  1208500 tests, 0 phases fail
+  OUT used 790 times, both values 854 times
+  (exit 0, 12 s)
+$ ./lemmas 3 4 6 0 2 1 6 30000 2 0
+chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') : 60 input lines, 26 decision lines, 20 stems, 235 forks, 27 + 15 lines from the inputs, 4.2e+05 phases at most, share tested 0.0714
+chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') : 47 input lines, 21 decision lines, 26 stems, 277 forks, 36 + 20 lines from the inputs, 3.21e+05 phases at most, share tested 0.0935
+chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') : 60 input lines, 26 decision lines, 20 stems, 235 forks, 27 + 15 lines from the inputs, 4.2e+05 phases at most, share tested 0.0714
+chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') : 67 input lines, 29 decision lines, 26 stems, 387 forks, 40 + 21 lines from the inputs, 8.43e+05 phases at most, share tested 0.0356
+d=3 N=4 n=6 plain R7=0 soft=0 lines<=2 stem<=1 rounds<=6: 117853 phases
+  IN    2861169 tests, 0 phases fail
+  DEC   2864191 tests, 0 phases fail
+  BOTH  49545 tests, 0 phases fail
+  STAY  4776820 tests, 0 phases fail
+  Q     1186187 tests, 0 phases fail
+  ALL   1229874 tests, 0 phases fail
+  CALM  471412 tests, 0 phases fail
+  LIVE  363276 tests, 0 phases fail
+  OUT used 4830 times, both values 3242 times
+  (exit 0, 11 s)
+$ ./lemmas 3 4 4 0 2 2 7 100000 3 0
+chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') : 60 input lines, 26 decision lines, 37 stems, 320 forks, 27 + 15 lines from the inputs, 5.88e+05 phases at most, share tested 0.17
+chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') : 47 input lines, 21 decision lines, 49 stems, 376 forks, 36 + 20 lines from the inputs, 4.5e+05 phases at most, share tested 0.222
+chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') : 60 input lines, 26 decision lines, 37 stems, 320 forks, 27 + 15 lines from the inputs, 5.88e+05 phases at most, share tested 0.17
+chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') : 67 input lines, 29 decision lines, 52 stems, 612 forks, 40 + 21 lines from the inputs, 1.36e+06 phases at most, share tested 0.0738
+d=3 N=4 n=4 plain R7=0 soft=0 lines<=2 stem<=2 rounds<=7: 392589 phases
+  IN    4709851 tests, 0 phases fail
+  DEC   4639308 tests, 0 phases fail
+  BOTH  73420 tests, 0 phases fail
+  STAY  7526270 tests, 0 phases fail
+  Q     2474501 tests, 0 phases fail
+  ALL   2620866 tests, 0 phases fail
+  CALM  1570356 tests, 0 phases fail
+  LIVE  1203468 tests, 0 phases fail
+  OUT used 12 times, both values 0 times
+  (exit 0, 6 s)
+$ ./lemmas 3 4 5 1 1 1 4 3000 4 0
+chain (0,'any') (1,'any') (2,'any') (2,'all') : 23 input lines, 12 decision lines, 21 stems, 246 forks, 15 + 14 lines from the inputs, 8.35e+04 phases at most, share tested 0.0359
+chain (0,'any') (1,'any') (1,'all') (2,'all') : 23 input lines, 14 decision lines, 18 stems, 255 forks, 13 + 12 lines from the inputs, 9.84e+04 phases at most, share tested 0.0305
+d=3 N=4 n=5 timestamps R7=0 soft=0 lines<=1 stem<=1 rounds<=4: 5842 phases
+  IN    8251180 tests, 0 phases fail
+  DEC   9565372 tests, 0 phases fail
+  BOTH  261928 tests, 0 phases fail
+  STAY  23945348 tests, 0 phases fail
+  Q     2485492 tests, 0 phases fail
+  ALL   3106000 tests, 0 phases fail
+  CALM  677672 tests, 0 phases fail
+  LIVE  519564 tests, 0 phases fail
+  OUT used 0 times, both values 1092 times
+  (exit 0, 38 s)
+$ ./lemmas 3 4 3 1 2 1 5 10000 5 0
+chain (0,'any') (1,'any') (2,'any') (2,'all') : 88 input lines, 32 decision lines, 21 stems, 319 forks, 46 + 21 lines from the inputs, 1e+06 phases at most, share tested 0.01
+chain (0,'any') (1,'any') (1,'all') (2,'all') : 90 input lines, 37 decision lines, 18 stems, 316 forks, 46 + 26 lines from the inputs, 1.16e+06 phases at most, share tested 0.00865
+d=3 N=4 n=3 timestamps R7=0 soft=0 lines<=2 stem<=1 rounds<=5: 12313 phases
+  IN    6961394 tests, 0 phases fail
+  DEC   6498616 tests, 0 phases fail
+  BOTH  103752 tests, 0 phases fail
+  STAY  18853596 tests, 0 phases fail
+  Q     3319696 tests, 0 phases fail
+  ALL   3744220 tests, 0 phases fail
+  CALM  1428308 tests, 0 phases fail
+  LIVE  1060356 tests, 0 phases fail
+  OUT used 0 times, both values 0 times
+  (exit 0, 7 s)
+QUEUE DONE

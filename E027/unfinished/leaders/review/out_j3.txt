@@ -1,0 +1,108 @@
+$ ./words 2 2 4 1 1 1 3 0 1 1 0 -1 100000 1 20000
+  DISAGREE: n can, N cannot d=2 N=2 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') 
+    [([],('fork',('all',None,False,False),(0,'any'),(1,'any')),[(('all',1,False,False),(1,'all'))],None)]
+  SOLVES: N does, n does not d=2 N=2 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') 
+    [([],('apart',),[(('all',0,False,False),(0,'any'))],[(('all',1,False,False),(0,'any'))])]
+d=2 N=2 n=4 timestamps R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (1,'all') : 8641 phases (lines<=1 stem<=1 rounds<=3, all), 900 different, 93 not beaten, 7 word states, longest 1: COUNTEREXAMPLE
+  (exit 3, 6 s)
+$ ./words 3 3 4 1 1 1 3 3000 1 1 0 -1 100000 1 20000
+  DISAGREE: n can, N cannot d=3 N=3 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'all') 
+    [([],('fork',('all',None,False,False),(0,'any'),(2,'any')),[(('all',None,True,False),(2,'any'))],[(('all',1,False,False),(0,'any'))])]
+  SOLVES: N does, n does not d=3 N=3 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'all') 
+    [([(('conv',0,False,False),(0,'any'))],('apart',),[(('all',2,False,False),(2,'any'))],[(('all',2,False,False),(0,'any'))])]
+d=3 N=3 n=4 timestamps R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (2,'any') (2,'all') : 663 phases (lines<=1 stem<=1 rounds<=3, sample), 291 different, 134 not beaten, 14 word states, longest 1: COUNTEREXAMPLE
+  DISAGREE: n can, N cannot d=3 N=3 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') (2,'all') 
+    [([],('apart',),[(('all',1,False,False),(0,'any'))],[(('all',2,False,False),(0,'any'))])]
+  SOLVES: N does, n does not d=3 N=3 n=4 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') (2,'all') 
+    [([],('apart',),[(('all',1,False,False),(0,'any'))],[(('all',2,False,False),(0,'any'))])]
+d=3 N=3 n=4 timestamps R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (1,'all') (2,'all') : 535 phases (lines<=1 stem<=1 rounds<=3, sample), 256 different, 148 not beaten, 2 word states, longest 1: COUNTEREXAMPLE
+  (exit 3, 2 s)
+$ ./words 3 4 2 0 1 1 3 0 1 1 0 -1 100000 1 20000
+  DISAGREE: n can, N cannot d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') 
+    [([],('fork',('all',2,True,False),(2,'all'),(2,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') 
+    [([],('fork',('all',2,True,False),(2,'all'),(2,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+d=3 N=4 n=2 plain R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') : 35429 phases (lines<=1 stem<=1 rounds<=3, all), 1112 different, 69 not beaten, 23 word states, longest 2: COUNTEREXAMPLE
+  DISAGREE: n can, N cannot d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') 
+    [([],('fork',('all',2,True,False),(2,'all'),(2,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') 
+    [([],('fork',('all',2,True,False),(2,'all'),(2,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+d=3 N=4 n=2 plain R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') : 31250 phases (lines<=1 stem<=1 rounds<=3, all), 1647 different, 154 not beaten, 48 word states, longest 2: COUNTEREXAMPLE
+  DISAGREE: n can, N cannot d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') 
+    [([],('fork',('all',2,True,False),(1,'most'),(0,'any')),None,[(('all',2,False,False),(2,'all'))]),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') 
+    [([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))]),
+     ([],('fork',('all',2,True,False),(0,'any'),(2,'all')),None,None)]
+d=3 N=4 n=2 plain R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') : 35429 phases (lines<=1 stem<=1 rounds<=3, all), 903 different, 64 not beaten, 21 word states, longest 2: COUNTEREXAMPLE
+  DISAGREE: n can, N cannot d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') 
+    [([],('fork',('all',1,True,False),(1,'all'),(1,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 plain R7=1 soft=0 chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') 
+    [([],('fork',('all',1,True,False),(1,'all'),(1,'min')),None,None),
+     ([],('fork',('conv',0,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+d=3 N=4 n=2 plain R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') : 53990 phases (lines<=1 stem<=1 rounds<=3, all), 2105 different, 213 not beaten, 51 word states, longest 2: COUNTEREXAMPLE
+  (exit 3, 11 s)
+$ ./words 3 4 2 1 1 1 3 0 1 1 0 -1 100000 1 20000
+  DISAGREE: n can, N cannot d=3 N=4 n=2 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'all') 
+    [([],('apart',),[(('all',None,True,False),(1,'any'))],[(('all',None,True,False),(1,'any'))]),
+     ([],('fork',('conv',2,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (2,'any') (2,'all') 
+    [([],('apart',),[(('all',None,True,False),(1,'any'))],[(('all',1,True,False),(0,'any'))]),
+     ([],('fork',('conv',2,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+d=3 N=4 n=2 timestamps R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (2,'any') (2,'all') : 24810 phases (lines<=1 stem<=1 rounds<=3, all), 2149 different, 122 not beaten, 42 word states, longest 2: COUNTEREXAMPLE
+  DISAGREE: n can, N cannot d=3 N=4 n=2 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') (2,'all') 
+    [([],('fork',('all',1,False,False),(0,'any'),(0,'any')),None,[(('all',1,True,False),(1,'all'))]),
+     ([],('fork',('conv',2,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+  SOLVES: N does, n does not d=3 N=4 n=2 timestamps R7=1 soft=0 chain (0,'any') (1,'any') (1,'all') (2,'all') 
+    [([],('apart',),[(('all',None,True,False),(1,'any'))],[(('all',2,True,False),(0,'any'))]),
+     ([],('fork',('conv',2,False,False),(0,'any'),(0,'any')),[(('cast',None,False,True),(0,'any'))],[(('all',None,False,False),(1,'any'))])]
+d=3 N=4 n=2 timestamps R7=1 soft=0 lead=1 chain (0,'any') (1,'any') (1,'all') (2,'all') : 21914 phases (lines<=1 stem<=1 rounds<=3, all), 2125 different, 163 not beaten, 66 word states, longest 2: COUNTEREXAMPLE
+  (exit 3, 29 s)
+$ ./words 3 4 2 0 1 1 3 0 1 1 1 -1 100000 1 20000
+d=3 N=4 n=2 plain R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (2,'any') (2,'min') (2,'all') : 26710 phases (lines<=1 stem<=1 rounds<=3, all), 988 different, 121 not beaten, 57 word states, longest 3: none
+d=3 N=4 n=2 plain R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (1,'min') (2,'min') (2,'all') : 24319 phases (lines<=1 stem<=1 rounds<=3, all), 1465 different, 218 not beaten, 124 word states, longest 3: none
+d=3 N=4 n=2 plain R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (2,'any') (1,'most') (2,'all') : 26710 phases (lines<=1 stem<=1 rounds<=3, all), 779 different, 114 not beaten, 34 word states, longest 2: none
+d=3 N=4 n=2 plain R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (1,'min') (1,'all') (2,'all') : 40801 phases (lines<=1 stem<=1 rounds<=3, all), 1968 different, 253 not beaten, 114 word states, longest 3: none
+  (exit 0, 1 s)
+$ ./words 3 4 2 1 1 1 3 0 1 1 1 -1 100000 1 20000
+d=3 N=4 n=2 timestamps R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (2,'any') (2,'all') : 19217 phases (lines<=1 stem<=1 rounds<=3, all), 2012 different, 172 not beaten, 238 word states, longest 4: none
+d=3 N=4 n=2 timestamps R7=1 soft=1 lead=1 chain (0,'any') (1,'any') (1,'all') (2,'all') : 16993 phases (lines<=1 stem<=1 rounds<=3, all), 2007 different, 202 not beaten, 241 word states, longest 4: none
+  (exit 0, 31 s)
+$ ./lemmas 2 3 5 0 2 1 4 0 1 0
+chain (0,'any') (1,'any') (1,'min') (1,'all') : 40 input lines, 18 decision lines, 20 stems, 227 forks, 27 + 15 lines from the inputs, 1.93e+05 phases at most, share tested 1
+d=2 N=3 n=5 plain R7=0 soft=0 lines<=2 stem<=1 rounds<=4: 81460 phases
+  IN    1342497 tests, 0 phases fail
+  DEC   1454873 tests, 0 phases fail
+  BOTH  36760 tests, 0 phases fail
+  STAY  2127848 tests, 0 phases fail
+  Q     579810 tests, 0 phases fail
+  ALL   688532 tests, 0 phases fail
+  CALM  325840 tests, 0 phases fail
+  LIVE  265144 tests, 0 phases fail
+  OUT used 4304 times, both values 2808 times
+  (exit 0, 2 s)
+$ ./lemmas 2 3 4 1 2 1 4 20000 1 0
+chain (0,'any') (1,'any') (1,'all') : 40 input lines, 18 decision lines, 15 stems, 160 forks, 22 + 13 lines from the inputs, 1.37e+05 phases at most, share tested 0.146
+d=2 N=3 n=4 timestamps R7=0 soft=0 lines<=2 stem<=1 rounds<=4: 6704 phases
+  IN    1862104 tests, 0 phases fail
+  DEC   2090742 tests, 0 phases fail
+  BOTH  48056 tests, 0 phases fail
+  STAY  4072823 tests, 0 phases fail
+  Q     634332 tests, 0 phases fail
+  ALL   840570 tests, 0 phases fail
+  CALM  227936 tests, 0 phases fail
+  LIVE  184178 tests, 0 phases fail
+  OUT used 48 times, both values 380 times
+  (exit 0, 2 s)
+$ ./words 2 3 5 0 2 1 4 0 1 0 0 -1 100000 1 30000
+d=2 N=3 n=5 plain R7=0 soft=0 lead=1 chain (0,'any') (1,'any') (1,'min') (1,'all') : 81460 phases (lines<=2 stem<=1 rounds<=4, all), 786 different, 603 not beaten, 215 word states, longest 4: none
+  (exit 0, 4 s)
+$ ./words 2 3 4 1 1 1 3 0 1 0 0 -1 100000 1 30000
+d=2 N=3 n=4 timestamps R7=0 soft=0 lead=1 chain (0,'any') (1,'any') (1,'all') : 8637 phases (lines<=1 stem<=1 rounds<=3, all), 662 different, 468 not beaten, 793 word states, longest 5: none
+  (exit 0, 5 s)
+QUEUE DONE

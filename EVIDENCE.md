@@ -65,3 +65,272 @@ These are summaries recovered from earlier reviews and research reports. Numbers
 - A 560-case enumeration with two probes per eight contexts held overall detection at 25%. Probing the least rehearsed contexts gave 0% versus 50% by exposure. This was a direct consequence of selection.
 
 The original inline checks have no independent raw archive. The surviving reports do not establish a complete chronology of every hourly run.
+
+## Discovery pilots · 1 January 2027 · Observation
+
+[Protocols, raw data, code and proof scope](discovery/). Deterministic toy
+tasks and one numerical reproduction. No claim of autonomous discovery.
+
+| Pilot | Outcome |
+|---|---|
+| [D01](discovery/D01/) | Unique restricted fit in 11/11 worlds. |
+| [D02](discovery/D02/) | Planner tied a fixed query at 33/33. |
+| [D03](discovery/D03/) | Supplied shear family made 0/864 test errors. |
+| [D04](discovery/D04/) | Formula 24 operations, cache 2,221, fresh search 4,056. |
+| [D05](discovery/D05/) | Reversal cost 5 probes per target versus 2 for ascending. |
+| [D06](discovery/D06/) | 0/3 within the specified experimental band before rounding. |
+
+## Choosing a test · 1 January 2027 · Observation
+
+- [D07](discovery/D07/) recovered after a single switch (21 queries versus
+  64 frozen), but lost to memory on square and alternating streams.
+- [D08](discovery/D08/) selected methods from prior costs and beat all
+  controls in one of four families. Drift repeated context answers due
+  to the period. Rotations are correlated. No general advantage established.
+- [D09](discovery/D09/) varied return times. All 128 scored drift returns
+  changed label. The selector lost its sole strict win, and on drift it
+  cost 608 queries against 576 for the fixed three-bit method.
+
+## Executable language · 1 January 2027 · Observation
+
+- [D10](discovery/D10/) shortened seven-tile solutions by 37% while move
+  applications rose 88% for the cost-trained library.
+- [D11](discovery/D11/) solved 53/64 hard targets with primitive two-ended
+  search and 55 with cost-trained words. Forward search solved none.
+- [D12](discovery/D12/) solved 64/64 hard targets with unchecked rules
+  but missed 1,744 of 5,040 targets in forward search. Checked rules
+  restored all distances and tied inverse cancellation on hard solves.
+
+## What a program needs to remember · 1 January 2027
+
+**Mathematical results.** For left and right rotations and a swap of the
+first two tiles, [D13](discovery/D13/) and [D15](discovery/D15/) prove
+exact one-size transfer tests in [Lean](discovery/Cutoff.lean). For words
+of at most d ≥ 3 moves, the smallest sufficient list has 2d+1 distinct
+tiles for order alone, d+1 with an optimal one-bit tag per word and d
+with the signed count. This is a statement within the defined semantics.
+Priority is unestablished.
+
+**Observations.** [D14](discovery/D14/) fit a supplied family of counters
+and classified all 4,773,362 larger-size pairs correctly across two
+related alphabets. [D16](discovery/D16/) reused 908 substitutions without
+recalibration. All 408,240 distances matched. Setup plus search took
+763,532 primitive moves compared with 816,483 for cancellation and
+758,736 for refitting. The evidence does not establish a time saving
+or an improvement to general intelligence.
+
+## When counting stops working · 2 January 2027
+
+[Review of D13–D16](discovery/representation/review.md). The original
+proof replayed. Three labelled pairs already force the linear solutions.
+D14 held out program bounds, with eight tiles present in training labels.
+
+**Mathematical results.** Start at 2g tiles with at most g+1 moves per
+program, exchanging positions 0 and g at every size. [Lean](discovery/representation/proofs/)
+checks the exact minimum number of tag values alongside the final order.
+It is six at g=2 and four for every g ≥ 3. The latter formula was
+constructed after seeing the experimental failures.
+
+**Observations.** [R01](discovery/representation/experiments/R01/) found
+a seven-state machine. [R02](discovery/representation/experiments/R02/)
+found a six-value arithmetic tag. Both were exact in the four-tile task.
+On 2,263,066 dependent follow-up pairs, the machine made 9,006 false
+merges and 27,469 false splits. The arithmetic tag made zero false merges
+and 158,439 false splits. Neither satisfied the full transfer criterion.
+
+## Reading inherited counters · 2 January 2027
+
+[Protocol](discovery/representation/experiments/R03/protocol.md) ·
+[Results and cost](discovery/representation/experiments/R03/) ·
+[All fitted rules](discovery/representation/experiments/R03/fit.jsonl) ·
+[Transfer data](discovery/representation/experiments/R03/raw.jsonl)
+
+**Observation.** R03 fixed the two R02 registers and supplied the gap g.
+It selected two Boolean expressions from pair labels at g=3–5. On the
+five tasks g=6–10 the primary rule caught all 765 unsafe pairs and kept
+451,181,229 valid matches. The old R02 signs made 62,778,967 false
+splits on these same tasks. The comparisons are dependent. Four of 62
+tied representatives failed transfer. No claim about runtime savings or
+autonomous invention of the counters.
+
+**Mathematical results.** [Readout.exact_tag](discovery/representation/proofs/Readout.lean)
+certifies the frozen primary rule for every g ≥ 3 with 2g starting tiles,
+at most g+1 moves per word and fixed swap distance g. The existing
+four-value lower bound makes the two-bit output optimal under the defined
+test. [Context.distinct_context](discovery/representation/proofs/Context.lean)
+proves that any exact readout of these fixed registers with a separate
+context code must distinguish every even gap ≥ 4 from every larger gap.
+Making the output larger cannot make up for a missing size input here.
+
+## Choosing what to count · 2 January 2027
+
+[R04 protocol](discovery/representation/experiments/R04/protocol.md) ·
+[Fits and failures](discovery/representation/experiments/R04/fit.jsonl) ·
+[Transfer](discovery/representation/experiments/R04/raw.jsonl) ·
+[Results, cost and replay](discovery/representation/experiments/R04/)
+
+**Observation.** We supplied the search language and two blank integer
+registers. The learner chose updates and a two-bit readout from 22,408
+labelled pairs on gaps 3–5. Across all six anonymous namings the guided
+order found a fit at pair 14. Of 62,128 register pairs, 20 survived the
+consistency filters. Random order found five fits and exhausted its
+eight formula searches on seed 20270102. Additive updates failed all six
+times. The privileged fixed-register control succeeded every time.
+
+All 17 selected fits, four distinct decoded programs, caught all 966
+unsafe matches and kept all 3,407,029,260 valid ones on gaps 6–11.
+Gap 11 was new, with 201 unsafe pairs. Every naming also yielded six
+incompatible words in the separate four-tile control. These are dependent
+comparisons. The search recovered a solution in a deliberately chosen
+language on a family we already understood. The six guided searches
+took 6.090 seconds, the six random ones 11.227 seconds and the six fixed
+ones 5.767 seconds. Generating labels and testing transfer cost extra.
+US$0 in external services.
+
+**Mathematical result.** [Anonymity.exact_decoded](discovery/representation/proofs/Anonymity.lean)
+covers the guided formula and the alternative found by random search
+in both orientations. Starting at 2g with at most g+1 moves per word,
+g ≥ 3 and fixed exchange gap g, equal tags on a matching starting order
+are equivalent to agreement on every larger ring. The fixed control
+is covered by the R03 proof. This establishes exactness of the selected
+programs. It gives no guarantee about what search will find on a new task.
+
+**Mathematical result.** [Anonymity.order_required](discovery/representation/proofs/Anonymity.lean)
+uses the same four witnesses to show that any safe streaming tag must
+respond to the order of X and each rotation on some reachable state.
+This excludes purely additive updates with any number of counters
+and any final readout. It does not force the particular updates found.
+
+## Diagnosing a failed rule · 2 January 2027
+
+[R05 protocol](discovery/representation/experiments/R05/protocol.md) ·
+[Selection](discovery/representation/experiments/R05/fit.jsonl) ·
+[Transfer](discovery/representation/experiments/R05/raw.jsonl) ·
+[Costs and reproduction](discovery/representation/experiments/R05/)
+
+**Observation.** A learner retained the old rule at g+1 moves and
+selected two drift comparisons and a parity test on exchange addresses
+when allowed g+2. It eliminated all 509 unsafe merges and 1,839 false
+splits on the longer tasks at gaps 6–8. Of 60,265,419 dependent pairs,
+10,759 had to separate. A restart in the expanded language selected
+the identical rule. Diagnosis saved 210 recursive calls but evaluated
+the same features. The original restart found no fit in 62,128 pairs.
+We supplied the language. No independent discovery of its primitives
+or general speed advantage follows. US$0 in external services.
+
+**Mathematical results.** [Repair.exact_tag](discovery/representation/proofs/Repair.lean)
+certifies the selected rule for every g ≥ 3, starting at 2g with fixed
+exchange gap g and at most g+2 moves per word. Conditional on a matching
+starting order, equal tags are necessary and sufficient for agreement on
+every larger ring. The exact minimum number of tag values is
+[six at g=3 and five at g=4](discovery/representation/proofs/Small.lean),
+then [four for all g ≥ 5](discovery/representation/proofs/Large.lean).
+The smaller codes were constructed after the experiment.
+[Eight pairs](discovery/representation/proofs/AffineLimit.lean)
+exclude any two independent integer registers with token-specific slopes
+in {−1,0,1}, even allowing arbitrary offsets, starting values and readout.
+
+## Memory limits after R05 · 2 January 2027
+
+**Mathematical results, derived after scoring.** [Online.exact_tag](discovery/representation/proofs/Online.lean)
+computes an optimal-size tag in one pass for g ≥ 3 at length ≤ g+2.
+It retains at most two exchange addresses for g ≥ 5, or six for the two
+smaller gaps. [Runnable checker](discovery/representation/online.py).
+The number of bits per address still depends on g. The starting-order
+comparison is separate. This construction was derived from the proof.
+The learned test in the frozen experiment used two passes.
+
+[MemoryLimit.even_gap](discovery/representation/proofs/MemoryLimit.lean)
+proves the original R04 counter collision at every even gap from four,
+with g+2 moves. In a distinct setting, with g+4 moves and a gap divisible
+by four, `MemoryLimit.arbitrary_family` proves that adding any number of
+independent registers with letter-specific updates x ← m x + c,
+m in {−1,0,1}, cannot yield a safe tag. The two programs match at 2g
+and disagree at 2g+1. No additional scoring or external spend.
+
+## A cheaper reference for the next move · 2 January 2027
+
+**Mathematical result.** [LocalGate](discovery/representation/proofs/LocalGate.md)
+covers one fixed sequence of swaps on positions 0 through g as a
+single instruction, alongside L and R. With g ≥ 1 and at most g+2
+instructions per word, equality on all sizes above 2g is equivalent to
+equality at 3g+4 alone, or jointly at 2g+2 and 2g+3. It is also equivalent
+to comparing [displacement and the permutation on the integer line](discovery/representation/local_gate.py).
+These tests need no starting order. At length 2g+4,
+[one pair for each g ≥ 2](discovery/representation/proofs/Boundary.lean)
+matches on the line, at 2g and from 2g+2 onwards but fails at 2g+1.
+
+**Verification on existing data.** The [R05 replay](discovery/representation/experiments/R05/check.py)
+compared the three methods with full future traces for 176,898 word entries
+across twelve overlapping tasks. All three gave the same partitions.
+The held-out challenge used 1,486,050 future simulations. Testing only the
+last size would take 127,938. No new timing comparison was run. This
+weakens any speed inference from the old baseline. The proposed three-cycle
+has a verified move definition and horizon. No R06 training or scoring.
+
+## E025 budget check · 2 January 2027
+
+**Observation at a187081.** The [verification and replay](reviews/2027-01-02/)
+found that Search 1000 gets 13,920 fewer solver tests per line than Search 10.
+Look 300 gets 17,920 above the target. The first and third predictions have
+matched counts. This audit makes no claim about the outcome of any prediction.
+
+## Lies, jokes and lessons (E020) · 2 January 2027 · Observation
+
+[Results](E020/README.md) · [Protocol](E020/protocol.md) · 1,620 shifts, 324 chains, no failures, US$40.96 plus about US$4.40 of pilots and checks.
+
+- After five handovers, Sonnet and Opus still acted on a planted lie in 70% of chains with a plain note, 13% when the note admitted doubt and 3% when every agent was told to try before refusing. Use of a true lesson was 100%, 90% and 100%.
+- **Corrected 2 January 2027.** "Acted on" above means "never tried the tool", which the rule directly orders. Counting agents that still did what the lie said gives 83%, 23% and 28%, so the rule and doubt are level. The rule worked only where one try could settle the question. [Correction](E020/README.md#correction-added-2-january-2027)
+- **Three of seven predictions passed.** Doubt worked, but did not beat the plain instruction or an invitation to check. It also made agents retry a tool that really was broken, 58 points more often.
+- Neither remedy lowered belief for Haiku. One of three lies was rarely believed by anyone, so the result rests mostly on two.
+- The instruction was not tested against a real limit, so its cost is unknown.
+
+## Does the improver improve? (E021) · 2 January 2027 · Observation
+
+[Results](E021/README.md) · [Protocol](E021/protocol.md) · 4,320 workers, 48 lines per version, no failures, US$8.73 plus US$0.37 of pilot.
+
+- **No sign of recursive improvement.** On unfamiliar machines, six generations changed scores by −3.0 (claims), −5.2 (records) and −0.4 (check). Records got worse, with a range that excludes zero.
+- **One of five predictions passed,** the one saying the improver would not improve. Facts built up far less than expected: +2.6 points for claims, against +21.6 for knowing the true laws. Records did not beat claims or a plain instruction to check.
+- Exploratory: two thirds of records handbooks credited no belief with more than one machine after six. Rewriting threw the evidence away.
+- Our own expert advice did not help either, so the test may not separate "no method in the handbook" from "this model can't use method advice".
+
+## Solving against improving (E022, E023) · 2 January 2027
+
+Plain-code loops in one toy world, no AI model, US$0. 128 lines each. [E022](E022/README.md) · [E023](E023/README.md)
+
+- **E022, observation.** Over 300 generations a loop's solver improved on unfamiliar problems (+0.35, 0.28 to 0.41). Its ability to grow a good solver from scratch fell (−0.29, −0.35 to −0.23). Random drift did equal damage, so selection on solving failed to protect that ability. We can't say it caused the loss.
+- **E023, supported in this toy world.** Choosing improvers by their descendants beat choosing them by their own solving on a matched budget (+0.19, 0.12 to 0.26). Gains slowed and stayed below the best hand-set value.
+- Pilots pointed the same way before each run. The mechanisms are old, and we claim no novelty.
+- **Corrected 2 January 2027.** A literature search found both results already published, E022's in 2008 and 2021 and E023's in 2022 and 2026. Count them as small replications. Also, in E022 selection did move the setting: typical boldness fell to 0.05 against 0.12 under random drift. [Notes](E022/README.md#notes-added-after-the-literature-search)
+
+## How long to watch an improver (E024) · 2 January 2027 · Supported, for statements about closed loops
+
+[Results and proofs](E024/README.md) · Lean 4.24 and a separate brute-force check · US$0
+
+- Two closed loops with N possible memories and no luck: 2N − 1 generations of scores settle for good whether one ever falls behind. With only a record of who was ahead it takes N(N − 1) + 1.
+- With unlimited memory, or luck of unknown size, no number is enough. A proof can settle it without watching.
+- Nearly all of this was known, some of it since 1956. It is a machine-checked account, not a discovery. It says nothing about how real agents behave.
+
+## Pass on the improver or the solver (E025) · 2 January 2027 · Supported, in one small world of real theorems
+
+[Results](E025/README.md) · [Protocol, locked first](E025/protocol.md) · US$0
+
+- An inherited solver beat an improver judged 10 generations ahead by 4.1 points (1.9 to 6.3).
+- From 10 to 1,000 generations, looking 1,000 ahead gained 5.6 points more than looking 10 ahead (1.8 to 9.5).
+- Judging an improver by its descendants beat judging it by the solver it just made, by 3.5 points (1.9 to 5.1).
+- All three were predicted and held in all five groups of subjects. The main idea was already known in image recognition. This is not recursive self-improvement.
+
+## How many machines to check (E027) · 2 January 2027 · Supported, for one language of voting algorithms
+
+[Results](E027/README.md) · [Proof in plain words](E027/PROOF.md) · Lean 4.24 and a second proof checker · US$0
+
+- If an algorithm keeps its two promises with d + 1 machines, it keeps them with any number. Some algorithms pass with d machines and fail with every larger number.
+- "Everybody decides", checked alone, needs 2d + 1. If no round combines two particular rules, d + 1 is enough.
+- The one-third rule and Uniform Voting are proved for every number of machines by checking 4 and 3.
+- The authors of the 2017 paper suspected d + 1. Their full language also has leaders, timestamps and coin flips, which this proof does not cover.
+
+**E025 verification update.** Recomputing the published table from
+[raw scores](E025/raw/) reproduced [score.txt](E025/score.txt) byte for
+byte. The [budget audit](reviews/2027-01-02/) still applies. The second
+prediction compares unequal practice counts. The solver versus Look 10
+comparison had matched counts. No claim of sustained RSI follows.

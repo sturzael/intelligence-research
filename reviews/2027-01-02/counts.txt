@@ -1,0 +1,10 @@
+Theorems, scored families, lines, practice, exam, overlap
+1532 13 80 571 579 0
+Method, solver tests per line, difference from target
+Solver 0.05 1075200 0
+Look 1 1075200 0
+Look 10 1075200 0
+Look 300 1093120 17920
+Own 16/10 1075200 0
+Search 10 1075200 0
+Search 1000 1061280 -13920

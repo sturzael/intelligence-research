@@ -1,0 +1,25 @@
+d=1: 7 cells, exact linear programming (allsizes.hpp)
+  menus: 3260 compared, 0 missing from the all-sizes system, 0 (round, cell) pairs offer something no size up to 15 offers
+  joint menus: 3260 compared, 0 missing, 0 extra; 7 different joint menus
+  joint steps: 1253 words compared, 0 with something missing from the all-sizes system, 0 with something no size up to 15 has
+  random phases: 6000 (phase, size) pairs compared, 0 not contained in the all-sizes system
+d=2: 19 cells, exact linear programming (allsizes.hpp)
+  menus: 11950 compared, 0 missing from the all-sizes system, 0 (round, cell) pairs offer something no size up to 15 offers
+  joint menus: 34750 compared, 0 missing, 0 extra; 57 different joint menus
+  joint steps: 27645 words compared, 0 with something missing from the all-sizes system, 0 with something no size up to 15 has
+  random phases: 6000 (phase, size) pairs compared, 0 not contained in the all-sizes system
+d=3: 37 cells, exact linear programming (allsizes.hpp)
+  menus: 21180 compared, 0 missing from the all-sizes system, 0 (round, cell) pairs offer something no size up to 15 offers
+  joint menus: 81960 compared, 0 missing, 0 extra; 71 different joint menus
+  joint steps: 66811 words compared, 0 with something missing from the all-sizes system, 0 with something no size up to 15 has
+  random phases: 6000 (phase, size) pairs compared, 0 not contained in the all-sizes system
+d=4: 61 cells, exact linear programming (allsizes.hpp)
+  menus: 29870 compared, 0 missing from the all-sizes system, 0 (round, cell) pairs offer something no size up to 15 offers
+  joint menus: 136790 compared, 0 missing, 0 extra; 71 different joint menus
+  joint steps: 109837 words compared, 0 with something missing from the all-sizes system, 315 with something no size up to 15 has
+  random phases: 2250 (phase, size) pairs compared, 0 not contained in the all-sizes system
+d=5: 91 cells, exact linear programming (allsizes.hpp)
+  menus: 39100 compared, 0 missing from the all-sizes system, 0 (round, cell) pairs offer something no size up to 15 offers
+  joint menus: 208960 compared, 0 missing, 0 extra; 71 different joint menus
+  joint steps: 163513 words compared, 0 with something missing from the all-sizes system, 856 with something no size up to 15 has
+  random phases: 900 (phase, size) pairs compared, 0 not contained in the all-sizes system

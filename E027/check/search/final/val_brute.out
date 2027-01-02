@@ -1,0 +1,6 @@
+bin/evaltool against bin/brute, n=1 seed=201: verdict pairs agree 2000, differ 0; phase relations agree 3956, differ 0; verdicts (disagree, hang) {('0', '1'): 1256, ('0', '0'): 744}; 0s
+bin/evaltool against bin/brute, n=2 seed=202: verdict pairs agree 5000, differ 0; phase relations agree 10041, differ 0; verdicts (disagree, hang) {('1', '1'): 3305, ('0', '0'): 45, ('0', '1'): 725, ('1', '0'): 925}; 1s
+bin/evaltool against bin/brute, n=3 seed=203: verdict pairs agree 5000, differ 0; phase relations agree 9965, differ 0; verdicts (disagree, hang) {('0', '1'): 634, ('1', '0'): 994, ('0', '0'): 42, ('1', '1'): 3330}; 3s
+bin/evaltool against bin/brute, n=4 seed=204: verdict pairs agree 3000, differ 0; phase relations agree 5986, differ 0; verdicts (disagree, hang) {('1', '1'): 1727, ('0', '1'): 361, ('1', '0'): 884, ('0', '0'): 28}; 19s
+bin/evaltool against bin/brute, n=5 seed=205: verdict pairs agree 400, differ 0; phase relations agree 781, differ 0; verdicts (disagree, hang) {('1', '1'): 257, ('1', '0'): 110, ('0', '1'): 32, ('0', '0'): 1}; 66s
+bin/evaltool against bin/brute, n=6 seed=206: verdict pairs agree 15, differ 0; phase relations agree 22, differ 0; verdicts (disagree, hang) {('1', '1'): 8, ('1', '0'): 7}; 28s

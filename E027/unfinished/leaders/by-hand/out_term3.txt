@@ -1,0 +1,147 @@
+  none: term d=3 N=4 n=3 chain any0,any1,min1,all1,all2  (68 phases, 22 word states, longest word 3)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,min2,all2  (57 phases, 9 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,min2,all2  (20 phases, 5 word states, longest word 1)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,mst2,all2  (17 phases, 3 word states, longest word 1)
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,all1,all2:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 P I[A-:all1 A-s:any0 A1:all1] D[A0:any0]
+    A1:min1 P I[-] D[A1:all1]
+  none: term d=3 N=4 n=5 chain any0,any1,min1,min2,all2  (138 phases, 51 word states, longest word 4)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,min2,all2  (85 phases, 40 word states, longest word 4)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,mst2,all2  (58 phases, 5 word states, longest word 1)
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,all1,all2:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[A1:all1] D[.]
+    A1:min1 P I[-] D[A1:all1]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,min2,all2:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[.] D[.]
+    A1:min1 P I[A-:any0] D[A2:all2]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,min2,all2:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[.] D[.]
+    A2:min2 P I[A-:any0] D[A2:all2]
+  none: term d=3 N=4 n=6 chain any0,any1,any2,mst2,all2  (50 phases, 7 word states, longest word 3)
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,all1,all2:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0 A1:all1 A2:any0] D[A2:any0]
+    A1:min1 P I[-] D[A1:all1]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,min2,all2:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0] D[A2:any0]
+    A1:min1 P I[A-:all2] D[A2:all2]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,min2,all2:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0] D[A2:any0]
+    A2:min2 P I[A-:all2] D[A2:all2]
+  none: term d=3 N=4 n=7 chain any0,any1,any2,mst2,all2  (49 phases, 7 word states, longest word 3)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,all1,all2 lead  (70 phases, 22 word states, longest word 3)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,min2,all2 lead  (59 phases, 9 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,min2,all2 lead  (22 phases, 5 word states, longest word 1)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,mst2,all2 lead  (19 phases, 3 word states, longest word 1)
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,all1,all2 lead:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 P I[A-:all1 A-s:any0 A1:all1] D[A0:any0]
+    A1:min1 P I[Bl:any0] D[A1:all1]
+  none: term d=3 N=4 n=5 chain any0,any1,min1,min2,all2 lead  (140 phases, 51 word states, longest word 4)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,min2,all2 lead  (87 phases, 40 word states, longest word 4)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,mst2,all2 lead  (60 phases, 5 word states, longest word 1)
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,all1,all2 lead:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[A1:all1] D[.]
+    A1:min1 P I[Bl:any0] D[A1:all1]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,min2,all2 lead:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[.] D[.]
+    A1:min1 P I[A-:any0] D[A2:all2]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,min2,all2 lead:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 J A-s:any0,any1 I[.] D[.]
+    A2:min2 P I[A-:any0] D[A2:all2]
+  none: term d=3 N=4 n=6 chain any0,any1,any2,mst2,all2 lead  (52 phases, 7 word states, longest word 3)
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,all1,all2 lead:
+    J A1:min1,all1 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0 A1:all1 A2:any0] D[A2:any0]
+    A1:min1 P I[Bl:any0] D[A1:all1]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,min2,all2 lead:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0] D[A2:any0]
+    A1:min1 P I[A-:all2] D[A2:all2]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,min2,all2 lead:
+    J A2:min2,all2 I[.] D[A2:any0]
+    A-:any0 P I[A-s:any0] D[A2:any0]
+    A2:min2 P I[A-:all2] D[A2:all2]
+  none: term d=3 N=4 n=7 chain any0,any1,any2,mst2,all2 lead  (51 phases, 7 word states, longest word 3)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,all1,all2 rand  (45 phases, 17 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,min2,all2 rand  (40 phases, 12 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,min2,all2 rand  (20 phases, 9 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,mst2,all2 rand  (23 phases, 8 word states, longest word 2)
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,all1,all2 rand:
+    A-:any0 P I[A-:all1!] D[A0:any0]
+    A2:all2 P I[A-:any0!] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,min2,all2 rand:
+    A-:any0 J A-:any0,any0 I[!] D[A1:any0]
+    A1:min1 P I[A-:any0] D[A2:all2]
+  none: term d=3 N=4 n=5 chain any0,any1,any2,min2,all2 rand  (47 phases, 20 word states, longest word 2)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,mst2,all2 rand  (44 phases, 13 word states, longest word 2)
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,all1,all2 rand:
+    A-:any0 J A-s:any0,any1 I[A-:any0!] D[.]
+    A2:all2 P I[A-:any0!] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,min2,all2 rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,min2,all2 rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,mst2,all2 rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,all1,all2 rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2!] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,min2,all2 rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,min2,all2 rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,mst2,all2 rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+  none: term d=3 N=4 n=3 chain any0,any1,min1,all1,all2 lead rand  (45 phases, 17 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,min1,min2,all2 lead rand  (40 phases, 12 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,min2,all2 lead rand  (20 phases, 9 word states, longest word 2)
+  none: term d=3 N=4 n=3 chain any0,any1,any2,mst2,all2 lead rand  (23 phases, 8 word states, longest word 2)
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,all1,all2 lead rand:
+    A-:any0 P I[A-:all1!] D[A0:any0]
+    A2:all2 P I[A-:any0!] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=5 chain any0,any1,min1,min2,all2 lead rand:
+    A-:any0 J A-:any0,any0 I[!] D[A1:any0]
+    A1:min1 P I[A-:any0] D[A2:all2]
+  none: term d=3 N=4 n=5 chain any0,any1,any2,min2,all2 lead rand  (47 phases, 20 word states, longest word 2)
+  none: term d=3 N=4 n=5 chain any0,any1,any2,mst2,all2 lead rand  (44 phases, 13 word states, longest word 2)
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,all1,all2 lead rand:
+    A-:any0 J A-s:any0,any1 I[A-:any0!] D[.]
+    A2:all2 P I[A-:any0!] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,min1,min2,all2 lead rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,min2,all2 lead rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=6 chain any0,any1,any2,mst2,all2 lead rand:
+    A-:any0 J A-s:any0,any1 I[!] D[.]
+    A2:all2 P I[A-:any0] D[A2:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,all1,all2 lead rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2!] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,min1,min2,all2 lead rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,min2,all2 lead rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+  COUNTEREXAMPLE (term) d=3 N=4 n=7 chain any0,any1,any2,mst2,all2 lead rand:
+    A-:any0 P I[A2:any0!] D[A2:any0]
+    A2:all2 P I[A-:all2] D[A0:any0]
+64 runs, 34 with a counterexample or not finished

@@ -1,0 +1,86 @@
+'RingTest.plain_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTest.counted_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTest.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTest.index_semantics' depends on axioms: [propext, Quot.sound]
+'RingTest.sign_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingTest.best_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Offset.index_semantics' depends on axioms: [propext, Quot.sound]
+'Offset.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.exact_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.six_necessary' depends on axioms: [propext, Quot.sound]
+'Six.order_matters' depends on axioms: [propext, Quot.sound]
+'Opposite.exact_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opposite.four_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.exact_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Context.distinct_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Anonymity.exact_decoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Anonymity.order_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.fixed_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exact_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small.six_necessary' depends on axioms: [propext, Quot.sound]
+'Small.five_necessary' depends on axioms: [propext, Quot.sound]
+'Small.five_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Small.six_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.exact_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Large.four_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.symbolic' depends on axioms: [propext, Quot.sound]
+'AffineLimit.impossible' depends on axioms: [propext, Quot.sound]
+'Online.bounded' depends on axioms: [propext, Quot.sound]
+'Online.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Online.exact_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MemoryLimit.even_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MemoryLimit.arbitrary_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.index_semantics' depends on axioms: [propext, Quot.sound]
+'LocalGate.two_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.line_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.one_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.cycle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.cycle_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGate.Boundary.missed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+test_frozen_files (__main__.Recheck.test_frozen_files) ... ok
+test_frozen_formulas (__main__.Recheck.test_frozen_formulas) ... ok
+test_length_boundary (__main__.Recheck.test_length_boundary) ... ok
+test_local_gate (__main__.Recheck.test_local_gate) ... ok
+test_r03 (__main__.Recheck.test_r03) ... test_all_representatives (__main__.Replay.test_all_representatives) ... ok
+test_bytes (__main__.Replay.test_bytes) ... ok
+test_conflict (__main__.Replay.test_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 11.987s
+
+OK
+ok
+test_r04 (__main__.Recheck.test_r04) ... test_anonymous_execution (__main__.Verify.test_anonymous_execution) ... ok
+test_independent (__main__.Verify.test_independent) ... ok
+test_obstructions (__main__.Verify.test_obstructions) ... ok
+test_replay (__main__.Verify.test_replay) ... ok
+test_samples (__main__.Verify.test_samples) ... ok
+test_transcription (__main__.Verify.test_transcription) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 68.404s
+
+OK
+ok
+test_r05 (__main__.Recheck.test_r05) ... test_grid (__main__.Check.test_grid) ... ok
+test_online_domain (__main__.Check.test_online_domain) ... ok
+test_replay (__main__.Check.test_replay) ... ok
+test_selection (__main__.Check.test_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 15.663s
+
+OK
+ok
+test_records (__main__.Recheck.test_records) ... ok
+test_witnesses (__main__.Recheck.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 100.459s
+
+OK
+
+real	2m17.774s
+user	2m35.434s
+sys	0m4.135s

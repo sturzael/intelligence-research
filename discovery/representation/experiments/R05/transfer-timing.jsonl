@@ -1,0 +1,6 @@
+{"direct_ns": 33249313, "extra": 1, "g": 6, "process_peak_kib": 12032, "source_ns": 4587872, "tag_ns": {"cold": 3702909, "r04": 9010255, "repair": 4396784, "retain": 4521372}}
+{"direct_ns": 119802324, "extra": 1, "g": 7, "process_peak_kib": 14080, "source_ns": 14004720, "tag_ns": {"cold": 10613210, "r04": 29638093, "repair": 12657520, "retain": 13797248}}
+{"direct_ns": 437920847, "extra": 1, "g": 8, "process_peak_kib": 20156, "source_ns": 50528155, "tag_ns": {"cold": 41303238, "r04": 97631803, "repair": 39869738, "retain": 38568387}}
+{"direct_ns": 122565247, "extra": 2, "g": 6, "process_peak_kib": 20156, "source_ns": 13888104, "tag_ns": {"cold": 15263426, "repair": 15468705, "retain": 10421701}}
+{"direct_ns": 455903985, "extra": 2, "g": 7, "process_peak_kib": 20204, "source_ns": 45232126, "tag_ns": {"cold": 51602263, "repair": 49597193, "retain": 34087907}}
+{"direct_ns": 1748862831, "extra": 2, "g": 8, "process_peak_kib": 40168, "source_ns": 154181385, "tag_ns": {"cold": 164127644, "repair": 188932145, "retain": 142130143}}

@@ -1,0 +1,8 @@
+d=2 n=2: so far 26 runs, 0 counterexamples, 0 incomplete
+d=2 n=4: so far 52 runs, 0 counterexamples, 0 incomplete
+d=2 n=5: so far 78 runs, 0 counterexamples, 0 incomplete
+d=2 n=6: so far 104 runs, 0 counterexamples, 0 incomplete
+d=2 n=7: so far 130 runs, 0 counterexamples, 0 incomplete
+d=3 n=3: so far 32 runs, 0 counterexamples, 0 incomplete
+d=3 n=5: so far 64 runs, 0 counterexamples, 0 incomplete
+d=3 n=7: so far 96 runs, 0 counterexamples, 0 incomplete

@@ -1,0 +1,3 @@
+d=2 n=5: so far 256 runs over 256 toss rules, 0 not fine
+d=2 n=4: so far 512 runs over 256 toss rules, 0 not fine
+d=2 n=2: so far 768 runs over 256 toss rules, 0 not fine

@@ -1,0 +1,11 @@
+== all-sizes system with planted bug CELL2
+d=2: 19 cells, exact linear programming (allsizes.hpp)
+  menus: 3282 compared, 816 missing from the all-sizes system, 24 (round, cell) pairs offer something no size up to 9 offers
+  joint menus: 9834 compared, 3856 missing, 132 extra; 39 different joint menus
+  joint steps: 18915 words compared, 0 with something missing from the all-sizes system, 0 with something no size up to 9 has
+  random phases: 900 (phase, size) pairs compared, 385 not contained in the all-sizes system
+d=2: 19 cells, positions only (simple.hpp)
+  menus: 3282 compared, 816 missing from the all-sizes system, 24 (round, cell) pairs offer something no size up to 9 offers
+  joint menus: 9834 compared, 3856 missing, 132 extra; 39 different joint menus
+  joint steps: 18915 words compared, 0 with something missing from the all-sizes system, 17 with something no size up to 9 has
+  random phases: 900 (phase, size) pairs compared, 385 not contained in the all-sizes system
